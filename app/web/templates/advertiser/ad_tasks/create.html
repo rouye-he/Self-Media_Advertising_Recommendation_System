@@ -3,7 +3,7 @@
 {% block ad_tasks_content %}
 <div class="profile-info-card">
     <div class="card-header">
-        <i class="bi bi-plus-circle me-2"></i> 发布新广告任务
+        <i class="bi bi-plus-circle me-2"></i> {{ _('Create New Ad Task') }}
     </div>
     <div class="card-body">
         <form id="createAdTaskForm" method="post">
@@ -14,26 +14,26 @@
                             <div class="profile-inner-card-icon">
                                 <i class="bi bi-info-circle"></i>
                             </div>
-                            <h5 class="profile-inner-card-title">基本信息</h5>
+                            <h5 class="profile-inner-card-title">{{ _('Basic Information') }}</h5>
                         </div>
                         <div class="profile-inner-card-content">
                             <div class="mb-3">
-                                <label for="title" class="form-label">任务标题<span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" id="title" name="title" required maxlength="100" placeholder="简洁明了的任务标题">
+                                <label for="title" class="form-label">{{ _('Task Title') }}<span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="title" name="title" required maxlength="100" placeholder="{{ _('Concise and clear task title') }}">
                             </div>
                             <div class="mb-3">
-                                <label for="description" class="form-label">任务描述<span class="text-danger">*</span></label>
-                                <textarea class="form-control" id="description" name="description" rows="5" required placeholder="详细描述您的需求、目标和期望..."></textarea>
+                                <label for="description" class="form-label">{{ _('Task Description') }}<span class="text-danger">*</span></label>
+                                <textarea class="form-control" id="description" name="description" rows="5" required placeholder="{{ _('Detailed description of your requirements, goals and expectations...') }}"></textarea>
                             </div>
                             <div class="mb-3">
-                                <label for="budget" class="form-label">预算金额<span class="text-danger">*</span></label>
+                                <label for="budget" class="form-label">{{ _('Budget Amount') }}<span class="text-danger">*</span></label>
                                 <div class="input-group">
                                     <span class="input-group-text">¥</span>
-                                    <input type="number" class="form-control" id="budget" name="budget" min="100" step="1" required placeholder="最低预算100元">
+                                    <input type="number" class="form-control" id="budget" name="budget" min="100" step="1" required placeholder="{{ _('Minimum budget 100 yuan') }}">
                                 </div>
                             </div>
                             <div class="mb-3">
-                                <label for="deadline" class="form-label">截止日期<span class="text-danger">*</span></label>
+                                <label for="deadline" class="form-label">{{ _('Deadline') }}<span class="text-danger">*</span></label>
                                 <input type="date" class="form-control" id="deadline" name="deadline" required>
                             </div>
                         </div>
@@ -48,50 +48,50 @@
                             <div class="profile-inner-card-icon">
                                 <i class="bi bi-gear"></i>
                             </div>
-                            <h5 class="profile-inner-card-title">内容要求</h5>
+                            <h5 class="profile-inner-card-title">{{ _('Content Requirements') }}</h5>
                         </div>
                         <div class="profile-inner-card-content">
                             <div class="row">
                                 <div class="col-md-6 mb-3">
-                                    <label for="target_audience" class="form-label">目标受众</label>
-                                    <input type="text" class="form-control" id="target_audience" name="target_audience" placeholder="例如：18-25岁女性、科技爱好者等">
+                                    <label for="target_audience" class="form-label">{{ _('Target Audience') }}</label>
+                                    <input type="text" class="form-control" id="target_audience" name="target_audience" placeholder="{{ _('For example: 18-25 year old women, tech enthusiasts, etc.') }}">
                                 </div>
                                 <div class="col-md-6 mb-3">
-                                    <label for="platform_requirements" class="form-label">平台要求</label>
-                                    <input type="text" class="form-control" id="platform_requirements" name="platform_requirements" placeholder="例如：抖音、小红书、B站等">
+                                    <label for="platform_requirements" class="form-label">{{ _('Platform Requirements') }}</label>
+                                    <input type="text" class="form-control" id="platform_requirements" name="platform_requirements" placeholder="{{ _('For example: TikTok, Xiaohongshu, Bilibili, etc.') }}">
                                 </div>
                             </div>
                             <div class="row">
                                 <div class="col-md-6 mb-3">
-                                    <label for="content_format" class="form-label">内容格式</label>
+                                    <label for="content_format" class="form-label">{{ _('Content Format') }}</label>
                                     <select class="form-select" id="content_format" name="content_format">
-                                        <option value="">-- 请选择 --</option>
-                                        <option value="视频">视频</option>
-                                        <option value="图文">图文</option>
-                                        <option value="音频">音频</option>
-                                        <option value="直播">直播</option>
-                                        <option value="问答">问答</option>
+                                        <option value="">-- {{ _('Please select') }} --</option>
+                                        <option value="视频">{{ _('Video') }}</option>
+                                        <option value="图文">{{ _('Image and Text') }}</option>
+                                        <option value="音频">{{ _('Audio') }}</option>
+                                        <option value="直播">{{ _('Live Stream') }}</option>
+                                        <option value="问答">{{ _('Q&A') }}</option>
                                     </select>
                                 </div>
                                 <div class="col-md-6 mb-3">
-                                    <label for="content_style" class="form-label">内容风格</label>
+                                    <label for="content_style" class="form-label">{{ _('Content Style') }}</label>
                                     <select class="form-select" id="content_style" name="content_style">
-                                        <option value="">-- 请选择 --</option>
-                                        <option value="时尚">时尚</option>
-                                        <option value="搞笑">搞笑</option>
-                                        <option value="励志">励志</option>
-                                        <option value="文艺">文艺</option>
-                                        <option value="专业">专业</option>
-                                        <option value="日常">日常</option>
-                                        <option value="创意">创意</option>
-                                        <option value="综合">综合</option>
-                                        <option value="其他">其他</option>
+                                        <option value="">-- {{ _('Please select') }} --</option>
+                                        <option value="时尚">{{ _('Fashion') }}</option>
+                                        <option value="搞笑">{{ _('Funny') }}</option>
+                                        <option value="励志">{{ _('Inspirational') }}</option>
+                                        <option value="文艺">{{ _('Literary') }}</option>
+                                        <option value="专业">{{ _('Professional') }}</option>
+                                        <option value="日常">{{ _('Daily') }}</option>
+                                        <option value="创意">{{ _('Creative') }}</option>
+                                        <option value="综合">{{ _('Comprehensive') }}</option>
+                                        <option value="其他">{{ _('Other') }}</option>
                                     </select>
                                 </div>
                             </div>
                             <div class="mb-3">
-                                <label for="requirements" class="form-label">详细要求</label>
-                                <textarea class="form-control" id="requirements" name="requirements" rows="4" placeholder="请详细描述您对合作者的具体要求、评判标准等..."></textarea>
+                                <label for="requirements" class="form-label">{{ _('Detailed Requirements') }}</label>
+                                <textarea class="form-control" id="requirements" name="requirements" rows="4" placeholder="{{ _('Please describe your specific requirements for collaborators, evaluation criteria, etc.') }}"></textarea>
                             </div>
                         </div>
                     </div>
@@ -101,7 +101,7 @@
             <div class="profile-actions">
            
                 <button type="submit" class="collaborator-search-btn collaborator-search-btn-primary" id="publishBtn">
-                    <i class="bi bi-send me-1"></i> 立即发布
+                    <i class="bi bi-send me-1"></i> {{ _('Publish Now') }}
                 </button>
             </div>
         </form>

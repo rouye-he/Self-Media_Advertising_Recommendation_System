@@ -3,7 +3,7 @@
 {% block profile_content %}
 <div class="profile-info-card">
     <div class="card-header">
-        <h5 class="mb-0">基本资料</h5>
+        <h5 class="mb-0">{{ _('Basic Profile') }}</h5>
     </div>
     <div class="card-body">
         <!-- 第一行：头像和基本信息 -->
@@ -20,15 +20,15 @@
             
             <div class="profile-info-group">
                 <div class="profile-info-item">
-                    <span class="profile-info-label">公司名称</span>
+                    <span class="profile-info-label">{{ _('Company Name') }}</span>
                     <span class="profile-info-value">{{ advertiser.company_name }}</span>
                 </div>
                 <div class="profile-info-item">
-                    <span class="profile-info-label">所属行业</span>
-                    <span class="profile-info-value">{{ advertiser.industry or '未设置' }}</span>
+                    <span class="profile-info-label">{{ _('Industry') }}</span>
+                    <span class="profile-info-value">{{ advertiser.industry or _('Not set') }}</span>
                 </div>
                 <div class="profile-info-item">
-                    <span class="profile-info-label">账户名</span>
+                    <span class="profile-info-label">{{ _('Account Name') }}</span>
                     <span class="profile-info-value">{{ advertiser.username }}</span>
                 </div>
             </div>
@@ -40,19 +40,19 @@
                 <div class="profile-inner-card-icon">
                     <i class="bi bi-person-lines-fill"></i>
                 </div>
-                <h6 class="profile-inner-card-title">联系方式</h6>
+                <h6 class="profile-inner-card-title">{{ _('Contact Information') }}</h6>
             </div>
             <div class="profile-inner-card-content">
                 <div class="row">
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label">联系电话</span>
-                            <span class="profile-info-value">{{ advertiser.phone_number or '未设置' }}</span>
+                            <span class="profile-info-label">{{ _('Contact Phone') }}</span>
+                            <span class="profile-info-value">{{ advertiser.phone_number or _('Not set') }}</span>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label">邮箱地址</span>
+                            <span class="profile-info-label">{{ _('Email Address') }}</span>
                             <span class="profile-info-value">{{ advertiser.email }}</span>
                         </div>
                     </div>
@@ -66,20 +66,20 @@
                 <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #84fab0, #8fd3f4);">
                     <i class="bi bi-calendar-check"></i>
                 </div>
-                <h6 class="profile-inner-card-title">账户信息</h6>
+                <h6 class="profile-inner-card-title">{{ _('Account Information') }}</h6>
             </div>
             <div class="profile-inner-card-content">
                 <div class="row">
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label">账户创建日期</span>
-                            <span class="profile-info-value">{{ advertiser.created_at or '未知' }}</span>
+                            <span class="profile-info-label">{{ _('Account Created Date') }}</span>
+                            <span class="profile-info-value">{{ advertiser.created_at or _('Unknown') }}</span>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label">上次登录日期</span>
-                            <span class="profile-info-value">{{ advertiser.last_login or '未知' }}</span>
+                            <span class="profile-info-label">{{ _('Last Login Date') }}</span>
+                            <span class="profile-info-value">{{ advertiser.last_login or _('Unknown') }}</span>
                         </div>
                     </div>
                 </div>
@@ -92,21 +92,21 @@
                 <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #fa709a, #fee140);">
                     <i class="bi bi-bar-chart-line"></i>
                 </div>
-                <h6 class="profile-inner-card-title">合作数据</h6>
+                <h6 class="profile-inner-card-title">{{ _('Collaboration Data') }}</h6>
             </div>
             <div class="profile-inner-card-content">
                 <div class="profile-stats-grid">
                     <div class="profile-stat-card">
                         <div class="profile-stat-value">{{ stats.balance }}</div>
-                        <div class="profile-stat-label">账户余额</div>
+                        <div class="profile-stat-label">{{ _('Account Balance') }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value">{{ stats.previous_collaboration_count }}</div>
-                        <div class="profile-stat-label">历史合作数</div>
+                        <div class="profile-stat-label">{{ _('Historical Collaborations') }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value">{{ stats.average_budget }}</div>
-                        <div class="profile-stat-label">平均预算</div>
+                        <div class="profile-stat-label">{{ _('Average Budget') }}</div>
                     </div>
                 </div>
             </div>
@@ -114,7 +114,7 @@
 
         <div class="profile-actions">
             <a href="{{ url_for('index.logout') }}" class="profile-action-btn">
-                <i class="bi bi-box-arrow-right"></i> 退出系统
+                <i class="bi bi-box-arrow-right"></i> {{ _('Logout') }}
             </a>
         </div>
     </div>

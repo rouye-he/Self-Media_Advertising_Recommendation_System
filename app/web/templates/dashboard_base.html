@@ -27,6 +27,17 @@
             <div class="user-details">
                 <h3>{% block user_name %}用户名{% endblock %}</h3>
                 <p>{% block user_role %}用户角色{% endblock %}</p>
+                <!-- 语言切换按钮 -->
+                <div class="language-switcher mt-2">
+                    <div class="btn-group btn-group-sm" role="group">
+                        <a href="{{ url_for('index.set_language', language='zh') }}" 
+                           class="btn btn-outline-light {% if get_locale() == 'zh' %}active{% endif %}" 
+                           title="中文">中</a>
+                        <a href="{{ url_for('index.set_language', language='en') }}" 
+                           class="btn btn-outline-light {% if get_locale() == 'en' %}active{% endif %}" 
+                           title="English">EN</a>
+                    </div>
+                </div>
             </div>
         </div>
         <div class="sidebar-nav">

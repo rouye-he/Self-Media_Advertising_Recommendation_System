@@ -1,6 +1,6 @@
 {% extends "collaborator/base.html" %}
 
-{% block title %}合作者 - 广告机会{% endblock %}
+{% block title %}{{ _('Collaborator') }} - {{ _('Ad Opportunities') }}{% endblock %}
 
 {% block head %}
 {{ super() }}
@@ -9,23 +9,23 @@
 
 {% block dashboard_content %}
 <div class="container-fluid mt-4">
-    <h2>广告机会</h2>
+    <h2>{{ _('Ad Opportunities') }}</h2>
     
     <!-- 横向导航栏 -->
     <ul class="nav nav-tabs mb-4">
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'list' %}active{% endif %}" href="{{ url_for('collaborator.ad_opportunities_list') }}">
-                <i class="bi bi-list-ul"></i> 任务列表
+                <i class="bi bi-list-ul"></i> {{ _('Task List') }}
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'favorites' %}active{% endif %}" href="{{ url_for('collaborator.ad_opportunities_favorites') }}">
-                <i class="bi bi-star"></i> 收藏任务
+                <i class="bi bi-star"></i> {{ _('Favorite Tasks') }}
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'history' %}active{% endif %}" href="{{ url_for('collaborator.ad_opportunities_history') }}">
-                <i class="bi bi-clock-history"></i> 浏览记录
+                <i class="bi bi-clock-history"></i> {{ _('Browse History') }}
             </a>
         </li>
     </ul>
@@ -35,7 +35,7 @@
         {% block opportunities_content %}
         <!-- 默认内容 -->
         <div class="alert alert-info">
-            <i class="bi bi-info-circle"></i> 请从上方选择您要查看的内容
+            <i class="bi bi-info-circle"></i> {{ _('Please select the content you want to view from above') }}
         </div>
         {% endblock %}
     </div>

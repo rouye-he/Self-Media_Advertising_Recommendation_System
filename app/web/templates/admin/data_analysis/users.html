@@ -5,33 +5,33 @@
     <div class="col-md-12 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-people-fill me-2"></i>用户概览</h5>
+                <h5><i class="bi bi-people-fill me-2"></i>{{ _("User Overview") }}</h5>
             </div>
             <div class="card-body">
                 <div class="profile-stats-grid">
                     <div class="profile-stat-card">
                         <div class="profile-stat-value" id="total-users">-</div>
-                        <div class="profile-stat-label">总用户数</div>
+                        <div class="profile-stat-label">{{ _("Total Users") }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value" id="total-advertisers">-</div>
-                        <div class="profile-stat-label">广告主数量</div>
+                        <div class="profile-stat-label">{{ _("Advertiser Count") }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value" id="total-collaborators">-</div>
-                        <div class="profile-stat-label">合作者数量</div>
+                        <div class="profile-stat-label">{{ _("Collaborator Count") }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value" id="active-users">-</div>
-                        <div class="profile-stat-label">最近活跃用户</div>
+                        <div class="profile-stat-label">{{ _("Recently Active Users") }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value" id="new-users-month">-</div>
-                        <div class="profile-stat-label">本月新增用户</div>
+                        <div class="profile-stat-label">{{ _("New Users This Month") }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value" id="conversion-rate">-</div>
-                        <div class="profile-stat-label">用户转化率</div>
+                        <div class="profile-stat-label">{{ _("User Conversion Rate") }}</div>
                     </div>
                 </div>
             </div>
@@ -43,7 +43,7 @@
     <div class="col-md-6 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-graph-up me-2"></i>用户增长趋势</h5>
+                <h5><i class="bi bi-graph-up me-2"></i>{{ _("User Growth Trend") }}</h5>
             </div>
             <div class="card-body" style="height: 400px;">
                 <canvas id="userGrowthChart"></canvas>
@@ -53,7 +53,7 @@
     <div class="col-md-6 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-pie-chart-fill me-2"></i>用户类型分布</h5>
+                <h5><i class="bi bi-pie-chart-fill me-2"></i>{{ _("User Type Distribution") }}</h5>
             </div>
             <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                 <canvas id="userTypeChart"></canvas>
@@ -66,7 +66,7 @@
     <div class="col-md-12 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-geo-alt-fill me-2"></i>合作者平台分布</h5>
+                <h5><i class="bi bi-geo-alt-fill me-2"></i>{{ _("Collaborator Platform Distribution") }}</h5>
             </div>
             <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">                <canvas id="platformDistributionChart"></canvas>
             </div>
@@ -78,7 +78,7 @@
     <div class="col-md-6 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-star-fill me-2"></i>合作者粉丝数分布</h5>
+                <h5><i class="bi bi-star-fill me-2"></i>{{ _("Collaborator Follower Distribution") }}</h5>
             </div>
             <div class="card-body" style="height: 400px;">
                 <canvas id="followerDistributionChart"></canvas>
@@ -88,7 +88,7 @@
     <div class="col-md-6 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-tags-fill me-2"></i>广告主行业分布</h5>
+                <h5><i class="bi bi-tags-fill me-2"></i>{{ _("Advertiser Industry Distribution") }}</h5>
             </div>
             <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                 <canvas id="industryDistributionChart"></canvas>
@@ -101,7 +101,7 @@
     <div class="col-md-12 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-activity me-2"></i>用户活跃度分析</h5>
+                <h5><i class="bi bi-activity me-2"></i>{{ _("User Activity Analysis") }}</h5>
             </div>
             <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                 <canvas id="userActivityChart"></canvas>
@@ -114,7 +114,7 @@
     <div class="col-md-6 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-currency-dollar me-2"></i>广告主预算范围分布</h5>
+                <h5><i class="bi bi-currency-dollar me-2"></i>{{ _("Advertiser Budget Range Distribution") }}</h5>
             </div>
             <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                 <canvas id="budgetDistributionChart"></canvas>
@@ -124,7 +124,7 @@
     <div class="col-md-6 mb-4">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5><i class="bi bi-clipboard-data me-2"></i>合作者内容领域分布</h5>
+                <h5><i class="bi bi-clipboard-data me-2"></i>{{ _("Collaborator Content Domain Distribution") }}</h5>
             </div>
             <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                 <canvas id="contentDomainChart"></canvas>

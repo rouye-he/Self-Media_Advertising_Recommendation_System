@@ -4,18 +4,17 @@
 
 {% block dashboard_content %}
 <div class="container-fluid mt-4">
-    <h2>仪表盘概览</h2>
+    <h2>{{ _("Dashboard Overview") }}</h2>
     
     <!-- 横向导航栏 -->
     <ul class="nav nav-tabs mt-3">
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'realtime' %}active{% endif %}" href="{{ url_for('admin.dashboard_realtime') }}">
-                <i class="bi bi-activity"></i> 实时监控
-            </a>
+                <i class="bi bi-activity"></i>{{ _("Real-time Monitoring") }}</a>
         </li>
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'send_notifications' %}active{% endif %}" href="{{ url_for('admin.dashboard_send_notifications') }}">
-                <i class="bi bi-bell"></i> 发送通知
+                <i class="bi bi-bell"></i> {{ _("Send Notification") }}
             </a>
         </li>
     </ul>

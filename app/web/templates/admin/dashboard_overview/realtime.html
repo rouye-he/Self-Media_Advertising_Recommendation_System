@@ -14,9 +14,9 @@
         <div class="col-xl-6 mb-4">
             <div class="profile-info-card" style="height: 400px; overflow-y: auto;">
                 <div class="card-header d-flex justify-content-between align-items-center">
-                    <span>最近活动</span>
+                    <span>{{ _("Recent Activities") }}</span>
                     <button class="btn btn-sm btn-outline-light" id="refresh-activities">
-                        <i class="bi bi-arrow-repeat"></i> 刷新
+                        <i class="bi bi-arrow-repeat"></i> {{ _("Refresh") }}
                     </button>
                 </div>
                 <div class="card-body p-0">
@@ -36,7 +36,7 @@
         <div class="col-xl-6 mb-4">
             <div class="profile-info-card" style="height: 400px; overflow-y: auto;">
                 <div class="card-header">
-                    <span>今日活动分布</span>
+                    <span>{{ _("Today's Activity Distribution") }}</span>
                 </div>
                 <div class="card-body" style="height: 300px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="realtime-activity-chart"></canvas>
@@ -49,7 +49,7 @@
         <!-- 左侧 - 实时用户分布 -->
         <div class="col-xl-6 mb-4">
             <div class="profile-info-card" style="height: 400px; overflow-y: auto;">
-                <div class="card-header">用户在线分布</div>
+                <div class="card-header">{{ _("User Online Distribution") }}</div>
                 <div class="card-body" style="height: 300px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="user-distribution-chart"></canvas>
                 </div>
@@ -59,7 +59,7 @@
         <!-- 右侧 - 广告任务状态 -->
         <div class="col-xl-6 mb-4">
             <div class="profile-info-card" style="height: 400px; overflow-y: auto;">
-                <div class="card-header">任务状态实时监控</div>
+                <div class="card-header">{{ _("Task Status Real-time Monitoring") }}</div>
                 <div class="card-body" style="height: 300px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="task-status-chart"></canvas>
                 </div>
@@ -72,9 +72,9 @@
         <div class="col-12 mb-4">
             <div class="profile-info-card" style="height: 500px; overflow-y: auto;">
                 <div class="card-header d-flex justify-content-between align-items-center">
-                    <span>最近交易记录</span>
+                    <span>{{ _("Recent Transaction Records") }}</span>
                     <button class="btn btn-sm btn-outline-light" id="refresh-transactions">
-                        <i class="bi bi-arrow-repeat"></i> 刷新
+                        <i class="bi bi-arrow-repeat"></i> {{ _("Refresh") }}
                     </button>
                 </div>
                 <div class="card-body p-0">
@@ -82,12 +82,12 @@
                         <table class="table table-hover mb-0">
                             <thead class="table-light">
                                 <tr>
-                                    <th>交易ID</th>
-                                    <th>用户</th>
-                                    <th>类型</th>
-                                    <th>金额</th>
-                                    <th>描述</th>
-                                    <th>状态</th>
+                                    <th>{{ _("Transaction ID") }}</th>
+                                    <th>{{ _("User") }}</th>
+                                    <th>{{ _("Type") }}</th>
+                                    <th>{{ _("Amount") }}</th>
+                                    <th>{{ _("Description") }}</th>
+                                    <th>{{ _("Status") }}</th>
                                     <th>时间</th>
                                 </tr>
                             </thead>

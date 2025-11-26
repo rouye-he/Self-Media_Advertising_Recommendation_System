@@ -439,7 +439,7 @@
     <!-- 返回按钮 -->
     <div class="task-detail-nav">
         <a href="{{ url_for('collaborator.ad_opportunities_list') }}" class="task-detail-back">
-            <i class="bi bi-arrow-left"></i> 返回任务列表
+            <i class="bi bi-arrow-left"></i> {{ _('Back to Task List') }}
         </a>
     </div>
 
@@ -449,16 +449,16 @@
             <h1 class="task-detail-title">{{ task.title }}</h1>
             <div class="task-detail-meta">
                 <span class="task-detail-meta-item">
-                    <i class="bi bi-calendar"></i> 发布时间: {{ task.created_at|date }}
+                    <i class="bi bi-calendar"></i> {{ _('Published') }}: {{ task.created_at|date }}
                 </span>
                 <span class="task-detail-meta-item">
-                    <i class="bi bi-calendar-check"></i> 截止时间: {{ task.deadline|date }}
+                    <i class="bi bi-calendar-check"></i> {{ _('Deadline') }}: {{ task.deadline|date }}
                 </span>
                 <span class="task-detail-meta-item">
-                    <i class="bi bi-eye"></i> 浏览: {{ task.views_count }}
+                    <i class="bi bi-eye"></i> {{ _('Views') }}: {{ task.views_count }}
                 </span>
                 <span class="task-detail-meta-item">
-                    <i class="bi bi-people"></i> 申请: {{ task.applications_count }}
+                    <i class="bi bi-people"></i> {{ _('Applications') }}: {{ task.applications_count }}
                 </span>
             </div>
         </div>
@@ -469,7 +469,7 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-cash-coin"></i>
                     </div>
-                    <h2 class="profile-inner-card-title task-detail-section-title">任务预算</h2>
+                    <h2 class="profile-inner-card-title task-detail-section-title">{{ _('Task Budget') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="task-detail-budget profile-stat-value">¥ {{ task.budget|number_format }}</div>
@@ -481,7 +481,7 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-file-text"></i>
                     </div>
-                    <h2 class="profile-inner-card-title task-detail-section-title">任务描述</h2>
+                    <h2 class="profile-inner-card-title task-detail-section-title">{{ _('Task Description') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="task-detail-description">
@@ -495,14 +495,14 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-list-check"></i>
                     </div>
-                    <h2 class="profile-inner-card-title task-detail-section-title">任务要求</h2>
+                    <h2 class="profile-inner-card-title task-detail-section-title">{{ _('Task Requirements') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="task-detail-requirements">
                         {% if task.requirements %}
                             {{ task.requirements|nl2br }}
                         {% else %}
-                            <p class="task-detail-no-content">广告主未提供详细要求</p>
+                            <p class="task-detail-no-content">{{ _('Advertiser has not provided detailed requirements') }}</p>
                         {% endif %}
                     </div>
                 </div>
@@ -513,14 +513,14 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-people"></i>
                     </div>
-                    <h2 class="profile-inner-card-title task-detail-section-title">目标受众</h2>
+                    <h2 class="profile-inner-card-title task-detail-section-title">{{ _('Target Audience') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="task-detail-audience">
                         {% if task.target_audience %}
                             {{ task.target_audience|nl2br }}
                         {% else %}
-                            <p class="task-detail-no-content">广告主未提供目标受众信息</p>
+                            <p class="task-detail-no-content">{{ _('Advertiser has not provided target audience information') }}</p>
                         {% endif %}
                     </div>
                 </div>
@@ -531,7 +531,7 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-tag"></i>
                     </div>
-                    <h2 class="profile-inner-card-title task-detail-section-title">任务标签</h2>
+                    <h2 class="profile-inner-card-title task-detail-section-title">{{ _('Task Tags') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="task-detail-tags">
@@ -561,7 +561,7 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-building"></i>
                     </div>
-                    <h2 class="profile-inner-card-title task-detail-section-title">广告主信息</h2>
+                    <h2 class="profile-inner-card-title task-detail-section-title">{{ _('Advertiser Information') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-info-row">
@@ -577,19 +577,19 @@
                         
                         <div class="profile-info-group">
                             <div class="profile-info-item">
-                                <span class="profile-info-label">广告主</span>
+                                <span class="profile-info-label">{{ _('Advertiser') }}</span>
                                 <span class="profile-info-value">{{ task.advertiser_name }}</span>
                             </div>
                             <div class="profile-info-item">
-                                <span class="profile-info-label">公司名称</span>
+                                <span class="profile-info-label">{{ _('Company Name') }}</span>
                                 <span class="profile-info-value">{{ task.company_name }}</span>
                             </div>
                             <div class="profile-info-item">
-                                <span class="profile-info-label">历史合作</span>
+                                <span class="profile-info-label">{{ _('Historical Collaborations') }}</span>
                                 <span class="profile-info-value">{{ task.previous_collaboration_count|default(0) }}</span>
                             </div>
                             <div class="profile-info-item">
-                                <span class="profile-info-label">平均预算</span>
+                                <span class="profile-info-label">{{ _('Average Budget') }}</span>
                                 <span class="profile-info-value">¥{{ task.average_budget|default(0)|number_format }}</span>
                             </div>
                         </div>
@@ -597,10 +597,10 @@
                     
                     <div class="collaborator-list-card-actions">
                         <a href="{{ url_for('collaborator.advertiser_detail', advertiser_id=task.advertiser_id) }}" class="collaborator-list-action collaborator-list-action-view" style="text-decoration: none;">
-                            <i class="bi bi-info-circle"></i> 广告主详情
+                            <i class="bi bi-info-circle"></i> {{ _('Advertiser Details') }}
                         </a>
                         <a class="collaborator-list-action collaborator-list-action-invite apply-btn" data-id="{{ task.id }}" data-advertiser-id="{{ task.advertiser_id }}" data-advertiser-name="{{ task.advertiser_name }}" style="text-decoration: none;">
-                            <i class="bi bi-send"></i> 申请合作
+                            <i class="bi bi-send"></i> {{ _('Apply for Collaboration') }}
                         </a>
                         <button class="collaborator-list-favorite {{ 'active' if is_favorite else '' }}" data-id="{{ task.id }}">
                             <i class="bi {{ 'bi-heart-fill' if is_favorite else 'bi-heart' }}"></i>

@@ -3,13 +3,14 @@
 {% block head %}
 {{ super() }}
 <link rel="stylesheet" href="{{ url_for('static', filename='css/components/collaboration_request_card.css') }}">
+<script src="{{ url_for('static', filename='js/i18n.js') }}"></script>
 {% endblock %}
 
 {% block messages_content %}
 <div class="request-list-container">
     <div class="request-list-group">
         <h2 class="request-list-group-title">
-            <i class="bi bi-person-heart"></i> 我的关注列表
+            <i class="bi bi-person-heart"></i> {{ _('My Following List') }}
         </h2>
         
         <div class="request-list-row">
@@ -38,20 +39,20 @@
                         
                         <div class="request-card-body">
                             <div class="request-card-task-title">
-                                <i class="bi bi-graph-up"></i> 统计数据
+                                <i class="bi bi-graph-up"></i> {{ _('Statistics') }}
                             </div>
                             <div class="request-card-message">
-                                粉丝: {{ collaborator.followers_count|number_format }} | 历史合作: {{ collaborator.previous_collaboration_count }}
+                                {{ _('Followers') }}: {{ collaborator.followers_count|number_format }} | {{ _('Historical Collaborations') }}: {{ collaborator.previous_collaboration_count }}
                             </div>
                         </div>
                         
                         <div class="request-card-footer">
                             <div class="request-card-actions">
                                 <a href="{{ url_for('advertiser.collaborator_detail', id=collaborator.id) }}" class="request-card-action-btn request-card-view-btn" style="text-decoration: none;">
-                                    <i class="bi bi-eye"></i> 查看资料
+                                    <i class="bi bi-eye"></i> {{ _('View Profile') }}
                                 </a>
                                 <button class="request-card-action-btn request-card-reject-btn unfollow-action" data-id="{{ collaborator.id }}">
-                                    <i class="bi bi-person-dash"></i> 取消关注
+                                    <i class="bi bi-person-dash"></i> {{ _('Unfollow') }}
                                 </button>
                             </div>
                         </div>
@@ -60,10 +61,10 @@
             {% else %}
                 <div class="request-list-empty">
                     <i class="bi bi-person-plus"></i>
-                    <div class="request-list-empty-title">您还没有关注任何合作者</div>
-                    <p class="request-list-empty-text">您可以通过浏览合作者列表页面寻找并关注感兴趣的合作者，建立长期合作关系。</p>
+                    <div class="request-list-empty-title">{{ _('You have not followed any collaborators yet') }}</div>
+                    <p class="request-list-empty-text">{{ _('You can browse the collaborator list to find and follow collaborators you are interested in to establish long-term cooperation') }}</p>
                     <a href="{{ url_for('advertiser.collaborator_search_list') }}" class="request-card-action-btn request-card-accept-btn mt-3">
-                        <i class="bi bi-search"></i> 寻找合作者
+                        <i class="bi bi-search"></i> {{ _('Find Collaborators') }}
                     </a>
                 </div>
             {% endif %}
@@ -111,19 +112,19 @@ document.addEventListener('DOMContentLoaded', function() {
                                         <div class="request-list-empty-title">您还没有关注任何合作者</div>
                                         <p class="request-list-empty-text">您可以通过浏览合作者列表页面寻找并关注感兴趣的合作者，建立长期合作关系。</p>
                                         <a href="{{ url_for('advertiser.collaborator_search_list') }}" class="request-card-action-btn request-card-accept-btn mt-3">
-                                            <i class="bi bi-search"></i> 寻找合作者
+                                            <i class="bi bi-search"></i> {{ _('Find Collaborators') }}
                                         </a>
                                     </div>
                                 `;
                             }
                         }, 500);
                     } else {
-                        alert('取消关注失败，请稍后重试');
+                        alert(window.t ? window.t('Failed to cancel follow, please try again later') : '取消关注失败，请稍后重试');
                     }
                 })
                 .catch(error => {
                     console.error('Error:', error);
-                    alert('网络错误，请稍后重试');
+                    alert(window.t ? window.t('Network error, please try again later') : '网络错误，请稍后重试');
                 });
             }
         });

@@ -9,7 +9,7 @@
 <div class="request-list-container">
     <div class="request-list-group">
         <h2 class="request-list-group-title">
-            <i class="bi bi-person-heart"></i> 我的关注列表
+            <i class="bi bi-person-heart"></i> {{ _('My Following List') }}
         </h2>
         
         <div class="request-list-row">
@@ -38,20 +38,20 @@
                         
                         <div class="request-card-body">
                             <div class="request-card-task-title">
-                                <i class="bi bi-graph-up"></i> 合作统计
+                                <i class="bi bi-graph-up"></i> {{ _('Collaboration Statistics') }}
                             </div>
                             <div class="request-card-message">
-                                历史合作: {{ advertiser.previous_collaboration_count }} | 平均预算: ¥{{ advertiser.average_budget|number_format }}
+                                {{ _('Historical Collaborations') }}: {{ advertiser.previous_collaboration_count }} | {{ _('Average Budget') }}: ¥{{ advertiser.average_budget|number_format }}
                             </div>
                         </div>
                         
                         <div class="request-card-footer">
                             <div class="request-card-actions">
                                 <a href="{{ url_for('collaborator.advertiser_detail', advertiser_id=advertiser.id) }}" class="request-card-action-btn request-card-view-btn" style="text-decoration: none;">
-                                    <i class="bi bi-person-lines-fill"></i> 查看资料
+                                    <i class="bi bi-person-lines-fill"></i> {{ _('View Profile') }}
                                 </a>
                                 <button class="request-card-action-btn request-card-reject-btn unfollow-action" data-id="{{ advertiser.id }}">
-                                    <i class="bi bi-person-dash"></i> 取消关注
+                                    <i class="bi bi-person-dash"></i> {{ _('Unfollow') }}
                                 </button>
                             </div>
                         </div>
@@ -60,10 +60,10 @@
             {% else %}
                 <div class="request-list-empty">
                     <i class="bi bi-person-plus"></i>
-                    <div class="request-list-empty-title">您还没有关注任何广告主</div>
-                    <p class="request-list-empty-text">您可以通过浏览广告任务机会页面寻找并关注感兴趣的广告主，建立长期合作关系。</p>
+                    <div class="request-list-empty-title">{{ _('You have not followed any advertisers yet') }}</div>
+                    <p class="request-list-empty-text">{{ _('You can browse the ad opportunities page to find and follow advertisers you are interested in, establishing long-term partnerships.') }}</p>
                     <a href="{{ url_for('collaborator.ad_opportunities_list') }}" class="request-card-action-btn request-card-accept-btn mt-3">
-                        <i class="bi bi-search"></i> 浏览广告任务
+                        <i class="bi bi-search"></i> {{ _('Browse Ad Tasks') }}
                     </a>
                 </div>
             {% endif %}
@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const advertiserId = this.getAttribute('data-id');
             const card = this.closest('.request-card');
             
-            if (confirm('确定要取消关注此广告主吗？')) {
+            if (confirm(window.t('Are you sure you want to unfollow this advertiser?'))) {
                 fetch(`/collaborator/api/follow/remove/${advertiserId}`, {
                     method: 'POST',
                     headers: {
@@ -108,22 +108,22 @@ document.addEventListener('DOMContentLoaded', function() {
                                 listRow.innerHTML = `
                                     <div class="request-list-empty">
                                         <i class="bi bi-person-plus"></i>
-                                        <div class="request-list-empty-title">您还没有关注任何广告主</div>
-                                        <p class="request-list-empty-text">您可以通过浏览广告任务机会页面寻找并关注感兴趣的广告主，建立长期合作关系。</p>
+                                        <div class="request-list-empty-title">${window.t('You have not followed any advertisers yet')}</div>
+                                        <p class="request-list-empty-text">${window.t('You can browse the ad opportunities page to find and follow advertisers you are interested in, establishing long-term partnerships.')}</p>
                                         <a href="{{ url_for('collaborator.ad_opportunities_list') }}" class="request-card-action-btn request-card-accept-btn mt-3">
-                                            <i class="bi bi-search"></i> 浏览广告任务
+                                            <i class="bi bi-search"></i> ${window.t('Browse Ad Tasks')}
                                         </a>
                                     </div>
                                 `;
                             }
                         }, 500);
                     } else {
-                        alert('取消关注失败，请稍后重试');
+                        alert(window.t('Failed to unfollow, please try again later'));
                     }
                 })
                 .catch(error => {
                     console.error('Error:', error);
-                    alert('网络错误，请稍后重试');
+                    alert(window.t('Network error, please try again later'));
                 });
             }
         });

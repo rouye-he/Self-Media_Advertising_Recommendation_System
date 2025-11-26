@@ -4,10 +4,10 @@
 <div class="collaborator-list-container">
     <!-- 页面标题和操作按钮 -->
     <div class="collaborator-list-header">
-        <h1 class="collaborator-list-title">最近浏览的合作者</h1>
+        <h1 class="collaborator-list-title">{{ _('Recently Viewed Collaborators') }}</h1>
         <div class="collaborator-list-actions">
             <a href="{{ url_for('advertiser.collaborator_search_list') }}" class="collaborator-list-action-btn">
-                <i class="bi bi-search"></i> 搜索更多合作者
+                <i class="bi bi-search"></i> {{ _('Search More Collaborators') }}
             </a>
         </div>
     </div>
@@ -25,23 +25,23 @@
                     {% endif %}
                     <div class="collaborator-list-card-info">
                         <div class="collaborator-list-name">{{ collaborator.username }}</div>
-                        <div class="collaborator-list-platform-tag">{{ collaborator.platform or '未设置平台' }}</div>
-                        <div class="collaborator-list-followers">粉丝数: <span>{{ collaborator.followers_count|default(0)|number_format }}</span></div>
+                        <div class="collaborator-list-platform-tag">{{ collaborator.platform or _('Platform not set') }}</div>
+                        <div class="collaborator-list-followers">{{ _('Followers') }}: <span>{{ collaborator.followers_count|default(0)|number_format }}</span></div>
                     </div>
                 </div>
                 <div class="collaborator-list-card-body">
                     <div class="collaborator-list-stats">
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ collaborator.likes_count|default(0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">获赞</span>
+                            <span class="collaborator-list-stat-label">{{ _('Likes') }}</span>
                         </div>
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ collaborator.comments_count|default(0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">评论</span>
+                            <span class="collaborator-list-stat-label">{{ _('Comments') }}</span>
                         </div>
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ collaborator.shares_count|default(0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">分享</span>
+                            <span class="collaborator-list-stat-label">{{ _('Shares') }}</span>
                         </div>
                     </div>
                     <div class="collaborator-list-tags">
@@ -57,12 +57,12 @@
                     </div>
                     <div class="collaborator-list-meta">
                         <span class="collaborator-list-view-time">
-                            <i class="bi bi-clock"></i> 浏览时间: {{ collaborator.last_viewed_at|date_time }}
+                            <i class="bi bi-clock"></i> {{ _('Viewed at') }}: {{ collaborator.last_viewed_at|date_time }}
                         </span>
                     </div>
                     <div class="collaborator-list-card-actions">
-                        <a href="{{ url_for('advertiser.collaborator_detail', id=collaborator.id) }}" class="collaborator-list-action collaborator-list-action-view" style="text-decoration: none;">查看详情</a>
-                        <a class="collaborator-list-action collaborator-list-action-invite invite-btn" data-id="{{ collaborator.id }}" data-name="{{ collaborator.username }}" style="text-decoration: none;">邀请合作</a>
+                        <a href="{{ url_for('advertiser.collaborator_detail', id=collaborator.id) }}" class="collaborator-list-action collaborator-list-action-view" style="text-decoration: none;">{{ _('View Details') }}</a>
+                        <a class="collaborator-list-action collaborator-list-action-invite invite-btn" data-id="{{ collaborator.id }}" data-name="{{ collaborator.username }}" style="text-decoration: none;">{{ _('Invite Collaboration') }}</a>
                     </div>
                 </div>
             </div>
@@ -70,10 +70,10 @@
         {% else %}
             <div class="collaborator-list-empty">
                 <i class="bi bi-clock-history"></i>
-                <h3 class="collaborator-list-empty-title">您还没有浏览过任何合作者</h3>
-                <p class="collaborator-list-empty-text">可以在合作者列表中找到您感兴趣的合作者并查看详情</p>
+                <h3 class="collaborator-list-empty-title">{{ _('You have not viewed any collaborators yet') }}</h3>
+                <p class="collaborator-list-empty-text">{{ _('You can find and view collaborators you are interested in from the collaborator list') }}</p>
                 <a href="{{ url_for('advertiser.collaborator_search_list') }}" class="btn btn-primary mt-3">
-                    <i class="bi bi-search me-1"></i> 寻找合作者
+                    <i class="bi bi-search me-1"></i> {{ _('Find Collaborators') }}
                 </a>
             </div>
         {% endif %}

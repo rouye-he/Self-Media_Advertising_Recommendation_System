@@ -4,15 +4,23 @@ from app.dao.user_dao import user_dao
 class AuthService:
     def verify_login(self, username, password, role=None):
         """验证用户登录"""
+        print(f"[DEBUG] 尝试登录: username={username}, role={role}")
+        
         # 根据角色查询用户
         user = user_dao.get_user_by_username(username, role)
+        print(f"[DEBUG] 查询到的用户: {user}")
+        
         if not user:
+            print(f"[DEBUG] 用户不存在")
             return None
         
         # 验证密码
+        print(f"[DEBUG] 验证密码: 输入={password}, 存储={user.get('password')}")
         if not self._verify_password(password, user.get('password')):
+            print(f"[DEBUG] 密码验证失败")
             return None
         
+        print(f"[DEBUG] 登录验证成功")
         # 更新最后登录时间
         user_dao.update_last_login(user['id'], user['role'])
             

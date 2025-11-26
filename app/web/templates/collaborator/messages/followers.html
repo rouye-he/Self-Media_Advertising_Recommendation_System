@@ -9,7 +9,7 @@
 <div class="request-list-container">
     <div class="request-list-group">
         <h2 class="request-list-group-title">
-            <i class="bi bi-people"></i> 我的粉丝列表
+            <i class="bi bi-people"></i> {{ _('My Followers List') }}
         </h2>
         
         <div class="request-list-row">
@@ -38,21 +38,21 @@
                         
                         <div class="request-card-body">
                             <div class="request-card-task-title">
-                                <i class="bi bi-graph-up"></i> 合作统计
+                                <i class="bi bi-graph-up"></i> {{ _('Collaboration Statistics') }}
                             </div>
                             <div class="request-card-message">
-                                历史合作: {{ advertiser.previous_collaboration_count }} | 平均预算: ¥{{ advertiser.average_budget|number_format }}
+                                {{ _('Historical Collaborations') }}: {{ advertiser.previous_collaboration_count }} | {{ _('Average Budget') }}: ¥{{ advertiser.average_budget|number_format }}
                             </div>
                         </div>
                         
                         <div class="request-card-footer">
                             <div class="request-card-actions">
                                 <a href="{{ url_for('collaborator.advertiser_detail', advertiser_id=advertiser.id) }}" class="request-card-action-btn request-card-view-btn" style="text-decoration: none;">
-                                    <i class="bi bi-person-lines-fill"></i> 查看资料
+                                    <i class="bi bi-person-lines-fill"></i> {{ _('View Profile') }}
                                 </a>
                                 <button class="request-card-action-btn {% if advertiser.is_following %}request-card-cancel-btn{% else %}request-card-accept-btn{% endif %} follow-action" data-id="{{ advertiser.id }}">
                                     <i class="bi {% if advertiser.is_following %}bi-person-check-fill{% else %}bi-person-plus{% endif %}"></i> 
-                                    {% if advertiser.is_following %}已关注{% else %}回关{% endif %}
+                                    {% if advertiser.is_following %}{{ _('Following') }}{% else %}{{ _('Follow Back') }}{% endif %}
                                 </button>
                             </div>
                         </div>
@@ -61,10 +61,10 @@
             {% else %}
                 <div class="request-list-empty">
                     <i class="bi bi-people"></i>
-                    <div class="request-list-empty-title">还没有广告主关注您</div>
-                    <p class="request-list-empty-text">随着您发布更多优质内容和建立更多合作关系，会有更多的广告主关注您的账号。</p>
+                    <div class="request-list-empty-title">{{ _('No advertisers are following you yet') }}</div>
+                    <p class="request-list-empty-text">{{ _('As you publish more quality content and build more partnerships, more advertisers will follow your account.') }}</p>
                     <a href="{{ url_for('collaborator.ad_opportunities_list') }}" class="request-card-action-btn request-card-accept-btn mt-3">
-                        <i class="bi bi-search"></i> 浏览广告任务
+                        <i class="bi bi-search"></i> {{ _('Browse Ad Tasks') }}
                     </a>
                 </div>
             {% endif %}
@@ -97,14 +97,14 @@ document.addEventListener('DOMContentLoaded', function() {
                     if (data.status === 'success') {
                         this.classList.remove('request-card-cancel-btn');
                         this.classList.add('request-card-accept-btn');
-                        this.innerHTML = '<i class="bi bi-person-plus"></i> 回关';
+                        this.innerHTML = `<i class="bi bi-person-plus"></i> ${window.t('Follow Back')}`;
                     } else {
-                        alert('取消关注失败，请稍后重试');
+                        alert(window.t('Failed to unfollow, please try again later'));
                     }
                 })
                 .catch(error => {
                     console.error('Error:', error);
-                    alert('网络错误，请稍后重试');
+                    alert(window.t('Network error, please try again later'));
                 });
             } else {
                 // 添加关注
@@ -119,14 +119,14 @@ document.addEventListener('DOMContentLoaded', function() {
                     if (data.status === 'success') {
                         this.classList.remove('request-card-accept-btn');
                         this.classList.add('request-card-cancel-btn');
-                        this.innerHTML = '<i class="bi bi-person-check-fill"></i> 已关注';
+                        this.innerHTML = `<i class="bi bi-person-check-fill"></i> ${window.t('Following')}`;
                     } else {
-                        alert('关注失败，请稍后重试');
+                        alert(window.t('Failed to follow, please try again later'));
                     }
                 })
                 .catch(error => {
                     console.error('Error:', error);
-                    alert('网络错误，请稍后重试');
+                    alert(window.t('Network error, please try again later'));
                 });
             }
         });

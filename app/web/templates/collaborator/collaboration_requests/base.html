@@ -1,6 +1,6 @@
 {% extends "collaborator/base.html" %}
 
-{% block title %}合作者 - 合作邀请{% endblock %}
+{% block title %}{{ _('Collaborator') }} - {{ _('Collaboration Invitations') }}{% endblock %}
 
 {% block head %}
 {{ super() }}
@@ -17,18 +17,18 @@
 
 {% block dashboard_content %}
 <div class="container-fluid mt-4">
-    <h2>合作邀请</h2>
+    <h2>{{ _('Collaboration Invitations') }}</h2>
     
     <!-- 横向导航栏 -->
     <ul class="nav nav-tabs mb-4">
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'sent' %}active{% endif %}" href="{{ url_for('collaborator.collaboration_requests_sent') }}">
-                <i class="bi bi-arrow-up-right"></i> 已发送
+                <i class="bi bi-arrow-up-right"></i> {{ _('Sent') }}
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'received' %}active{% endif %}" href="{{ url_for('collaborator.collaboration_requests_received') }}">
-                <i class="bi bi-arrow-down-left"></i> 已收到
+                <i class="bi bi-arrow-down-left"></i> {{ _('Received') }}
                 {% if pending_invitations_count and pending_invitations_count > 0 %}
                 <span class="badge bg-danger rounded-pill">{{ pending_invitations_count }}</span>
                 {% endif %}
@@ -41,7 +41,7 @@
         {% block requests_content %}
         <!-- 默认内容 -->
         <div class="alert alert-info">
-            <i class="bi bi-info-circle"></i> 请从上方选择您要查看的内容
+            <i class="bi bi-info-circle"></i> {{ _('Please select the content you want to view from above') }}
         </div>
         {% endblock %}
     </div>

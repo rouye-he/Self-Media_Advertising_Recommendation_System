@@ -1,6 +1,6 @@
 {% extends "advertiser/base.html" %}
 
-{% block title %}广告主 - 首页{% endblock %}
+{% block title %}{{ _('Advertiser') }} - {{ _('Home') }}{% endblock %}
 
 {% block head %}
 {{ super() }}
@@ -8,23 +8,23 @@
 {% endblock %}
 
 {% block dashboard_content %}
-<h2>广告主首页</h2>
+<h2>{{ _('Advertiser') }} {{ _('Home') }}</h2>
 
 <!-- 横向导航栏 -->
 <ul class="nav nav-tabs mb-4">
     <li class="nav-item">
         <a class="nav-link {% if active_tab == 'overview' %}active{% endif %}" href="{{ url_for('advertiser.home_overview') }}">
-            <i class="bi bi-bar-chart"></i> 数据概览
+            <i class="bi bi-bar-chart"></i> {{ _('Data Overview') }}
         </a>
     </li>
     <li class="nav-item">
         <a class="nav-link {% if active_tab == 'recommended' %}active{% endif %}" href="{{ url_for('advertiser.home_recommended') }}">
-            <i class="bi bi-people"></i> 推荐合作者
+            <i class="bi bi-people"></i> {{ _('Recommended Collaborators') }}
         </a>
     </li>
     <li class="nav-item">
         <a class="nav-link {% if active_tab == 'notifications' %}active{% endif %}" href="{{ url_for('advertiser.home_notifications') }}">
-            <i class="bi bi-bell"></i> 平台通知
+            <i class="bi bi-bell"></i> {{ _('Platform Notifications') }}
         </a>
     </li>
 </ul>
@@ -34,7 +34,7 @@
     {% block home_content %}
     <!-- 默认内容 -->
     <div class="alert alert-info">
-        请从上方选择您要查看的内容
+        {{ _('Please select the content you want to view from above') }}
     </div>
     {% endblock %}
 </div>

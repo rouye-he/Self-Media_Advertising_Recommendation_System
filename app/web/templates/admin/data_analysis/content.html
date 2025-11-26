@@ -14,11 +14,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #4b6cb7, #182848);">
                         <i class="bi bi-file-earmark-text"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">广告任务总数</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Total Ad Tasks") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="total-tasks-count">0</div>
-                    <div class="profile-stat-label">个任务</div>
+                    <div class="profile-stat-label">{{ _("Tasks") }}</div>
                 </div>
             </div>
         </div>
@@ -28,11 +28,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
                         <i class="bi bi-eye"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">总浏览量</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Total Views") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="total-views-count">0</div>
-                    <div class="profile-stat-label">次浏览</div>
+                    <div class="profile-stat-label">{{ _("Views") }}</div>
                 </div>
             </div>
         </div>
@@ -42,11 +42,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #fc5c7d, #6a82fb);">
                         <i class="bi bi-person-check"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">总申请数</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Total Applications") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="total-applications-count">0</div>
-                    <div class="profile-stat-label">次申请</div>
+                    <div class="profile-stat-label">{{ _("Applications") }}</div>
                 </div>
             </div>
         </div>
@@ -56,11 +56,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #f857a6, #ff5858);">
                         <i class="bi bi-cash-stack"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">平均预算</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Average Budget") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="average-budget">¥0.00</div>
-                    <div class="profile-stat-label">元/任务</div>
+                    <div class="profile-stat-label">{{ _("CNY/Task") }}</div>
                 </div>
             </div>
         </div>
@@ -71,7 +71,7 @@
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
                 <div class="card-header d-flex justify-content-between align-items-center">
-                    <span>内容发布趋势</span>
+                    <span>{{ _("Content Publishing Trend") }}</span>
                     <div class="btn-group btn-group-sm">
                         <button type="button" class="btn btn-outline-light active" data-period="6">近6个月</button>
                         <button type="button" class="btn btn-outline-light" data-period="12">近1年</button>
@@ -87,7 +87,7 @@
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
                 <div class="card-header">
-                    <span>任务状态分布</span>
+                    <span>{{ _("Task Status Distribution") }}</span>
                 </div>
                 <div class="card-body" style=" height:400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="task-status-chart"></canvas>
@@ -100,7 +100,7 @@
         <!-- 左侧图表 - 内容格式分布 -->
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
-                <div class="card-header">内容格式分布</div>
+                <div class="card-header">{{ _("Content Format Distribution") }}</div>
                 <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="content-format-chart" height="300"></canvas>
                 </div>
@@ -110,7 +110,7 @@
         <!-- 右侧图表 - 内容风格分布 -->
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
-                <div class="card-header">内容风格分布</div>
+                <div class="card-header">{{ _("Content Style Distribution") }}</div>
                 <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="content-style-chart" height="300"></canvas>
                 </div>
@@ -122,7 +122,7 @@
         <!-- 左侧图表 - 预算区间分布 -->
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
-                <div class="card-header">预算区间分布</div>
+                <div class="card-header">{{ _("Budget Range Distribution") }}</div>
                 <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="budget-range-chart" height="200"></canvas>
                 </div>
@@ -132,7 +132,7 @@
         <!-- 右侧图表 - 平台要求分布 -->
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
-                <div class="card-header">平台要求分布</div>
+                <div class="card-header">{{ _("Platform Requirement Distribution") }}</div>
                 <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="platform-requirements-chart" height="300"></canvas>
                 </div>

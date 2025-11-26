@@ -4,10 +4,10 @@
 
 <div class="card">
     <div class="card-header d-flex justify-content-between align-items-center">
-        <h5 class="mb-0">合作者申请列表</h5>
+        <h5 class="mb-0">{{ _("Collaborator Application List") }}</h5>
         <div>
             <button id="refresh-table-btn" class="btn btn-secondary btn-sm ms-2">
-                <i class="bi bi-arrow-repeat"></i> 刷新数据
+                <i class="bi bi-arrow-repeat"></i> {{ _("Refresh Data") }}
             </button>
         </div>
     </div>
@@ -16,7 +16,7 @@
             <div class="input-group">
                 <input type="text" id="request-search" class="form-control" placeholder="搜索申请记录（支持所有字段）...">
                 <button class="btn btn-outline-secondary" type="button" id="search-btn">
-                    <i class="bi bi-search"></i> 搜索
+                    <i class="bi bi-search"></i> {{ _("Search") }}
                 </button>
             </div>
         </div>
@@ -42,7 +42,7 @@
                     </div>
                     <div class="col-md-6">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">状态</label>
+                            <label class="form-label fw-bold">{{ _("Status") }}</label>
                             <p id="request-status" class="border rounded p-2"></p>
                         </div>
                     </div>
@@ -66,13 +66,13 @@
                 <div class="row">
                     <div class="col-md-6">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">任务ID</label>
+                            <label class="form-label fw-bold">{{ _("Task ID") }}</label>
                             <p id="request-task-id" class="border rounded p-2"></p>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">创建时间</label>
+                            <label class="form-label fw-bold">{{ _("Created At") }}</label>
                             <p id="request-created-at" class="border rounded p-2"></p>
                         </div>
                     </div>
@@ -94,7 +94,7 @@
                 </div>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ _("Close") }}</button>
             </div>
         </div>
     </div>
@@ -199,7 +199,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 return date ? date.toLocaleString('zh-CN') : '-';
             }, width: 160},
             {title: "操作", formatter: function(cell) {
-                return '<button class="btn btn-danger btn-sm delete-btn"><i class="bi bi-trash"></i> 删除</button>';
+                return '<button class="btn btn-danger btn-sm delete-btn"><i class="bi bi-trash"></i> {{ _("Delete") }}</button>';
             }, width: 90, hozAlign: "center", cellClick: function(e, cell) {
                 if(e.target.classList.contains('delete-btn') || e.target.parentElement.classList.contains('delete-btn')) {
                     e.stopPropagation(); // 阻止行点击事件触发
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', function() {
         ],
         placeholder: "暂无合作申请数据",
         headerFilterPlaceholder: "筛选...",
-        footerElement: "<span>共 <strong id='total-count'>0</strong> 条数据</span>",
+        footerElement: "",
         // 应用中文翻译
         locale: true,
         langs: {

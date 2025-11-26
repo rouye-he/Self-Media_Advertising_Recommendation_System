@@ -1,6 +1,21 @@
-from flask import Flask
+from flask import Flask, request, session
+try:
+    from flask_babel import Babel, gettext
+    BABEL_AVAILABLE = True
+except ImportError:
+    print("Warning: Flask-Babel not available, using fallback translation")
+    BABEL_AVAILABLE = False
+    # 创建一个简单的翻译函数作为备用
+    def gettext(text):
+        return text
 from app.config.settings import SECRET_KEY, DEBUG, UPLOAD_FOLDER
 import os
+
+# 初始化Babel
+if BABEL_AVAILABLE:
+    babel = Babel()
+else:
+    babel = None
 
 def create_app():
     """应用工厂函数，用于创建Flask应用实例"""
@@ -14,8 +29,47 @@ def create_app():
     app.config['JSONIFY_MIMETYPE'] = 'application/json;charset=utf-8'  # 显式设置MIME类型
     app.config['APPLICATION_ROOT'] = os.getenv('APPLICATION_ROOT', '/')  # 支持子路径部署
     
+    # 配置Babel国际化
+    app.config['BABEL_DEFAULT_LOCALE'] = 'zh'
+    app.config['BABEL_TRANSLATION_DIRECTORIES'] = 'translations'
+    app.config['LANGUAGES'] = {
+        'zh': 'Chinese',
+        'en': 'English'
+    }
+    
     # 确保上传目录存在
     os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
+    
+    # 语言选择函数
+    def get_locale():
+        # 1. 如果URL中有语言参数，使用它
+        if request.args.get('lang'):
+            lang = request.args.get('lang')
+            if lang in app.config['LANGUAGES']:
+                session['language'] = lang
+                return lang
+        
+        # 2. 如果session中有语言设置，使用它
+        if 'language' in session:
+            return session['language']
+        
+        # 3. 尝试从 Cookie 中获取持久化的语言设置
+        if request.cookies.get('app_language'):
+            lang = request.cookies.get('app_language')
+            if lang in app.config['LANGUAGES']:
+                session['language'] = lang
+                return lang
+        
+        # 4. 否则使用浏览器语言偏好
+        return request.accept_languages.best_match(app.config['LANGUAGES'].keys()) or app.config['BABEL_DEFAULT_LOCALE']
+    
+    # 初始化Babel
+    if BABEL_AVAILABLE and babel:
+        babel.init_app(app, locale_selector=get_locale)
+    
+    # 注册全局函数
+    app.jinja_env.globals['_'] = gettext
+    app.jinja_env.globals['get_locale'] = get_locale
     
     # 自定义过滤器
     @app.template_filter('date')

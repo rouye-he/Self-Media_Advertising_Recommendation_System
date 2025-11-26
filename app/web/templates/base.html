@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="{{ get_locale() }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -135,6 +135,10 @@
             });
         });
     </script>
+    
+    <!-- 语言同步脚本 -->
+    <script src="{{ url_for('static', filename='js/language-sync.js') }}"></script>
+    
     {% block scripts %}{% endblock %}
 </body>
 </html>

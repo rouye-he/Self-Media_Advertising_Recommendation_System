@@ -4,18 +4,18 @@
 <div class="collaborator-list-container">
     <!-- 页面标题和操作按钮 -->
     <div class="collaborator-list-header">
-        <h1 class="collaborator-list-title">合作者列表</h1>
+        <h1 class="collaborator-list-title">{{ _('Collaborator List') }}</h1>
 
     </div>
     
     <!-- 搜索框 -->
     <div class="collaborator-search-box">
-        <h2 class="collaborator-search-title">搜索合作者</h2>
+        <h2 class="collaborator-search-title">{{ _('Search Collaborators') }}</h2>
         <form class="collaborator-search-form">
             <div class="collaborator-search-field">
-                <label for="platform" class="collaborator-search-label">平台</label>
+                <label for="platform" class="collaborator-search-label">{{ _('Platform') }}</label>
                 <select id="platform" name="platform" class="collaborator-search-select">
-                    <option value="">全部平台</option>
+                    <option value="">{{ _('All Platforms') }}</option>
                     <option value="知乎">知乎</option>
                     <option value="微博">微博</option>
                     <option value="抖音">抖音</option>
@@ -25,21 +25,21 @@
                 </select>
             </div>
             <div class="collaborator-search-field">
-                <label for="contentFormat" class="collaborator-search-label">内容形式</label>
+                <label for="contentFormat" class="collaborator-search-label">{{ _('Content Format') }}</label>
                 <select id="contentFormat" name="content_format" class="collaborator-search-select">
-                    <option value="">全部形式</option>
-                    <option value="图文">图文</option>
-                    <option value="短视频">短视频</option>
-                    <option value="直播">直播</option>
-                    <option value="长视频">长视频</option>
-                    <option value="音频">音频</option>
-                    <option value="问答">问答</option>
+                    <option value="">{{ _('All Formats') }}</option>
+                    <option value="图文">{{ _('Image and Text') }}</option>
+                    <option value="短视频">{{ _('Short Video') }}</option>
+                    <option value="直播">{{ _('Live Stream') }}</option>
+                    <option value="长视频">{{ _('Long Video') }}</option>
+                    <option value="音频">{{ _('Audio') }}</option>
+                    <option value="问答">{{ _('Q&A') }}</option>
                 </select>
             </div>
             <div class="collaborator-search-field">
-                <label for="contentDomain" class="collaborator-search-label">内容领域</label>
+                <label for="contentDomain" class="collaborator-search-label">{{ _('Content Domain') }}</label>
                 <select id="contentDomain" name="content_domain" class="collaborator-search-select">
-                    <option value="">全部领域</option>
+                    <option value="">{{ _('All Domains') }}</option>
                     <option value="美食">美食</option>
                     <option value="旅游">旅游</option>
                     <option value="游戏">游戏</option>
@@ -49,13 +49,13 @@
                 </select>
             </div>
             <div class="collaborator-search-field">
-                <label for="minFollowers" class="collaborator-search-label">最低粉丝数</label>
-                <input type="number" id="minFollowers" name="min_followers" class="collaborator-search-input" placeholder="例如：10000">
+                <label for="minFollowers" class="collaborator-search-label">{{ _('Minimum Followers') }}</label>
+                <input type="number" id="minFollowers" name="min_followers" class="collaborator-search-input" placeholder="{{ _('e.g.: 10000') }}">
             </div>
             <div class="collaborator-search-field">
-                <label for="contentStyle" class="collaborator-search-label">内容风格</label>
+                <label for="contentStyle" class="collaborator-search-label">{{ _('Content Style') }}</label>
                 <select id="contentStyle" name="content_style" class="collaborator-search-select">
-                    <option value="">全部风格</option>
+                    <option value="">{{ _('All Styles') }}</option>
                     <option value="生活">生活</option>
                     <option value="文艺">文艺</option>
                     <option value="科技">科技</option>
@@ -65,12 +65,12 @@
                 </select>
             </div>
             <div class="collaborator-search-field">
-                <label for="keyword" class="collaborator-search-label">关键词</label>
-                <input type="text" id="keyword" name="keyword" class="collaborator-search-input" placeholder="搜索用户名或内容特征">
+                <label for="keyword" class="collaborator-search-label">{{ _('Keyword') }}</label>
+                <input type="text" id="keyword" name="keyword" class="collaborator-search-input" placeholder="{{ _('Search username or content features') }}">
             </div>
             <div class="collaborator-search-actions">
-                <button type="reset" class="collaborator-search-btn collaborator-search-btn-secondary">重置</button>
-                <button type="submit" class="collaborator-search-btn collaborator-search-btn-primary">搜索</button>
+                <button type="reset" class="collaborator-search-btn collaborator-search-btn-secondary">{{ _('Reset') }}</button>
+                <button type="submit" class="collaborator-search-btn collaborator-search-btn-primary">{{ _('Search') }}</button>
             </div>
         </form>
     </div>
@@ -88,23 +88,23 @@
                     {% endif %}
                     <div class="collaborator-list-card-info">
                         <div class="collaborator-list-name">{{ collaborator.username }}</div>
-                        <div class="collaborator-list-platform-tag">{{ collaborator.platform or '未设置平台' }}</div>
-                        <div class="collaborator-list-followers">粉丝数: <span>{{ (collaborator.followers_count or 0)|number_format }}</span></div>
+                        <div class="collaborator-list-platform-tag">{{ collaborator.platform or _('Platform not set') }}</div>
+                        <div class="collaborator-list-followers">{{ _('Followers') }}: <span>{{ (collaborator.followers_count or 0)|number_format }}</span></div>
                     </div>
                 </div>
                 <div class="collaborator-list-card-body">
                     <div class="collaborator-list-stats">
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ (collaborator.likes_count or 0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">获赞</span>
+                            <span class="collaborator-list-stat-label">{{ _('Likes') }}</span>
                         </div>
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ (collaborator.comments_count or 0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">评论</span>
+                            <span class="collaborator-list-stat-label">{{ _('Comments') }}</span>
                         </div>
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ (collaborator.shares_count or 0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">分享</span>
+                            <span class="collaborator-list-stat-label">{{ _('Shares') }}</span>
                         </div>
                     </div>
                     <div class="collaborator-list-tags">
@@ -119,8 +119,8 @@
                         {% endif %}
                     </div>
                     <div class="collaborator-list-card-actions">
-                        <a href="{{ url_for('advertiser.collaborator_detail', id=collaborator.id) }}" class="collaborator-list-action collaborator-list-action-view" style="text-decoration: none;">查看详情</a>
-                        <a href="javascript:void(0)" class="collaborator-list-action collaborator-list-action-invite" style="text-decoration: none;" data-id="{{ collaborator.id }}" data-name="{{ collaborator.username }}">邀请合作</a>
+                        <a href="{{ url_for('advertiser.collaborator_detail', id=collaborator.id) }}" class="collaborator-list-action collaborator-list-action-view" style="text-decoration: none;">{{ _('View Details') }}</a>
+                        <a href="javascript:void(0)" class="collaborator-list-action collaborator-list-action-invite" style="text-decoration: none;" data-id="{{ collaborator.id }}" data-name="{{ collaborator.username }}">{{ _('Invite Collaboration') }}</a>
                         <button class="collaborator-list-favorite {{ 'active' if collaborator.id in favorite_collaborator_ids else '' }}" data-id="{{ collaborator.id }}">
                             <i class="bi {{ 'bi-heart-fill' if collaborator.id in favorite_collaborator_ids else 'bi-heart' }}"></i>
                         </button>
@@ -131,8 +131,8 @@
         {% else %}
             <div class="collaborator-list-empty">
                 <i class="bi bi-search"></i>
-                <h3 class="collaborator-list-empty-title">暂无找到合适的合作者</h3>
-                <p class="collaborator-list-empty-text">调整搜索条件或稍后再试，我们正在不断扩充合作者资源库</p>
+                <h3 class="collaborator-list-empty-title">{{ _('No suitable collaborators found') }}</h3>
+                <p class="collaborator-list-empty-text">{{ _('Adjust search criteria or try again later, we are constantly expanding our collaborator database') }}</p>
             </div>
         {% endif %}
     </div>

@@ -4,10 +4,10 @@
 
 <div class="card">
     <div class="card-header d-flex justify-content-between align-items-center">
-        <h5 class="mb-0">广告任务列表</h5>
+        <h5 class="mb-0">{{ _("Ad Task List") }}</h5>
         <div>
             <button id="refresh-table-btn" class="btn btn-secondary btn-sm ms-2">
-                <i class="bi bi-arrow-repeat"></i> 刷新数据
+                <i class="bi bi-arrow-repeat"></i> {{ _("Refresh Data") }}
             </button>
         </div>
     </div>
@@ -16,7 +16,7 @@
             <div class="input-group">
                 <input type="text" id="task-search" class="form-control" placeholder="搜索广告任务（支持所有字段）...">
                 <button class="btn btn-outline-secondary" type="button" id="search-btn">
-                    <i class="bi bi-search"></i> 搜索
+                    <i class="bi bi-search"></i> {{ _("Search") }}
                 </button>
             </div>
         </div>
@@ -42,7 +42,7 @@
                     </div>
                     <div class="col-md-6">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">广告主</label>
+                            <label class="form-label fw-bold">{{ _("Advertiser") }}</label>
                             <p id="task-advertiser" class="border rounded p-2"></p>
                         </div>
                     </div>
@@ -51,13 +51,13 @@
                 <div class="row">
                     <div class="col-md-6">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">预算</label>
+                            <label class="form-label fw-bold">{{ _("Budget") }}</label>
                             <p id="task-budget" class="border rounded p-2"></p>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">状态</label>
+                            <label class="form-label fw-bold">{{ _("Status") }}</label>
                             <p id="task-status" class="border rounded p-2"></p>
                         </div>
                     </div>
@@ -66,7 +66,7 @@
                 <div class="row">
                     <div class="col-md-6">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">创建时间</label>
+                            <label class="form-label fw-bold">{{ _("Created At") }}</label>
                             <p id="task-created-at" class="border rounded p-2"></p>
                         </div>
                     </div>
@@ -79,7 +79,7 @@
                 </div>
                 
                 <div class="mb-3">
-                    <label class="form-label fw-bold">任务描述</label>
+                    <label class="form-label fw-bold">{{ _("Task Description") }}</label>
                     <div id="task-description" class="border rounded p-2" style="min-height: 100px;"></div>
                 </div>
                 
@@ -91,13 +91,13 @@
                 <div class="row">
                     <div class="col-md-4">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">内容格式</label>
+                            <label class="form-label fw-bold">{{ _("Content Format") }}</label>
                             <p id="task-content-format" class="border rounded p-2"></p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="mb-3">
-                            <label class="form-label fw-bold">内容风格</label>
+                            <label class="form-label fw-bold">{{ _("Content Style") }}</label>
                             <p id="task-content-style" class="border rounded p-2"></p>
                         </div>
                     </div>
@@ -136,7 +136,7 @@
                 </div>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ _("Close") }}</button>
             </div>
         </div>
     </div>
@@ -274,7 +274,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 return `${year}/${month}/${day} ${hours}:${minutes}:${seconds}`;
             }, width: 130},
             {title: "操作", formatter: function(cell) {
-                return '<button class="btn btn-danger btn-sm delete-btn"><i class="bi bi-trash"></i> 删除</button>';
+                return '<button class="btn btn-danger btn-sm delete-btn"><i class="bi bi-trash"></i> {{ _("Delete") }}</button>';
             }, width: 90, hozAlign: "center", cellClick: function(e, cell) {
                 if(e.target.classList.contains('delete-btn') || e.target.parentElement.classList.contains('delete-btn')) {
                     e.stopPropagation(); // 阻止行点击事件触发
@@ -284,7 +284,6 @@ document.addEventListener('DOMContentLoaded', function() {
         ],
         placeholder: "暂无广告任务数据",
         headerFilterPlaceholder: "筛选...",
-        footerElement: "<span>共 <strong id='total-count'>0</strong> 条数据</span>",
         dataLoaded: function(data) {
             // 数据加载后，为进行中和已完成的任务查询合作者ID
             updateCollaboratorIds(data);

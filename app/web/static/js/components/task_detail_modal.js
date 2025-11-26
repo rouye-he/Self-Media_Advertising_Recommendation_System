@@ -26,7 +26,7 @@ class TaskDetailModal {
                         <div class="profile-inner-card-icon">
                             <i class="bi bi-file-earmark-text"></i>
                         </div>
-                        <h5 class="profile-inner-card-title" id="taskDetailModalLabel">任务详情</h5>
+                        <h5 class="profile-inner-card-title" id="taskDetailModalLabel">${window.t ? window.t('Task Details') : '任务详情'}</h5>
                     </div>
                     <div class="modal-body" style="padding: 15px 25px 20px;">
                         <div class="profile-inner-card" style="box-shadow: none; margin-bottom: 20px; background: #f8f9fc; border-radius: 8px; padding: 15px;">
@@ -34,7 +34,7 @@ class TaskDetailModal {
                                 <div class="profile-inner-card-icon">
                                     <i class="bi bi-info-circle"></i>
                                 </div>
-                                <h5 class="profile-inner-card-title">基本信息</h5>
+                                <h5 class="profile-inner-card-title">${window.t ? window.t('Basic Information') : '基本信息'}</h5>
                             </div>
                             <div class="profile-inner-card-content" id="taskBasicInfo">
                                 <!-- 基本信息内容将通过JS动态添加 -->
@@ -46,7 +46,7 @@ class TaskDetailModal {
                                 <div class="profile-inner-card-icon">
                                     <i class="bi bi-gear"></i>
                                 </div>
-                                <h5 class="profile-inner-card-title">内容要求</h5>
+                                <h5 class="profile-inner-card-title">${window.t ? window.t('Content Requirements') : '内容要求'}</h5>
                             </div>
                             <div class="profile-inner-card-content" id="taskRequirements">
                                 <!-- 内容要求内容将通过JS动态添加 -->
@@ -54,7 +54,7 @@ class TaskDetailModal {
                         </div>
                     </div>
                     <div class="modal-footer" style="border-top: none; justify-content: center; padding: 0 0 25px 0;">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="min-width: 120px; border-radius: 6px;">关闭</button>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="min-width: 120px; border-radius: 6px;">${window.t ? window.t('Close') : '关闭'}</button>
                     </div>
                 </div>
             </div>
@@ -125,7 +125,7 @@ class TaskDetailModal {
                 if (taskId) {
                     this.loadTaskDetails(taskId);
                 } else {
-                    console.error('未找到任务ID');
+                    console.error(window.t ? window.t('Task ID not found') : '未找到任务ID');
                 }
             }
         });
@@ -143,7 +143,7 @@ class TaskDetailModal {
         fetch(`/api/task_details/${taskId}`)
             .then(response => {
                 if (!response.ok) {
-                    throw new Error('网络响应不正常');
+                    throw new Error(window.t ? window.t('Network response error') : '网络响应不正常');
                 }
                 return response.json();
             })
@@ -151,12 +151,12 @@ class TaskDetailModal {
                 if (data.status === 'success') {
                     this.renderTaskDetails(data.task);
                 } else {
-                    this.showError(data.message || '获取任务详情失败');
+                    this.showError(data.message || (window.t ? window.t('Failed to get task details') : '获取任务详情失败'));
                 }
             })
             .catch(error => {
                 console.error('获取任务详情出错:', error);
-                this.showError('获取任务详情时发生错误，请稍后再试');
+                this.showError(window.t ? window.t('Error occurred while getting task details, please try again later') : '获取任务详情时发生错误，请稍后再试');
             });
     }
 
@@ -167,7 +167,7 @@ class TaskDetailModal {
         const basicInfoEl = document.getElementById('taskBasicInfo');
         const requirementsEl = document.getElementById('taskRequirements');
         
-        if (basicInfoEl) basicInfoEl.innerHTML = '<div class="text-center py-3"><i class="bi bi-hourglass-split me-2"></i>加载中...</div>';
+        if (basicInfoEl) basicInfoEl.innerHTML = `<div class="text-center py-3"><i class="bi bi-hourglass-split me-2"></i>${window.t ? window.t('Loading...') : '加载中...'}</div>`;
         if (requirementsEl) requirementsEl.innerHTML = '';
         
         // 显示模态框
@@ -180,7 +180,7 @@ class TaskDetailModal {
                 existingModal.dispose();
             }
         } catch (e) {
-            console.log('无现有模态框实例');
+            console.log(window.t ? window.t('No existing modal instance') : '无现有模态框实例');
         }
         
         // 创建新实例并显示
@@ -223,40 +223,40 @@ class TaskDetailModal {
             basicInfoEl.innerHTML = `
                 <div class="mb-3">
                     <div class="profile-info-item">
-                        <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">任务标题</span>
-                        <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.title || '暂无'}</span>
+                        <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Task Title') : '任务标题'}</span>
+                        <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.title || (window.t ? window.t('Not specified') : '暂无')}</span>
                     </div>
                 </div>
                 <div class="mb-3">
                     <div class="profile-info-item">
-                        <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">任务描述</span>
-                        <p class="mt-1" style="margin-bottom: 0;">${task.description || '暂无描述'}</p>
+                        <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Task Description') : '任务描述'}</span>
+                        <p class="mt-1" style="margin-bottom: 0;">${task.description || (window.t ? window.t('No description') : '暂无描述')}</p>
                     </div>
                 </div>
                 <div class="row mb-3">
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">预算金额</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Budget') : '预算金额'}</span>
                             <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">¥${task.budget || '0'}</span>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">截止日期</span>
-                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.deadline || '暂无'}</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Deadline') : '截止日期'}</span>
+                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.deadline || (window.t ? window.t('Not specified') : '暂无')}</span>
                         </div>
                     </div>
                 </div>
                 <div class="row mb-0">
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">创建时间</span>
-                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.created_at || '暂无'}</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Created At') : '创建时间'}</span>
+                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.created_at || (window.t ? window.t('Not specified') : '暂无')}</span>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">当前状态</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Status') : '当前状态'}</span>
                             <span class="profile-info-value">${this.getStatusText(task.status)}</span>
                         </div>
                     </div>
@@ -271,35 +271,35 @@ class TaskDetailModal {
                 <div class="row mb-3">
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">目标受众</span>
-                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.target_audience || '未指定'}</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Target Audience') : '目标受众'}</span>
+                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.target_audience || (window.t ? window.t('Not specified') : '未指定')}</span>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">平台要求</span>
-                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.platform_requirements || '未指定'}</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Platform Requirements') : '平台要求'}</span>
+                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.platform_requirements || (window.t ? window.t('Not specified') : '未指定')}</span>
                         </div>
                     </div>
                 </div>
                 <div class="row mb-3">
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">内容格式</span>
-                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.content_format || '未指定'}</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Content Format') : '内容格式'}</span>
+                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.content_format || (window.t ? window.t('Not specified') : '未指定')}</span>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="profile-info-item">
-                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">内容风格</span>
-                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.content_style || '未指定'}</span>
+                            <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Content Style') : '内容风格'}</span>
+                            <span class="profile-info-value" style="color: #343a40; font-size: 16px; font-weight: 600;">${task.content_style || (window.t ? window.t('Not specified') : '未指定')}</span>
                         </div>
                     </div>
                 </div>
                 <div class="mb-0">
                     <div class="profile-info-item">
-                        <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">详细要求</span>
-                        <p class="mt-1" style="margin-bottom: 0;">${task.requirements || '暂无详细要求'}</p>
+                        <span class="profile-info-label" style="color: #6c757d; font-size: 14px; display: block; margin-bottom: 4px;">${window.t ? window.t('Detailed Requirements') : '详细要求'}</span>
+                        <p class="mt-1" style="margin-bottom: 0;">${task.requirements || (window.t ? window.t('No detailed requirements') : '暂无详细要求')}</p>
                     </div>
                 </div>
             `;
@@ -312,6 +312,11 @@ class TaskDetailModal {
      * @returns {string} 状态文本
      */
     getStatusText(status) {
+        if (window.i18n) {
+            return window.i18n.getStatusText(status);
+        }
+        
+        // 备用方案（中文）
         const statusMap = {
             'published': '<span class="badge bg-info">已发布</span>',
             'in_progress': '<span class="badge bg-primary">进行中</span>',

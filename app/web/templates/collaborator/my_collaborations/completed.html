@@ -9,8 +9,8 @@
 <div class="request-list-container">
     <div class="request-list-group">
         <h2 class="request-list-group-title">
-            <i class="bi bi-check-circle me-2"></i> 已完成项目
-            <span class="text-muted fs-6">({{ completed_tasks|length }}个)</span>
+            <i class="bi bi-check-circle me-2"></i> {{ _('Completed Projects') }}
+            <span class="text-muted fs-6">({{ completed_tasks|length }} {{ _('items') }})</span>
         </h2>
         
         {% if completed_tasks %}
@@ -39,18 +39,18 @@
                         <i class="bi bi-file-earmark-check"></i> {{ task.title }}
                     </div>
                     <div class="request-card-message">
-                        预算: ¥{{ task.budget }} | 完成日期: {{ task.updated_at|date }}
+                        {{ _('Budget') }}: ¥{{ task.budget }} | {{ _('Completion Date') }}: {{ task.updated_at|date }}
                     </div>
                 </div>
                 
                 <div class="request-card-footer">
                     <div class="request-card-actions">
                         <a href="javascript:void(0);" class="request-card-action-btn request-card-view-btn" style="text-decoration: none;" data-task-id="{{ task.id }}">
-                            <i class="bi bi-eye"></i> 查看详情
+                            <i class="bi bi-eye"></i> {{ _('View Details') }}
                         </a>
                         {% if task.advertiser_id %}
                         <a href="{{ url_for('collaborator.advertiser_detail', advertiser_id=task.advertiser_id) }}" class="request-card-action-btn request-card-accept-btn" style="text-decoration: none;">
-                            <i class="bi bi-buildings"></i> 查看广告主
+                            <i class="bi bi-buildings"></i> {{ _('View Advertiser') }}
                         </a>
                         {% endif %}
                
@@ -62,13 +62,15 @@
         {% else %}
         <div class="request-list-empty">
             <i class="bi bi-trophy"></i>
-            <div class="request-list-empty-title">暂无已完成项目</div>
-            <p class="request-list-empty-text">您当前没有已完成的合作项目。完成项目后，它们将会显示在这里。</p>
+            <div class="request-list-empty-title">{{ _('No completed projects') }}</div>
+            <p class="request-list-empty-text">{{ _('You currently have no completed collaboration projects. Once you complete projects, they will be displayed here.') }}</p>
         </div>
         {% endif %}
     </div>
 </div>
 
+<!-- 引入国际化支持 -->
+<script src="{{ url_for('static', filename='js/i18n.js') }}"></script>
 <!-- 引入任务详情模态框JS -->
 <script src="{{ url_for('static', filename='js/components/task_detail_modal.js') }}"></script>
 
@@ -78,7 +80,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('.request-card-reject-btn').forEach(button => {
         button.addEventListener('click', function(e) {
             e.preventDefault();
-            alert('评价功能即将上线，敬请期待！');
+            alert(window.t('Rating feature is coming soon, stay tuned!'));
         });
     });
 });

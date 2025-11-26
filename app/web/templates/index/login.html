@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}用户登录 - 广告传播合作平台{% endblock %}
+{% block title %}{{ _('Login') }} - {{ _('Advertising Collaboration Platform') }}{% endblock %}
 
 {% block content %}
 <div class="bg-light min-vh-100 d-flex align-items-center">
@@ -15,67 +15,67 @@
                                     <i class="bi bi-person-circle text-white" style="font-size: 2.5rem;"></i>
                                 </div>
                             </div>
-                            <h4 class="mb-0 fw-bold mt-3">欢迎回来</h4>
-                            <p class="profile-info-label">请登录您的账号</p>
+                            <h4 class="mb-0 fw-bold mt-3">{{ _('Welcome Back') }}</h4>
+                            <p class="profile-info-label">{{ _('Please login to your account') }}</p>
                         </div>
 
                         <form action="{{ url_for('index.login_submit') }}" method="post">
                             <div class="profile-inner-card mb-3">
-                                <label for="username" class="form-label">用户名</label>
+                                <label for="username" class="form-label">{{ _('Username') }}</label>
                                 <div class="input-group">
                                     <span class="input-group-text" style="background: linear-gradient(135deg, #3a7bd5, #00d2ff); color: white;">
                                         <i class="bi bi-person"></i>
                                     </span>
-                                    <input type="text" class="form-control" id="username" name="username" placeholder="请输入用户名">
+                                    <input type="text" class="form-control" id="username" name="username" placeholder="{{ _('Enter your username') }}">
                                 </div>
                             </div>
                             <div class="profile-inner-card mb-4">
-                                <label for="password" class="form-label">密码</label>
+                                <label for="password" class="form-label">{{ _('Password') }}</label>
                                 <div class="input-group">
                                     <span class="input-group-text" style="background: linear-gradient(135deg, #3a7bd5, #00d2ff); color: white;">
                                         <i class="bi bi-lock"></i>
                                     </span>
-                                    <input type="password" class="form-control" id="password" name="password" placeholder="请输入密码">
+                                    <input type="password" class="form-control" id="password" name="password" placeholder="{{ _('Enter your password') }}">
                                 </div>
                             </div>
 
                             <div class="profile-stats-container mb-4">
-                                <h6 class="profile-stats-title">选择登录角色</h6>
+                                <h6 class="profile-stats-title">{{ _('Role Selection') }}</h6>
                                 <div class="profile-stats-grid" style="grid-template-columns: repeat(2, 1fr);">
                                     <div class="profile-stat-card role-card" data-role="advertiser">
                                         <input type="radio" name="role" id="role_advertiser" value="advertiser" class="d-none" checked>
                                         <div class="role-icon-wrapper">
                                             <i class="bi bi-briefcase role-icon"></i>
                                         </div>
-                                        <h5 class="mt-2">广告主</h5>
-                                        <p class="small text-muted">适合需要投放广告的企业或个人</p>
+                                        <h5 class="mt-2">{{ _('Advertiser') }}</h5>
+                                        <p class="small text-muted">{{ _('Suitable for businesses or individuals who need to place ads') }}</p>
                                     </div>
                                     <div class="profile-stat-card role-card" data-role="collaborator">
                                         <input type="radio" name="role" id="role_collaborator" value="collaborator" class="d-none">
                                         <div class="role-icon-wrapper">
                                             <i class="bi bi-people role-icon"></i>
                                         </div>
-                                        <h5 class="mt-2">合作者</h5>
-                                        <p class="small text-muted">适合拥有流量资源的个人或机构</p>
+                                        <h5 class="mt-2">{{ _('Collaborator') }}</h5>
+                                        <p class="small text-muted">{{ _('Suitable for individuals or organizations with traffic resources') }}</p>
                                     </div>
                                 </div>
                             </div>
                     
                             <div class="profile-actions">
                                 <button type="submit" class="profile-action-btn w-100 d-flex justify-content-center align-items-center">
-                                    <i class="bi bi-box-arrow-in-right me-2"></i>登录
+                                    <i class="bi bi-box-arrow-in-right me-2"></i>{{ _('Login') }}
                                 </button>
                             </div>
                             <div class="text-center mt-3">
-                                <span class="small text-muted">还没有账号？</span>
-                                <a href="{{ url_for('index.register') }}" class="small">立即注册</a>
+                                <span class="small text-muted">{{ _('Don\'t have an account?') }}</span>
+                                <a href="{{ url_for('index.register') }}" class="small">{{ _('Sign up here') }}</a>
                             </div>
                         </form>
                     </div>
                 </div>
                 <div class="text-center mt-4">
                     <a href="{{ url_for('index.index') }}" class="text-primary small">
-                        <i class="bi bi-arrow-left me-1"></i>返回首页
+                        <i class="bi bi-arrow-left me-1"></i>{{ _('Back to Home') }}
                     </a>
                 </div>
             </div>

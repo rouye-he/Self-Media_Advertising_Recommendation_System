@@ -9,7 +9,7 @@
 <div class="container">
     <div class="request-list-container">
         <div class="request-list-group">
-            <h3 class="request-list-group-title">系统通知</h3>
+            <h3 class="request-list-group-title">{{ _('System Notifications') }}</h3>
             <div class="request-list-row">
                 {% if notifications %}
                     {% for notification in notifications %}
@@ -36,11 +36,11 @@
                         <div class="request-card-footer">
                             <div class="request-card-actions">
                                 <button class="request-card-action-btn request-card-view-btn view-notification-btn" data-notification-id="{{ notification.id }}" data-notification-content="{{ notification.content }}">
-                                    <i class="bi bi-eye"></i> 查看详情
+                                    <i class="bi bi-eye"></i> {{ _('View Details') }}
                                 </button>
                                 {% if not notification.is_read %}
                                 <button class="request-card-action-btn request-card-accept-btn mark-read-btn" data-notification-id="{{ notification.id }}">
-                                    <i class="bi bi-check-circle"></i> 标记已读
+                                    <i class="bi bi-check-circle"></i> {{ _('Mark as Read') }}
                                 </button>
                                 {% endif %}
                             </div>
@@ -50,8 +50,8 @@
                 {% else %}
                 <div class="request-list-empty">
                     <i class="bi bi-bell-slash"></i>
-                    <div class="request-list-empty-title">暂无系统通知</div>
-                    <p class="request-list-empty-text">当有重要的系统消息时，我们会在这里通知您</p>
+                    <div class="request-list-empty-title">{{ _('No system notifications') }}</div>
+                    <p class="request-list-empty-text">{{ _('We will notify you here when there are important system messages') }}</p>
                 </div>
                 {% endif %}
             </div>
@@ -64,15 +64,15 @@
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title" id="notificationDetailModalLabel">通知详情</h5>
+                <h5 class="modal-title" id="notificationDetailModalLabel">{{ _('Notification Details') }}</h5>
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p id="notificationDetailContent"></p>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
-                <button type="button" class="btn btn-primary" id="markAsReadBtn">标记为已读</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ _('Close') }}</button>
+                <button type="button" class="btn btn-primary" id="markAsReadBtn">{{ _('Mark as Read') }}</button>
             </div>
         </div>
     </div>

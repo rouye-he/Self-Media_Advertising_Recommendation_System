@@ -1,6 +1,6 @@
 {% extends "collaborator/base.html" %}
 
-{% block title %}合作者 - 我的合作{% endblock %}
+{% block title %}{{ _('Collaborator') }} - {{ _('My Collaborations') }}{% endblock %}
 
 {% block head %}
 {{ super() }}
@@ -9,18 +9,18 @@
 
 {% block dashboard_content %}
 <div class="container-fluid mt-4">
-    <h2>我的合作</h2>
+    <h2>{{ _('My Collaborations') }}</h2>
     
     <!-- 横向导航栏 -->
     <ul class="nav nav-tabs mb-4">
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'ongoing' %}active{% endif %}" href="{{ url_for('collaborator.my_collaborations_ongoing') }}">
-                <i class="bi bi-hourglass-split"></i> 进行中项目
+                <i class="bi bi-hourglass-split"></i> {{ _('Ongoing Projects') }}
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'completed' %}active{% endif %}" href="{{ url_for('collaborator.my_collaborations_completed') }}">
-                <i class="bi bi-check-circle"></i> 已完成项目
+                <i class="bi bi-check-circle"></i> {{ _('Completed Projects') }}
             </a>
         </li>
     </ul>
@@ -30,7 +30,7 @@
         {% block collaborations_content %}
         <!-- 默认内容 -->
         <div class="alert alert-info">
-            <i class="bi bi-info-circle"></i> 请从上方选择您要查看的内容
+            <i class="bi bi-info-circle"></i> {{ _('Please select the content you want to view from above') }}
         </div>
         {% endblock %}
     </div>

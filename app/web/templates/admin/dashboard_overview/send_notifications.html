@@ -7,7 +7,7 @@
     <div class="col-md-12">
         <div class="profile-info-card">
             <div class="card-header">
-                <h5 class="mb-0">发送系统通知</h5>
+                <h5 class="mb-0">{{ _("Send System Notification") }}</h5>
             </div>
             <div class="card-body">
                 <form id="notificationForm" method="post" action="{{ url_for('admin.send_notification') }}">
@@ -16,17 +16,17 @@
                             <div class="profile-inner-card-icon">
                                 <i class="bi bi-people"></i>
                             </div>
-                            <h6 class="profile-inner-card-title">选择接收对象</h6>
+                            <h6 class="profile-inner-card-title">{{ _("Select Recipients") }}</h6>
                         </div>
                         <div class="profile-inner-card-content">
                             <div class="mb-3">
                                 <select class="form-select" id="recipient_type" name="recipient_type" required>
-                                    <option value="" selected disabled>请选择通知接收对象</option>
+                                    <option value="" selected disabled>{{ _("Please select notification recipients") }}</option>
                                     <option value="all">所有用户</option>
                                     <option value="all_advertisers">所有广告主</option>
                                     <option value="all_collaborators">所有合作者</option>
-                                    <option value="specific_advertiser">指定广告主</option>
-                                    <option value="specific_collaborator">指定合作者</option>
+                                    <option value="specific_advertiser">{{ _("Specific Advertiser") }}</option>
+                                    <option value="specific_collaborator">{{ _("Specific Collaborator") }}</option>
                                 </select>
                             </div>
                             
@@ -42,16 +42,16 @@
                             <div class="profile-inner-card-icon">
                                 <i class="bi bi-envelope"></i>
                             </div>
-                            <h6 class="profile-inner-card-title">通知内容</h6>
+                            <h6 class="profile-inner-card-title">{{ _("Notification Content") }}</h6>
                         </div>
                         <div class="profile-inner-card-content">
                             <div class="mb-3">
-                                <label for="notification_title" class="profile-info-label">通知标题</label>
+                                <label for="notification_title" class="profile-info-label">{{ _("Notification Title") }}</label>
                                 <input type="text" class="form-control" id="notification_title" name="notification_title" required placeholder="请输入通知标题">
                             </div>
                             
                             <div class="mb-3">
-                                <label for="notification_content" class="profile-info-label">通知内容</label>
+                                <label for="notification_content" class="profile-info-label">{{ _("Notification Content") }}</label>
                                 <textarea class="form-control" id="notification_content" name="notification_content" rows="5" required placeholder="请输入通知内容"></textarea>
                             </div>
                         </div>
@@ -59,7 +59,7 @@
                     
                     <div class="profile-actions">
                         <button type="submit" class="profile-action-btn">
-                            <i class="bi bi-send"></i> 发送通知
+                            <i class="bi bi-send"></i> {{ _("Send Notification") }}
                         </button>
                     </div>
                 </form>

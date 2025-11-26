@@ -3,10 +3,10 @@
 {% block tab_content %}
 <div class="card">
     <div class="card-header d-flex justify-content-between align-items-center">
-        <h5 class="mb-0">广告主用户列表</h5>
+        <h5 class="mb-0">{{ _("Advertiser User List") }}</h5>
         <div>
             <button id="refresh-table-btn" class="btn btn-secondary btn-sm ms-2">
-                <i class="bi bi-arrow-repeat"></i> 刷新数据
+                <i class="bi bi-arrow-repeat"></i> {{ _("Refresh Data") }}
             </button>
         </div>
     </div>
@@ -15,7 +15,7 @@
             <div class="input-group">
                 <input type="text" id="advertiser-search" class="form-control" placeholder="搜索广告主（支持所有字段）...">
                 <button class="btn btn-outline-secondary" type="button" id="search-btn">
-                    <i class="bi bi-search"></i> 搜索
+                    <i class="bi bi-search"></i> {{ _("Search") }}
                 </button>
             </div>
         </div>
@@ -29,47 +29,47 @@
     <div class="modal-dialog">
         <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title" id="modal-title">编辑广告主</h5>
+                <h5 class="modal-title" id="modal-title">{{ _("Edit Advertiser") }}</h5>
             </div>
             <div class="modal-body">
                 <form id="advertiser-form">
                     <input type="hidden" id="advertiser-id">
                     
                     <div class="mb-3">
-                        <label for="username" class="form-label">用户名</label>
+                        <label for="username" class="form-label">{{ _("Username") }}</label>
                         <input type="text" class="form-control" id="username" required>
                     </div>
                     
                     <div class="mb-3">
-                        <label for="email" class="form-label">邮箱</label>
+                        <label for="email" class="form-label">{{ _("Email") }}</label>
                         <input type="email" class="form-control" id="email" required>
                     </div>
                     
                     <div class="mb-3">
-                        <label for="password" class="form-label">密码</label>
+                        <label for="password" class="form-label">{{ _("Password") }}</label>
                         <input type="password" class="form-control" id="password">
                         <small class="text-muted">编辑时留空表示不修改密码</small>
                     </div>
                     
                     <div class="mb-3">
-                        <label for="company-name" class="form-label">公司名称</label>
+                        <label for="company-name" class="form-label">{{ _("Company Name") }}</label>
                         <input type="text" class="form-control" id="company-name" required>
                     </div>
                     
                     <div class="mb-3">
-                        <label for="industry" class="form-label">所属行业</label>
+                        <label for="industry" class="form-label">{{ _("Industry") }}</label>
                         <input type="text" class="form-control" id="industry">
                     </div>
                     
                     <div class="mb-3">
-                        <label for="phone-number" class="form-label">联系电话</label>
+                        <label for="phone-number" class="form-label">{{ _("Contact Phone") }}</label>
                         <input type="tel" class="form-control" id="phone-number">
                     </div>
                 </form>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
-                <button type="button" class="btn btn-primary" id="save-advertiser-btn">保存</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ _("Cancel") }}</button>
+                <button type="button" class="btn btn-primary" id="save-advertiser-btn">{{ _("Save") }}</button>
             </div>
         </div>
     </div>
@@ -80,15 +80,15 @@
     <div class="modal-dialog">
         <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title">确认删除</h5>
+                <h5 class="modal-title">{{ _("Confirm") }}</h5>
             </div>
             <div class="modal-body">
-                <p>您确定要删除该广告主账户吗？此操作不可恢复。</p>
+                <p>{{ _("Are you sure you want to delete this advertiser account? This action cannot be undone.") }}</p>
                 <p><strong>用户名: </strong><span id="delete-advertiser-name"></span></p>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
-                <button type="button" class="btn btn-danger" id="confirm-delete-btn">确认删除</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ _("Cancel") }}</button>
+                <button type="button" class="btn btn-danger" id="confirm-delete-btn">{{ _("Confirm") }}</button>
             </div>
         </div>
     </div>

@@ -1,25 +1,67 @@
-# 抖音自媒体广告推荐系统
+# Advertising Collaboration Platform
 
-## 项目简介
 
-本项目是一个完整的自媒体广告推荐与合作管理系统,旨在解决广告主与内容创作者合作过程中的信息不对称、流程繁杂、效率低下等问题。系统支持抖音、小红书、哔哩哔哩等多个自媒体平台,为广告主、合作者(内容创作者)和平台管理员提供全方位的服务。
+## Project Overview
 
-**部署地址**: http://112.124.2.50:5001/
+This project is a comprehensive social media advertising recommendation and collaboration management system designed to address information asymmetry, complex processes, and low efficiency in the collaboration between advertisers and content creators. The system supports multiple social media platforms including YouTube, TikTok, Douyin, Xiaohongshu, and Bilibili, providing comprehensive services for advertisers, collaborators (content creators), and platform administrators.
 
-系统采用前后端分离架构,后端使用Flask框架,前端使用HTML、CSS、JavaScript和Bootstrap 5,数据库使用MySQL,实现了智能推荐匹配、任务全生命周期管理、实时消息通讯、财务管理等核心功能。
+**Deployment URL**: http://112.124.2.50:5001/
+
+The system adopts a front-end and back-end separation architecture, using Flask framework for the backend, HTML, CSS, JavaScript, and Bootstrap 5 for the frontend, and MySQL database. It implements core functions including intelligent recommendation matching, task lifecycle management, real-time messaging, and financial management. The system supports bilingual switching between Chinese and English.
+
 
 ---
 
-## 系统角色
+## Quick Start
 
-### 1. 广告主
-发布广告任务、寻找合作者、管理合作项目、进行沟通与财务管理的企业或个人用户。
+### Access the System
+Direct access to deployment URL: http://112.124.2.50:5001/
 
-### 2. 合作者(内容创作者)
-在各自媒体平台拥有粉丝基础,寻找广告机会、接受合作邀请、执行广告任务的内容创作者。
+### Test Accounts
 
-### 3. 管理员
-平台运营管理人员,负责用户管理、内容审核、财务监督、数据分析和系统配置。
+For quick system experience, the following test accounts are provided (you can also register new accounts):
+
+**Administrator Account:**
+- Username: `admin`
+- Password: `admin123`
+
+**Advertiser Account:**
+- Username: `testadv`
+- Password: `123456`
+
+**Collaborator Account:**
+- Username: `testcol`
+- Password: `123456`
+
+### User Registration
+1. Select role on homepage (Advertiser or Collaborator)
+2. Click "Register" button
+3. Fill in username, email, phone number, password and other information
+4. Submit registration
+
+### User Login
+1. Select role on homepage
+2. Click "Login" button
+3. Enter username and password
+4. After successful login, automatically redirect to the corresponding role's homepage
+
+### Administrator Login
+1. Click the "shield key icon" at the bottom of the homepage to enter the administrator login page
+2. Enter administrator account and password
+3. After successful login, enter the administrator dashboard
+
+---
+
+## System Roles
+
+### 1. Advertiser
+Business or individual users who publish advertising tasks, find collaborators, manage collaboration projects, and handle communication and financial management.
+
+### 2. Collaborator (Content Creator)
+Content creators with a follower base on various social media platforms who seek advertising opportunities, accept collaboration invitations, and execute advertising tasks.
+
+### 3. Administrator
+Platform operation and management personnel responsible for user management, content review, financial supervision, data analysis, and system configuration.
 
 ---
 
@@ -282,45 +324,6 @@
 - 广告主浏览历史表、合作者浏览历史表
 
 
----
-
-## 快速开始
-
-### 访问系统
-直接访问部署地址: http://112.124.2.50:5001/
-
-### 测试账号
-
-为方便快速体验系统功能,提供以下测试账号(也可以注册新账号):
-
-**管理员账号:**
-- 用户名: `admin`
-- 密码: `admin123`
-
-**广告主账号:**
-- 用户名: `testadv`
-- 密码: `123456`
-
-**合作者账号:**
-- 用户名: `testcol`
-- 密码: `123456`
-
-### 用户注册
-1. 在首页选择角色(广告主或合作者)
-2. 点击"注册"按钮
-3. 填写用户名、邮箱、手机号、密码等信息
-4. 提交注册
-
-### 用户登录
-1. 在首页选择角色
-2. 点击"登录"按钮
-3. 输入用户名和密码
-4. 登录成功后自动跳转到对应角色的首页
-
-### 管理员登录
-1. 在首页底部点击"管理员登录"入口
-2. 输入管理员账号和密码
-3. 登录成功后进入管理员仪表盘
 
 ---
 

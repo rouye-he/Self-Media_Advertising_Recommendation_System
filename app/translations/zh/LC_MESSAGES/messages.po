@@ -1,0 +1,4064 @@
+# Chinese translations for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-11-26 10:48+0800\n"
+"PO-Revision-Date: 2025-01-01 12:00+0800\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh\n"
+"Language-Team: zh <EMAIL@ADDRESS>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: adconnectdb/Lib/site-packages/click/_termui_impl.py:518
+#, python-brace-format
+msgid "{editor}: Editing failed"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/_termui_impl.py:522
+#, python-brace-format
+msgid "{editor}: Editing failed: {e}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1120
+msgid "Aborted!"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1309
+#: adconnectdb/Lib/site-packages/click/decorators.py:559
+#, fuzzy
+msgid "Show this message and exit."
+msgstr "图文"
+
+#: adconnectdb/Lib/site-packages/click/core.py:1340
+#: adconnectdb/Lib/site-packages/click/core.py:1370
+#, python-brace-format
+msgid "(Deprecated) {text}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1387
+#, fuzzy
+msgid "Options"
+msgstr "收到的申请"
+
+#: adconnectdb/Lib/site-packages/click/core.py:1413
+#, python-brace-format
+msgid "Got unexpected extra argument ({args})"
+msgid_plural "Got unexpected extra arguments ({args})"
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1429
+#, python-brace-format
+msgid "DeprecationWarning: The command {name!r} is deprecated."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1636
+#, fuzzy
+msgid "Commands"
+msgstr "评论"
+
+#: adconnectdb/Lib/site-packages/click/core.py:1668
+msgid "Missing command."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1746
+#, python-brace-format
+msgid "No such command {name!r}."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2310
+msgid "Value must be an iterable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2331
+#, python-brace-format
+msgid "Takes {nargs} values but 1 was given."
+msgid_plural "Takes {nargs} values but {len} were given."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2778
+#, python-brace-format
+msgid "env var: {var}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2808
+msgid "(dynamic)"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2821
+#, python-brace-format
+msgid "default: {default}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2834
+#, fuzzy
+msgid "required"
+msgstr "已收到"
+
+#: adconnectdb/Lib/site-packages/click/decorators.py:465
+#, python-format
+msgid "%(prog)s, version %(version)s"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/decorators.py:528
+msgid "Show the version and exit."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:44
+#: adconnectdb/Lib/site-packages/click/exceptions.py:80
+#, python-brace-format
+msgid "Error: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:72
+#, python-brace-format
+msgid "Try '{command} {option}' for help."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:121
+#, python-brace-format
+msgid "Invalid value: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:123
+#, python-brace-format
+msgid "Invalid value for {param_hint}: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:179
+msgid "Missing argument"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:181
+msgid "Missing option"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:183
+msgid "Missing parameter"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:185
+#, python-brace-format
+msgid "Missing {param_type}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:192
+#, python-brace-format
+msgid "Missing parameter: {param_name}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:212
+#, python-brace-format
+msgid "No such option: {name}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:224
+#, python-brace-format
+msgid "Did you mean {possibility}?"
+msgid_plural "(Possible options: {possibilities})"
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:262
+#, fuzzy
+msgid "unknown error"
+msgstr "未知"
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:269
+#, python-brace-format
+msgid "Could not open file {filename!r}: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/parser.py:231
+#, python-brace-format
+msgid "Argument {name!r} takes {nargs} values."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/parser.py:413
+#, python-brace-format
+msgid "Option {name!r} does not take a value."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/parser.py:474
+#, python-brace-format
+msgid "Option {name!r} requires an argument."
+msgid_plural "Option {name!r} requires {nargs} arguments."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/shell_completion.py:319
+msgid "Shell completion is not supported for Bash versions older than 4.4."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/shell_completion.py:326
+msgid "Couldn't detect Bash version, shell completion is not supported."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:158
+#, fuzzy
+msgid "Repeat for confirmation"
+msgstr "平台通知"
+
+#: adconnectdb/Lib/site-packages/click/termui.py:174
+msgid "Error: The value you entered was invalid."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:176
+#, python-brace-format
+msgid "Error: {e.message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:187
+msgid "Error: The two entered values do not match."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:243
+msgid "Error: invalid input"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:773
+msgid "Press any key to continue..."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:266
+#, python-brace-format
+msgid ""
+"Choose from:\n"
+"\t{choices}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:298
+#, python-brace-format
+msgid "{value!r} is not {choice}."
+msgid_plural "{value!r} is not one of {choices}."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:392
+#, python-brace-format
+msgid "{value!r} does not match the format {format}."
+msgid_plural "{value!r} does not match the formats {formats}."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:414
+#, python-brace-format
+msgid "{value!r} is not a valid {number_type}."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:470
+#, python-brace-format
+msgid "{value} is not in the range {range}."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:611
+#, python-brace-format
+msgid "{value!r} is not a valid boolean."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:635
+#, python-brace-format
+msgid "{value!r} is not a valid UUID."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:822
+#, fuzzy
+msgid "file"
+msgstr "个人资料"
+
+#: adconnectdb/Lib/site-packages/click/types.py:824
+#, fuzzy
+msgid "directory"
+msgstr "创作者"
+
+#: adconnectdb/Lib/site-packages/click/types.py:826
+msgid "path"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:877
+#, python-brace-format
+msgid "{name} {filename!r} does not exist."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:886
+#, python-brace-format
+msgid "{name} {filename!r} is a file."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:894
+#, python-brace-format
+msgid "{name} '{filename}' is a directory."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:903
+#, python-brace-format
+msgid "{name} {filename!r} is not readable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:912
+#, python-brace-format
+msgid "{name} {filename!r} is not writable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:921
+#, python-brace-format
+msgid "{name} {filename!r} is not executable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:988
+#, python-brace-format
+msgid "{len_type} values are required, but {len_value} was given."
+msgid_plural "{len_type} values are required, but {len_value} were given."
+msgstr[0] ""
+
+#: app/web/routes/index.py:51
+#, fuzzy
+msgid "Incorrect username or password"
+msgstr "请输入密码"
+
+#: app/web/routes/index.py:67
+#, python-brace-format
+msgid "Welcome back, {}"
+msgstr "欢迎回来，{}"
+
+#: app/web/routes/index.py:95
+msgid "All fields are required"
+msgstr ""
+
+#: app/web/routes/index.py:99
+msgid "Password confirmation does not match"
+msgstr ""
+
+#: app/web/routes/index.py:104
+msgid "Username must be between 4-20 characters"
+msgstr ""
+
+#: app/web/routes/index.py:109
+msgid "Password must be at least 8 characters"
+msgstr ""
+
+#: app/web/routes/index.py:114
+msgid "Username already exists"
+msgstr ""
+
+#: app/web/routes/index.py:118
+#, fuzzy
+msgid "Email already exists"
+msgstr "邮箱地址"
+
+#: app/web/routes/index.py:149
+msgid "Registration successful, please login"
+msgstr ""
+
+#: app/web/routes/index.py:152
+msgid "Registration failed, please try again later"
+msgstr ""
+
+#: app/web/routes/index.py:156
+msgid "An error occurred during registration, please try again later"
+msgstr ""
+
+#: app/web/routes/index.py:172
+#, fuzzy
+msgid "Incorrect administrator account or password"
+msgstr "请输入管理员密码"
+
+#: app/web/routes/index.py:182
+#, python-brace-format
+msgid "Welcome back, Administrator {}"
+msgstr "欢迎回来，管理员 {}"
+
+#: app/web/routes/index.py:195
+#, python-brace-format
+msgid "Successfully logged out, goodbye {}"
+msgstr "已成功退出登录，再见 {}"
+
+#: app/web/templates/admin/base.html:3
+#: app/web/templates/admin/content_management/base.html:3
+#: app/web/templates/admin/data_analysis/base.html:3
+#: app/web/templates/admin/financial_management/base.html:3
+#: app/web/templates/admin/system_settings/base.html:3
+#: app/web/templates/admin/user_management/base.html:3
+msgid "Administrator"
+msgstr "管理员"
+
+#: app/web/templates/admin/base.html:4
+msgid "System Administrator"
+msgstr "系统管理员"
+
+#: app/web/templates/admin/base.html:9
+msgid "Dashboard"
+msgstr "仪表盘"
+
+#: app/web/templates/admin/base.html:14
+#: app/web/templates/admin/user_management/base.html:3
+#: app/web/templates/admin/user_management/base.html:7
+msgid "User Management"
+msgstr "用户管理"
+
+#: app/web/templates/admin/base.html:19
+#: app/web/templates/admin/content_management/base.html:3
+#: app/web/templates/admin/content_management/base.html:7
+msgid "Content Management"
+msgstr "内容管理"
+
+#: app/web/templates/admin/base.html:24
+#: app/web/templates/admin/financial_management/base.html:3
+#: app/web/templates/admin/financial_management/base.html:7
+#: app/web/templates/collaborator/profile/base.html:28
+msgid "Financial Management"
+msgstr "财务管理"
+
+#: app/web/templates/admin/base.html:29
+#: app/web/templates/admin/data_analysis/base.html:3
+#: app/web/templates/admin/data_analysis/base.html:7
+msgid "Data Analysis"
+msgstr "数据分析"
+
+#: app/web/templates/admin/base.html:34
+#: app/web/templates/admin/system_settings/base.html:3
+#: app/web/templates/admin/system_settings/base.html:7
+msgid "System Settings"
+msgstr "系统设置"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:7
+#: app/web/templates/collaborator/ad_opportunities/list.html:7
+msgid "Ad Task List"
+msgstr "广告任务列表"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:10
+#: app/web/templates/admin/content_management/advertiser_requests.html:10
+#: app/web/templates/admin/content_management/collaborator_requests.html:10
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:9
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:9
+#: app/web/templates/admin/user_management/advertisers.html:9
+#: app/web/templates/admin/user_management/collaborators.html:9
+msgid "Refresh Data"
+msgstr "刷新数据"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:19
+#: app/web/templates/admin/content_management/advertiser_requests.html:19
+#: app/web/templates/admin/content_management/collaborator_requests.html:19
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:18
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:18
+#: app/web/templates/admin/user_management/advertisers.html:18
+#: app/web/templates/admin/user_management/collaborators.html:18
+#: app/web/templates/advertiser/collaborator_search/list.html:73
+#: app/web/templates/collaborator/ad_opportunities/list.html:73
+msgid "Search"
+msgstr "搜索"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:45
+#: app/web/templates/admin/data_analysis/transactions.html:92
+#: app/web/templates/advertiser/ad_tasks/base.html:3
+#: app/web/templates/advertiser/base.html:3
+#: app/web/templates/advertiser/collaboration_requests/base.html:3
+#: app/web/templates/advertiser/collaborator_search/base.html:3
+#: app/web/templates/advertiser/home/base.html:3
+#: app/web/templates/advertiser/home/base.html:11
+#: app/web/templates/advertiser/messages/base.html:3
+#: app/web/templates/advertiser/profile/base.html:3
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:580
+#: app/web/templates/index/index.html:89 app/web/templates/index/login.html:50
+#: app/web/templates/index/register.html:33
+msgid "Advertiser"
+msgstr "广告主"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:54
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:46
+#: app/web/templates/advertiser/ad_tasks/completed.html:39
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:39
+#: app/web/templates/advertiser/ad_tasks/pending.html:37
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:247
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:30
+#: app/web/templates/collaborator/ad_opportunities/history.html:30
+#: app/web/templates/collaborator/ad_opportunities/list.html:92
+#: app/web/templates/collaborator/home/recommended.html:42
+#: app/web/templates/collaborator/my_collaborations/completed.html:42
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:42
+msgid "Budget"
+msgstr "预算"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:60
+#: app/web/templates/admin/content_management/advertiser_requests.html:45
+#: app/web/templates/admin/content_management/collaborator_requests.html:45
+#: app/web/templates/admin/dashboard_overview/realtime.html:90
+#: app/web/templates/advertiser/collaboration_requests/base.html:116
+#: app/web/templates/advertiser/profile/finance.html:79
+#: app/web/templates/collaborator/profile/finance.html:76
+msgid "Status"
+msgstr "状态"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:69
+#: app/web/templates/admin/content_management/advertiser_requests.html:75
+#: app/web/templates/admin/content_management/collaborator_requests.html:75
+msgid "Created At"
+msgstr "创建时间"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:82
+#: app/web/templates/advertiser/ad_tasks/create.html:25
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:484
+msgid "Task Description"
+msgstr "任务描述"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:94
+#: app/web/templates/admin/user_management/collaborators.html:75
+#: app/web/templates/advertiser/ad_tasks/create.html:66
+#: app/web/templates/advertiser/collaborator_search/detail.html:56
+#: app/web/templates/advertiser/collaborator_search/list.html:28
+#: app/web/templates/collaborator/ad_opportunities/list.html:28
+#: app/web/templates/collaborator/profile/basic.html:68
+#: app/web/templates/collaborator/profile/edit.html:97
+msgid "Content Format"
+msgstr "内容格式"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:100
+#: app/web/templates/admin/user_management/collaborators.html:70
+#: app/web/templates/advertiser/ad_tasks/create.html:77
+#: app/web/templates/advertiser/collaborator_search/detail.html:62
+#: app/web/templates/advertiser/collaborator_search/list.html:56
+#: app/web/templates/collaborator/ad_opportunities/list.html:56
+#: app/web/templates/collaborator/profile/basic.html:74
+#: app/web/templates/collaborator/profile/edit.html:106
+msgid "Content Style"
+msgstr "内容风格"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:139
+#: app/web/templates/admin/content_management/advertiser_requests.html:97
+#: app/web/templates/admin/content_management/collaborator_requests.html:97
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:86
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:86
+#: app/web/templates/advertiser/collaboration_requests/base.html:155
+#: app/web/templates/advertiser/home/notifications.html:74
+#: app/web/templates/collaborator/home/notifications.html:74
+#: app/web/templates/collaborator/profile/finance.html:110
+msgid "Close"
+msgstr "关闭"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:277
+#: app/web/templates/admin/content_management/advertiser_requests.html:194
+#: app/web/templates/admin/content_management/collaborator_requests.html:202
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:183
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:183
+msgid "Delete"
+msgstr "删除"
+
+#: app/web/templates/admin/content_management/advertiser_requests.html:7
+msgid "Advertiser Invitation List"
+msgstr "广告主邀请列表"
+
+#: app/web/templates/admin/content_management/advertiser_requests.html:69
+#: app/web/templates/admin/content_management/collaborator_requests.html:69
+msgid "Task ID"
+msgstr "任务ID"
+
+#: app/web/templates/admin/content_management/base.html:13
+msgid "Ad Tasks List"
+msgstr "广告任务列表"
+
+#: app/web/templates/admin/content_management/base.html:18
+msgid "Advertiser Collaboration Requests"
+msgstr "广告主合作请求"
+
+#: app/web/templates/admin/content_management/base.html:23
+msgid "Collaborator Collaboration Requests"
+msgstr "合作者合作请求"
+
+#: app/web/templates/admin/content_management/collaborator_requests.html:7
+msgid "Collaborator Application List"
+msgstr "合作者申请列表"
+
+#: app/web/templates/admin/dashboard_overview/base.html:7
+msgid "Dashboard Overview"
+msgstr "仪表盘概览"
+
+#: app/web/templates/admin/dashboard_overview/base.html:13
+msgid "Real-time Monitoring"
+msgstr "实时监控"
+
+#: app/web/templates/admin/dashboard_overview/base.html:17
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:62
+msgid "Send Notification"
+msgstr "发送通知"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:17
+msgid "Recent Activities"
+msgstr "最近活动"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:19
+#: app/web/templates/admin/dashboard_overview/realtime.html:77
+msgid "Refresh"
+msgstr "刷新"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:39
+msgid "Today's Activity Distribution"
+msgstr "今日活动分布"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:52
+msgid "User Online Distribution"
+msgstr "用户在线分布"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:62
+msgid "Task Status Real-time Monitoring"
+msgstr "任务状态实时监控"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:75
+msgid "Recent Transaction Records"
+msgstr "最近交易记录"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:85
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:38
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:38
+msgid "Transaction ID"
+msgstr "交易ID"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:86
+msgid "User"
+msgstr "用户"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:87
+#: app/web/templates/advertiser/profile/finance.html:78
+#: app/web/templates/collaborator/profile/finance.html:75
+msgid "Type"
+msgstr "类型"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:88
+#: app/web/templates/advertiser/profile/finance.html:77
+#: app/web/templates/collaborator/profile/finance.html:74
+msgid "Amount"
+msgstr "金额"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:89
+msgid "Description"
+msgstr "描述"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:10
+msgid "Send System Notification"
+msgstr "发送系统通知"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:19
+msgid "Select Recipients"
+msgstr "选择接收对象"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:24
+msgid "Please select notification recipients"
+msgstr "请选择通知接收对象"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:28
+msgid "Specific Advertiser"
+msgstr "指定广告主"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:29
+msgid "Specific Collaborator"
+msgstr "指定合作者"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:45
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:54
+msgid "Notification Content"
+msgstr "通知内容"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:49
+msgid "Notification Title"
+msgstr "通知标题"
+
+#: app/web/templates/admin/data_analysis/base.html:13
+msgid "User Analysis"
+msgstr "用户分析"
+
+#: app/web/templates/admin/data_analysis/base.html:18
+msgid "Transaction Analysis"
+msgstr "交易分析"
+
+#: app/web/templates/admin/data_analysis/base.html:23
+msgid "Content Analysis"
+msgstr "内容分析"
+
+#: app/web/templates/admin/data_analysis/base.html:28
+msgid "Conversion Analysis"
+msgstr "转化分析"
+
+#: app/web/templates/admin/data_analysis/content.html:17
+msgid "Total Ad Tasks"
+msgstr "广告任务总数"
+
+#: app/web/templates/admin/data_analysis/content.html:21
+msgid "Tasks"
+msgstr "个任务"
+
+#: app/web/templates/admin/data_analysis/content.html:31
+#: app/web/templates/collaborator/home/overview.html:20
+msgid "Total Views"
+msgstr "总浏览量"
+
+#: app/web/templates/admin/data_analysis/content.html:35
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:37
+#: app/web/templates/collaborator/ad_opportunities/history.html:37
+#: app/web/templates/collaborator/ad_opportunities/list.html:99
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:458
+msgid "Views"
+msgstr "浏览量"
+
+#: app/web/templates/admin/data_analysis/content.html:45
+msgid "Total Applications"
+msgstr "总申请数"
+
+#: app/web/templates/admin/data_analysis/content.html:49
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:41
+#: app/web/templates/collaborator/ad_opportunities/history.html:41
+#: app/web/templates/collaborator/ad_opportunities/list.html:103
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:461
+msgid "Applications"
+msgstr "申请数"
+
+#: app/web/templates/admin/data_analysis/content.html:59
+#: app/web/templates/advertiser/profile/basic.html:109
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:592
+#: app/web/templates/collaborator/messages/followers.html:44
+#: app/web/templates/collaborator/messages/following.html:44
+msgid "Average Budget"
+msgstr "平均预算"
+
+#: app/web/templates/admin/data_analysis/content.html:63
+msgid "CNY/Task"
+msgstr "元/任务"
+
+#: app/web/templates/admin/data_analysis/content.html:74
+msgid "Content Publishing Trend"
+msgstr "内容发布趋势"
+
+#: app/web/templates/admin/data_analysis/content.html:90
+#: app/web/templates/advertiser/home/overview.html:98
+msgid "Task Status Distribution"
+msgstr "任务状态分布"
+
+#: app/web/templates/admin/data_analysis/content.html:103
+msgid "Content Format Distribution"
+msgstr "内容格式分布"
+
+#: app/web/templates/admin/data_analysis/content.html:113
+msgid "Content Style Distribution"
+msgstr "内容风格分布"
+
+#: app/web/templates/admin/data_analysis/content.html:125
+msgid "Budget Range Distribution"
+msgstr "预算区间分布"
+
+#: app/web/templates/admin/data_analysis/content.html:135
+msgid "Platform Requirement Distribution"
+msgstr "平台要求分布"
+
+#: app/web/templates/admin/data_analysis/conversion.html:17
+msgid "View Conversion Rate"
+msgstr "浏览转化率"
+
+#: app/web/templates/admin/data_analysis/conversion.html:21
+msgid "View to Application"
+msgstr "浏览到申请"
+
+#: app/web/templates/admin/data_analysis/conversion.html:31
+msgid "Application Conversion Rate"
+msgstr "申请转化率"
+
+#: app/web/templates/admin/data_analysis/conversion.html:35
+msgid "Application to Collaboration"
+msgstr "申请到合作"
+
+#: app/web/templates/admin/data_analysis/conversion.html:45
+msgid "Overall Conversion Rate"
+msgstr "整体转化率"
+
+#: app/web/templates/admin/data_analysis/conversion.html:49
+msgid "Publish to Complete"
+msgstr "发布到完成"
+
+#: app/web/templates/admin/data_analysis/conversion.html:59
+msgid "Conversion Funnel Ratio"
+msgstr "转化漏斗比例"
+
+#: app/web/templates/admin/data_analysis/conversion.html:63
+msgid "View:Apply:Complete"
+msgstr "浏览:申请:完成"
+
+#: app/web/templates/admin/data_analysis/conversion.html:74
+msgid "Conversion Rate Trend"
+msgstr "转化率趋势"
+
+#: app/web/templates/admin/data_analysis/conversion.html:90
+msgid "Conversion Funnel"
+msgstr "转化漏斗"
+
+#: app/web/templates/admin/data_analysis/transactions.html:17
+msgid "Total Advertiser Transactions"
+msgstr "广告主交易总数"
+
+#: app/web/templates/admin/data_analysis/transactions.html:21
+#: app/web/templates/admin/data_analysis/transactions.html:49
+msgid "Transactions"
+msgstr "笔交易"
+
+#: app/web/templates/admin/data_analysis/transactions.html:31
+msgid "Total Advertiser Transaction Amount"
+msgstr "广告主交易总额"
+
+#: app/web/templates/admin/data_analysis/transactions.html:35
+#: app/web/templates/admin/data_analysis/transactions.html:63
+msgid "Total Transaction Amount"
+msgstr "总交易金额"
+
+#: app/web/templates/admin/data_analysis/transactions.html:45
+msgid "Total Collaborator Transactions"
+msgstr "合作者交易总数"
+
+#: app/web/templates/admin/data_analysis/transactions.html:59
+msgid "Total Collaborator Transaction Amount"
+msgstr "合作者交易总额"
+
+#: app/web/templates/admin/data_analysis/transactions.html:74
+msgid "Monthly Transaction Trend"
+msgstr "月度交易趋势"
+
+#: app/web/templates/admin/data_analysis/transactions.html:90
+msgid "Income/Expense Ratio Analysis"
+msgstr "收支比例分析"
+
+#: app/web/templates/admin/data_analysis/transactions.html:107
+msgid "Transaction User Distribution"
+msgstr "交易用户分布"
+
+#: app/web/templates/admin/data_analysis/transactions.html:117
+msgid "Transaction Amount Distribution"
+msgstr "交易金额分布"
+
+#: app/web/templates/admin/data_analysis/users.html:8
+msgid "User Overview"
+msgstr "用户概览"
+
+#: app/web/templates/admin/data_analysis/users.html:14
+msgid "Total Users"
+msgstr "总用户数"
+
+#: app/web/templates/admin/data_analysis/users.html:18
+msgid "Advertiser Count"
+msgstr "广告主数量"
+
+#: app/web/templates/admin/data_analysis/users.html:22
+msgid "Collaborator Count"
+msgstr "合作者数量"
+
+#: app/web/templates/admin/data_analysis/users.html:26
+msgid "Recently Active Users"
+msgstr "最近活跃用户"
+
+#: app/web/templates/admin/data_analysis/users.html:30
+msgid "New Users This Month"
+msgstr "本月新增用户"
+
+#: app/web/templates/admin/data_analysis/users.html:34
+msgid "User Conversion Rate"
+msgstr "用户转化率"
+
+#: app/web/templates/admin/data_analysis/users.html:46
+msgid "User Growth Trend"
+msgstr "用户增长趋势"
+
+#: app/web/templates/admin/data_analysis/users.html:56
+msgid "User Type Distribution"
+msgstr "用户类型分布"
+
+#: app/web/templates/admin/data_analysis/users.html:69
+msgid "Collaborator Platform Distribution"
+msgstr "合作者平台分布"
+
+#: app/web/templates/admin/data_analysis/users.html:81
+msgid "Collaborator Follower Distribution"
+msgstr "合作者粉丝数分布"
+
+#: app/web/templates/admin/data_analysis/users.html:91
+msgid "Advertiser Industry Distribution"
+msgstr "广告主行业分布"
+
+#: app/web/templates/admin/data_analysis/users.html:104
+msgid "User Activity Analysis"
+msgstr "用户活跃度分析"
+
+#: app/web/templates/admin/data_analysis/users.html:117
+msgid "Advertiser Budget Range Distribution"
+msgstr "广告主预算范围分布"
+
+#: app/web/templates/admin/data_analysis/users.html:127
+msgid "Collaborator Content Domain Distribution"
+msgstr "合作者内容领域分布"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:6
+#: app/web/templates/admin/financial_management/base.html:13
+msgid "Advertiser Transaction Records"
+msgstr "广告主交易记录"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:59
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:59
+msgid "Transaction Type"
+msgstr "交易类型"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:68
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:68
+msgid "Transaction Amount"
+msgstr "交易金额"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:74
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:74
+msgid "Transaction Time"
+msgstr "交易时间"
+
+#: app/web/templates/admin/financial_management/base.html:18
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:6
+msgid "Collaborator Transaction Records"
+msgstr "合作者交易记录"
+
+#: app/web/templates/admin/system_settings/base.html:13
+msgid "Basic Configuration"
+msgstr "基本配置"
+
+#: app/web/templates/admin/system_settings/basic.html:6
+msgid "Default Avatar Settings"
+msgstr "默认头像设置"
+
+#: app/web/templates/admin/system_settings/basic.html:8
+#: app/web/templates/index/admin_login.html:57
+#: app/web/templates/index/login.html:78
+#: app/web/templates/index/register.html:113
+msgid "Back to Home"
+msgstr "返回首页"
+
+#: app/web/templates/admin/system_settings/basic.html:20
+#: app/web/templates/admin/system_settings/basic.html:24
+msgid "Advertiser Default Avatar"
+msgstr "广告主默认头像"
+
+#: app/web/templates/admin/system_settings/basic.html:29
+#: app/web/templates/admin/system_settings/basic.html:60
+#: app/web/templates/collaborator/profile/edit.html:33
+msgid "Upload New Avatar"
+msgstr "上传新头像"
+
+#: app/web/templates/admin/system_settings/basic.html:35
+#: app/web/templates/admin/system_settings/basic.html:66
+#: app/web/templates/advertiser/profile/edit.html:94
+#: app/web/templates/collaborator/profile/edit.html:136
+msgid "Save Changes"
+msgstr "保存更改"
+
+#: app/web/templates/admin/system_settings/basic.html:38
+#: app/web/templates/admin/system_settings/basic.html:69
+msgid "Note: Only PNG format supported, recommended size 200x200 pixels"
+msgstr "注意：仅支持PNG格式，建议尺寸200x200像素"
+
+#: app/web/templates/admin/system_settings/basic.html:51
+#: app/web/templates/admin/system_settings/basic.html:55
+msgid "Collaborator Default Avatar"
+msgstr "合作者默认头像"
+
+#: app/web/templates/admin/user_management/advertisers.html:6
+msgid "Advertiser User List"
+msgstr "广告主用户列表"
+
+#: app/web/templates/admin/user_management/advertisers.html:32
+msgid "Edit Advertiser"
+msgstr "编辑广告主"
+
+#: app/web/templates/admin/user_management/advertisers.html:39
+#: app/web/templates/admin/user_management/collaborators.html:39
+#: app/web/templates/advertiser/collaborator_search/detail.html:30
+#: app/web/templates/advertiser/profile/edit.html:42
+#: app/web/templates/collaborator/profile/basic.html:27
+#: app/web/templates/collaborator/profile/edit.html:44
+#: app/web/templates/index/login.html:24
+#: app/web/templates/index/register.html:48
+msgid "Username"
+msgstr "用户名"
+
+#: app/web/templates/admin/user_management/advertisers.html:44
+#: app/web/templates/admin/user_management/collaborators.html:44
+#: app/web/templates/advertiser/profile/edit.html:75
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:219
+#: app/web/templates/collaborator/profile/basic.html:31
+#: app/web/templates/index/register.html:59
+msgid "Email"
+msgstr "邮箱"
+
+#: app/web/templates/admin/user_management/advertisers.html:49
+#: app/web/templates/admin/user_management/collaborators.html:49
+#: app/web/templates/index/login.html:33
+#: app/web/templates/index/register.html:79
+msgid "Password"
+msgstr "密码"
+
+#: app/web/templates/admin/user_management/advertisers.html:55
+#: app/web/templates/advertiser/profile/basic.html:23
+#: app/web/templates/advertiser/profile/edit.html:59
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:172
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:584
+msgid "Company Name"
+msgstr "公司名称"
+
+#: app/web/templates/admin/user_management/advertisers.html:60
+#: app/web/templates/advertiser/profile/basic.html:27
+#: app/web/templates/advertiser/profile/edit.html:63
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:176
+msgid "Industry"
+msgstr "行业"
+
+#: app/web/templates/admin/user_management/advertisers.html:65
+#: app/web/templates/admin/user_management/collaborators.html:60
+#: app/web/templates/advertiser/profile/basic.html:49
+msgid "Contact Phone"
+msgstr "联系电话"
+
+#: app/web/templates/admin/user_management/advertisers.html:71
+#: app/web/templates/admin/user_management/advertisers.html:90
+#: app/web/templates/admin/user_management/collaborators.html:86
+#: app/web/templates/admin/user_management/collaborators.html:105
+#: app/web/templates/advertiser/collaboration_requests/sent.html:42
+#: app/web/templates/advertiser/home/recommended.html:100
+#: app/web/templates/advertiser/profile/edit.html:92
+#: app/web/templates/advertiser/profile/edit.html:132
+#: app/web/templates/advertiser/profile/finance.html:147
+#: app/web/templates/advertiser/profile/finance.html:200
+#: app/web/templates/collaborator/collaboration_requests/sent.html:42
+#: app/web/templates/collaborator/home/recommended.html:98
+#: app/web/templates/collaborator/profile/edit.html:134
+#: app/web/templates/collaborator/profile/edit.html:173
+#: app/web/templates/collaborator/profile/finance.html:149
+msgid "Cancel"
+msgstr "取消"
+
+#: app/web/templates/admin/user_management/advertisers.html:72
+#: app/web/templates/admin/user_management/collaborators.html:87
+msgid "Save"
+msgstr "保存"
+
+#: app/web/templates/admin/user_management/advertisers.html:83
+#: app/web/templates/admin/user_management/advertisers.html:91
+#: app/web/templates/admin/user_management/collaborators.html:98
+#: app/web/templates/admin/user_management/collaborators.html:106
+msgid "Confirm"
+msgstr "确认"
+
+#: app/web/templates/admin/user_management/advertisers.html:86
+msgid ""
+"Are you sure you want to delete this advertiser account? This action "
+"cannot be undone."
+msgstr ""
+
+#: app/web/templates/admin/user_management/base.html:13
+msgid "Advertiser List"
+msgstr "广告主列表"
+
+#: app/web/templates/admin/user_management/base.html:18
+#: app/web/templates/advertiser/collaborator_search/base.html:17
+#: app/web/templates/advertiser/collaborator_search/list.html:7
+msgid "Collaborator List"
+msgstr "合作者列表"
+
+#: app/web/templates/admin/user_management/collaborators.html:6
+msgid "Collaborator User List"
+msgstr "合作者用户列表"
+
+#: app/web/templates/admin/user_management/collaborators.html:32
+msgid "Edit Collaborator"
+msgstr "编辑合作者"
+
+#: app/web/templates/admin/user_management/collaborators.html:55
+#: app/web/templates/advertiser/collaborator_search/list.html:16
+#: app/web/templates/collaborator/ad_opportunities/list.html:16
+msgid "Platform"
+msgstr "平台"
+
+#: app/web/templates/admin/user_management/collaborators.html:65
+#: app/web/templates/advertiser/collaborator_search/detail.html:68
+#: app/web/templates/advertiser/collaborator_search/list.html:40
+#: app/web/templates/collaborator/ad_opportunities/list.html:40
+#: app/web/templates/collaborator/profile/basic.html:80
+#: app/web/templates/collaborator/profile/edit.html:116
+msgid "Content Domain"
+msgstr "内容领域"
+
+#: app/web/templates/admin/user_management/collaborators.html:80
+#: app/web/templates/advertiser/collaborator_search/detail.html:38
+msgid "Follower Count"
+msgstr "粉丝数"
+
+#: app/web/templates/admin/user_management/collaborators.html:101
+msgid ""
+"Are you sure you want to delete this collaborator account? This action "
+"cannot be undone."
+msgstr ""
+
+#: app/web/templates/advertiser/base.html:4
+#: app/web/templates/collaborator/base.html:4
+msgid "Content Creator"
+msgstr "内容创作者"
+
+#: app/web/templates/advertiser/base.html:9
+#: app/web/templates/advertiser/home/base.html:3
+#: app/web/templates/advertiser/home/base.html:11
+#: app/web/templates/collaborator/base.html:9
+#: app/web/templates/collaborator/home/base.html:3
+#: app/web/templates/collaborator/home/base.html:12
+#: app/web/templates/index/index.html:3
+msgid "Home"
+msgstr "首页"
+
+#: app/web/templates/advertiser/base.html:14
+#: app/web/templates/advertiser/profile/base.html:3
+#: app/web/templates/advertiser/profile/base.html:11
+#: app/web/templates/collaborator/base.html:14
+#: app/web/templates/collaborator/profile/base.html:3
+msgid "Profile"
+msgstr "个人资料"
+
+#: app/web/templates/advertiser/base.html:19
+#: app/web/templates/collaborator/ad_opportunities/base.html:3
+#: app/web/templates/collaborator/ad_opportunities/base.html:12
+#: app/web/templates/collaborator/base.html:19
+msgid "Ad Opportunities"
+msgstr "广告机会"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:42
+#: app/web/templates/advertiser/base.html:24
+#: app/web/templates/advertiser/collaboration_requests/base.html:108
+#: app/web/templates/collaborator/ad_opportunities/base.html:3
+#: app/web/templates/collaborator/base.html:3
+#: app/web/templates/collaborator/collaboration_requests/base.html:3
+#: app/web/templates/collaborator/home/base.html:3
+#: app/web/templates/collaborator/home/base.html:12
+#: app/web/templates/collaborator/messages/base.html:3
+#: app/web/templates/collaborator/my_collaborations/base.html:3
+#: app/web/templates/collaborator/profile/base.html:3
+#: app/web/templates/index/index.html:141 app/web/templates/index/login.html:58
+#: app/web/templates/index/register.html:41
+msgid "Collaborator"
+msgstr "合作者"
+
+#: app/web/templates/advertiser/base.html:29
+#: app/web/templates/advertiser/collaboration_requests/base.html:3
+#: app/web/templates/advertiser/collaboration_requests/base.html:20
+#: app/web/templates/collaborator/base.html:29
+msgid "Collaboration Requests"
+msgstr "合作邀请"
+
+#: app/web/templates/advertiser/base.html:37
+#: app/web/templates/advertiser/messages/base.html:3
+#: app/web/templates/advertiser/messages/base.html:14
+#: app/web/templates/collaborator/base.html:37
+#: app/web/templates/collaborator/messages/base.html:3
+#: app/web/templates/collaborator/messages/base.html:15
+msgid "Message Center"
+msgstr "消息中心"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:3
+#: app/web/templates/advertiser/ad_tasks/base.html:11
+#: app/web/templates/advertiser/home/overview.html:13
+msgid "Ad Tasks"
+msgstr "广告任务"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:17
+msgid "Create Ad Task"
+msgstr "发布广告任务"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:22
+#: app/web/templates/advertiser/ad_tasks/pending.html:12
+msgid "Pending Tasks"
+msgstr "待合作任务"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:27
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:12
+#: app/web/templates/collaborator/my_collaborations/base.html:18
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:12
+msgid "Ongoing Projects"
+msgstr "进行中项目"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:32
+#: app/web/templates/advertiser/ad_tasks/completed.html:12
+#: app/web/templates/collaborator/my_collaborations/base.html:23
+#: app/web/templates/collaborator/my_collaborations/completed.html:12
+msgid "Completed Projects"
+msgstr "已完成项目"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:37
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:12
+msgid "Cancelled Projects"
+msgstr "已取消项目"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:47
+#: app/web/templates/advertiser/collaboration_requests/base.html:44
+#: app/web/templates/advertiser/collaborator_search/base.html:37
+#: app/web/templates/advertiser/home/base.html:37
+#: app/web/templates/advertiser/messages/base.html:43
+#: app/web/templates/advertiser/profile/base.html:37
+#: app/web/templates/collaborator/ad_opportunities/base.html:38
+#: app/web/templates/collaborator/collaboration_requests/base.html:44
+#: app/web/templates/collaborator/home/base.html:38
+#: app/web/templates/collaborator/messages/base.html:44
+#: app/web/templates/collaborator/my_collaborations/base.html:33
+#: app/web/templates/collaborator/profile/base.html:38
+msgid "Please select the content you want to view from above"
+msgstr "请从上方选择您要查看的内容"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:13
+#: app/web/templates/advertiser/ad_tasks/completed.html:13
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:13
+#: app/web/templates/advertiser/ad_tasks/pending.html:13
+#: app/web/templates/collaborator/my_collaborations/completed.html:13
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:13
+msgid "items"
+msgstr "个"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:31
+#: app/web/templates/advertiser/collaboration_requests/sent.html:170
+#: app/web/templates/advertiser/collaboration_requests/sent.html:187
+#: app/web/templates/advertiser/home/overview.html:124
+msgid "Cancelled"
+msgstr "已取消"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:46
+#: app/web/templates/advertiser/ad_tasks/create.html:36
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:39
+#: app/web/templates/advertiser/ad_tasks/pending.html:37
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:455
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:42
+msgid "Deadline"
+msgstr "截止日期"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:56
+#: app/web/templates/advertiser/ad_tasks/completed.html:49
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:49
+#: app/web/templates/advertiser/ad_tasks/pending.html:47
+#: app/web/templates/advertiser/collaborator_search/favorites.html:59
+#: app/web/templates/advertiser/collaborator_search/history.html:64
+#: app/web/templates/advertiser/collaborator_search/list.html:122
+#: app/web/templates/advertiser/home/notifications.html:39
+#: app/web/templates/advertiser/home/recommended.html:48
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:67
+#: app/web/templates/collaborator/ad_opportunities/history.html:72
+#: app/web/templates/collaborator/ad_opportunities/list.html:129
+#: app/web/templates/collaborator/home/notifications.html:39
+#: app/web/templates/collaborator/home/recommended.html:48
+#: app/web/templates/collaborator/my_collaborations/completed.html:49
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:49
+msgid "View Details"
+msgstr "查看详情"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:60
+#: app/web/templates/advertiser/ad_tasks/completed.html:53
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:53
+#: app/web/templates/advertiser/ad_tasks/pending.html:51
+msgid "View Collaborator"
+msgstr "查看合作者"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:71
+msgid "No cancelled projects"
+msgstr "暂无已取消项目"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:72
+msgid "You have no cancelled projects."
+msgstr "您没有已取消的项目。"
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:39
+msgid "Completion Time"
+msgstr "完成时间"
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:42
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:42
+msgid "No description"
+msgstr "暂无描述"
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:64
+#: app/web/templates/collaborator/my_collaborations/completed.html:65
+msgid "No completed projects"
+msgstr "暂无已完成项目"
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:65
+msgid "You have no completed projects yet."
+msgstr "您还没有已完成的项目。"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:6
+msgid "Create New Ad Task"
+msgstr "发布新广告任务"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:17
+#: app/web/templates/collaborator/profile/edit.html:56
+msgid "Basic Information"
+msgstr "基本信息"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:21
+msgid "Task Title"
+msgstr "任务标题"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:22
+msgid "Concise and clear task title"
+msgstr "简洁明了的任务标题"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:26
+msgid "Detailed description of your requirements, goals and expectations..."
+msgstr "详细描述您的需求、目标和期望..."
+
+#: app/web/templates/advertiser/ad_tasks/create.html:29
+msgid "Budget Amount"
+msgstr "预算金额"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:32
+msgid "Minimum budget 100 yuan"
+msgstr "最低预算100元"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:51
+msgid "Content Requirements"
+msgstr "内容要求"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:56
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:516
+msgid "Target Audience"
+msgstr "目标受众"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:57
+msgid "For example: 18-25 year old women, tech enthusiasts, etc."
+msgstr "例如：18-25岁女性、科技爱好者等"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:60
+msgid "Platform Requirements"
+msgstr "平台要求"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:61
+msgid "For example: TikTok, Xiaohongshu, Bilibili, etc."
+msgstr "例如：抖音、小红书、B站等"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:68
+#: app/web/templates/advertiser/ad_tasks/create.html:79
+msgid "Please select"
+msgstr "请选择"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:69
+#: app/web/templates/collaborator/ad_opportunities/list.html:34
+#: app/web/templates/collaborator/profile/edit.html:99
+msgid "Video"
+msgstr "视频"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:70
+#: app/web/templates/advertiser/collaborator_search/list.html:31
+msgid "Image and Text"
+msgstr "图文"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:71
+#: app/web/templates/advertiser/collaborator_search/list.html:35
+#: app/web/templates/collaborator/ad_opportunities/list.html:35
+#: app/web/templates/collaborator/profile/edit.html:101
+msgid "Audio"
+msgstr "音频"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:72
+#: app/web/templates/advertiser/collaborator_search/list.html:33
+#: app/web/templates/collaborator/ad_opportunities/list.html:33
+msgid "Live Stream"
+msgstr "直播"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:73
+#: app/web/templates/advertiser/collaborator_search/list.html:36
+#: app/web/templates/collaborator/ad_opportunities/list.html:36
+#: app/web/templates/collaborator/profile/edit.html:102
+msgid "Q&A"
+msgstr "问答"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:80
+#: app/web/templates/collaborator/ad_opportunities/list.html:62
+#: app/web/templates/collaborator/profile/edit.html:125
+msgid "Fashion"
+msgstr "时尚"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:81
+msgid "Funny"
+msgstr "搞笑"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:82
+#: app/web/templates/collaborator/ad_opportunities/list.html:64
+#: app/web/templates/collaborator/profile/edit.html:108
+msgid "Inspirational"
+msgstr "励志"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:83
+#: app/web/templates/collaborator/ad_opportunities/list.html:60
+#: app/web/templates/collaborator/profile/edit.html:109
+msgid "Literary"
+msgstr "文艺"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:84
+#: app/web/templates/collaborator/profile/edit.html:112
+msgid "Professional"
+msgstr "专业"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:85
+msgid "Daily"
+msgstr "日常"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:86
+msgid "Creative"
+msgstr "创意"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:87
+msgid "Comprehensive"
+msgstr "综合"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:88
+msgid "Other"
+msgstr "其他"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:93
+msgid "Detailed Requirements"
+msgstr "详细要求"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:94
+msgid ""
+"Please describe your specific requirements for collaborators, evaluation "
+"criteria, etc."
+msgstr "请详细描述您对合作者的具体要求、评判标准等..."
+
+#: app/web/templates/advertiser/ad_tasks/create.html:104
+msgid "Publish Now"
+msgstr "立即发布"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:31
+#: app/web/templates/advertiser/collaborator_search/detail.html:89
+#: app/web/templates/advertiser/profile/basic.html:76
+#: app/web/templates/advertiser/profile/basic.html:82
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:31
+#: app/web/templates/collaborator/profile/basic.html:101
+#: app/web/templates/collaborator/profile/basic.html:107
+msgid "Unknown"
+msgstr "未知"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:57
+msgid "Mark as Complete"
+msgstr "标记完成"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:67
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:65
+msgid "No ongoing projects"
+msgstr "暂无进行中项目"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:68
+msgid "You have no ongoing projects at the moment."
+msgstr "您当前没有进行中的项目。"
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:27
+#: app/web/templates/advertiser/home/overview.html:112
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:452
+msgid "Published"
+msgstr "已发布"
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:55
+msgid "Cancel Task"
+msgstr "取消任务"
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:65
+msgid "No pending tasks"
+msgstr "暂无待合作任务"
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:66
+msgid ""
+"You currently have no published ad tasks. You can create and publish new "
+"tasks to attract collaborators to participate in your advertising "
+"campaigns."
+msgstr "您当前没有已发布的广告任务，可以创建新任务并发布以吸引合作者参与您的广告活动。"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:26
+#: app/web/templates/collaborator/collaboration_requests/base.html:26
+msgid "Sent"
+msgstr "已发送"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:31
+#: app/web/templates/collaborator/collaboration_requests/base.html:31
+msgid "Received"
+msgstr "已收到"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:68
+#, fuzzy
+msgid "Collaboration Request Details"
+msgstr "合作邀请"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:68
+#, fuzzy
+msgid "Collaboration Invitation Details"
+msgstr "合作者列表"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:69
+#, fuzzy
+msgid "Loading details..."
+msgstr "查看详情"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:91
+msgid "My Reply"
+msgstr ""
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:91
+#, fuzzy
+msgid "Collaborator Reply"
+msgstr "合作者列表"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:112
+#, fuzzy
+msgid "Send Time"
+msgstr "时间"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:127
+#, fuzzy
+msgid "Ad Task"
+msgstr "广告任务"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:139
+msgid "Request Content"
+msgstr ""
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:139
+#, fuzzy
+msgid "Invitation Content"
+msgstr "管理员账号"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:8
+#: app/web/templates/advertiser/collaboration_requests/received.html:29
+#: app/web/templates/collaborator/collaboration_requests/received.html:8
+#: app/web/templates/collaborator/collaboration_requests/received.html:29
+msgid "Pending"
+msgstr "待处理"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:44
+#: app/web/templates/advertiser/collaboration_requests/received.html:105
+#: app/web/templates/advertiser/collaboration_requests/received.html:160
+#: app/web/templates/advertiser/collaboration_requests/sent.html:39
+#: app/web/templates/advertiser/collaboration_requests/sent.html:97
+#: app/web/templates/advertiser/collaboration_requests/sent.html:152
+#: app/web/templates/advertiser/collaboration_requests/sent.html:207
+#: app/web/templates/collaborator/collaboration_requests/received.html:44
+#: app/web/templates/collaborator/collaboration_requests/received.html:105
+#: app/web/templates/collaborator/collaboration_requests/received.html:160
+#: app/web/templates/collaborator/collaboration_requests/sent.html:39
+#: app/web/templates/collaborator/collaboration_requests/sent.html:97
+#: app/web/templates/collaborator/collaboration_requests/sent.html:152
+#: app/web/templates/collaborator/collaboration_requests/sent.html:207
+msgid "View"
+msgstr "查看"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:47
+#: app/web/templates/collaborator/collaboration_requests/received.html:47
+msgid "Accept"
+msgstr "接受"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:50
+#: app/web/templates/collaborator/collaboration_requests/received.html:50
+msgid "Reject"
+msgstr "拒绝"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:60
+#: app/web/templates/collaborator/collaboration_requests/received.html:60
+#: app/web/templates/collaborator/collaboration_requests/sent.html:52
+msgid "No pending requests"
+msgstr "暂无待处理请求"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:61
+msgid "You currently have no collaboration requests to process"
+msgstr "您目前没有需要处理的合作申请"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:68
+#: app/web/templates/advertiser/collaboration_requests/received.html:85
+#: app/web/templates/advertiser/collaboration_requests/sent.html:60
+#: app/web/templates/advertiser/collaboration_requests/sent.html:77
+#: app/web/templates/collaborator/collaboration_requests/received.html:68
+#: app/web/templates/collaborator/collaboration_requests/received.html:85
+#: app/web/templates/collaborator/collaboration_requests/sent.html:60
+#: app/web/templates/collaborator/collaboration_requests/sent.html:77
+msgid "Accepted"
+msgstr "已接受"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:115
+#: app/web/templates/advertiser/collaboration_requests/sent.html:107
+#: app/web/templates/collaborator/collaboration_requests/received.html:115
+#: app/web/templates/collaborator/collaboration_requests/sent.html:107
+msgid "No accepted requests"
+msgstr "暂无已接受请求"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:116
+msgid "You have not accepted any collaboration requests yet"
+msgstr "您还没有接受任何合作申请"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:123
+#: app/web/templates/advertiser/collaboration_requests/received.html:140
+#: app/web/templates/advertiser/collaboration_requests/sent.html:115
+#: app/web/templates/advertiser/collaboration_requests/sent.html:132
+#: app/web/templates/collaborator/collaboration_requests/received.html:123
+#: app/web/templates/collaborator/collaboration_requests/received.html:140
+#: app/web/templates/collaborator/collaboration_requests/sent.html:115
+#: app/web/templates/collaborator/collaboration_requests/sent.html:132
+msgid "Rejected"
+msgstr "已拒绝"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:170
+#: app/web/templates/advertiser/collaboration_requests/sent.html:162
+#: app/web/templates/collaborator/collaboration_requests/received.html:170
+#: app/web/templates/collaborator/collaboration_requests/sent.html:162
+msgid "No rejected requests"
+msgstr "暂无被拒绝的请求"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:171
+msgid "You have not rejected any collaboration requests yet"
+msgstr "您还没有拒绝任何合作申请"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:7
+#: app/web/templates/advertiser/collaboration_requests/sent.html:24
+msgid "Awaiting Response"
+msgstr "待回应"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:52
+msgid "No pending responses"
+msgstr "暂无待回应请求"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:53
+msgid ""
+"You currently have no invitations awaiting collaborator response, you can"
+" send new invitations to start collaboration"
+msgstr "您目前没有等待合作者回应的邀请，可以发送新的邀请开始合作"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:108
+msgid ""
+"Your invitations have not been accepted by collaborators yet, please wait"
+" patiently for their response"
+msgstr "您的邀请暂未被合作者接受，耐心等待对方回应"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:163
+msgid "No collaborators have rejected your invitations, which is a good thing"
+msgstr "目前没有合作者拒绝您的邀请，这是好事情"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:217
+msgid "No cancelled requests"
+msgstr "暂无已取消请求"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:218
+msgid "You have not cancelled any collaboration invitations"
+msgstr "您暂未取消任何合作邀请"
+
+#: app/web/templates/advertiser/collaborator_search/base.html:3
+#: app/web/templates/advertiser/collaborator_search/base.html:11
+#: app/web/templates/advertiser/collaborator_search/favorites.html:74
+#: app/web/templates/advertiser/collaborator_search/history.html:76
+#: app/web/templates/advertiser/messages/followers.html:68
+#: app/web/templates/advertiser/messages/following.html:67
+#: app/web/templates/advertiser/messages/following.html:115
+msgid "Find Collaborators"
+msgstr "寻找合作者"
+
+#: app/web/templates/advertiser/collaborator_search/base.html:22
+#: app/web/templates/advertiser/home/overview.html:84
+msgid "Favorite Collaborators"
+msgstr "收藏合作者"
+
+#: app/web/templates/advertiser/collaborator_search/base.html:27
+#: app/web/templates/collaborator/ad_opportunities/base.html:28
+msgid "Browse History"
+msgstr "浏览记录"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:6
+#, fuzzy
+msgid "Collaborator Details"
+msgstr "合作者列表"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:12
+#, fuzzy
+msgid "Back to Collaborator List"
+msgstr "合作者列表"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:20
+#: app/web/templates/collaborator/profile/basic.html:14
+#: app/web/templates/collaborator/profile/basic.html:16
+#: app/web/templates/collaborator/profile/edit.html:19
+#: app/web/templates/collaborator/profile/edit.html:21
+#: app/web/templates/collaborator/profile/edit.html:24
+msgid "Avatar"
+msgstr "头像"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:24
+#: app/web/templates/collaborator/profile/basic.html:21
+msgid "Default Avatar"
+msgstr "默认头像"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:34
+#: app/web/templates/collaborator/profile/basic.html:35
+msgid "Main Platform"
+msgstr "主要平台"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:35
+#: app/web/templates/advertiser/collaborator_search/detail.html:57
+#: app/web/templates/advertiser/collaborator_search/detail.html:63
+#: app/web/templates/advertiser/collaborator_search/detail.html:69
+#: app/web/templates/advertiser/profile/basic.html:28
+#: app/web/templates/advertiser/profile/basic.html:50
+msgid "Not set"
+msgstr "未设置"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:50
+#: app/web/templates/collaborator/profile/edit.html:92
+msgid "Content Features"
+msgstr "内容特征"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:82
+#: app/web/templates/advertiser/profile/basic.html:69
+#: app/web/templates/collaborator/profile/basic.html:94
+msgid "Account Information"
+msgstr "账户信息"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:88
+#: app/web/templates/advertiser/profile/basic.html:75
+#: app/web/templates/collaborator/profile/basic.html:100
+msgid "Account Created Date"
+msgstr "账户创建日期"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:94
+#: app/web/templates/advertiser/messages/followers.html:45
+#: app/web/templates/advertiser/messages/following.html:45
+#: app/web/templates/advertiser/profile/basic.html:105
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:588
+#: app/web/templates/collaborator/messages/followers.html:44
+#: app/web/templates/collaborator/messages/following.html:44
+#: app/web/templates/collaborator/profile/basic.html:146
+msgid "Historical Collaborations"
+msgstr "历史合作数"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:108
+#: app/web/templates/collaborator/profile/basic.html:120
+msgid "Content Interaction Data"
+msgstr "内容互动数据"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:114
+#, fuzzy
+msgid "Likes Count"
+msgstr "获赞"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:118
+#, fuzzy
+msgid "Favorites Count"
+msgstr "收藏合作者"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:122
+#, fuzzy
+msgid "Shares Count"
+msgstr "分享"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:126
+#, fuzzy
+msgid "Comments Count"
+msgstr "评论"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:130
+#, fuzzy
+msgid "Clicks Count"
+msgstr "一键沟通协作"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:139
+#: app/web/templates/advertiser/collaborator_search/favorites.html:60
+#: app/web/templates/advertiser/collaborator_search/history.html:65
+#: app/web/templates/advertiser/collaborator_search/list.html:123
+msgid "Invite Collaboration"
+msgstr "邀请合作"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:142
+#: app/web/templates/advertiser/messages/followers.html:56
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:264
+#: app/web/templates/collaborator/messages/followers.html:55
+msgid "Following"
+msgstr "关注"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:142
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:264
+#, fuzzy
+msgid "Follow"
+msgstr "取消关注"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:145
+msgid "Favorited"
+msgstr ""
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:145
+msgid "Favorite"
+msgstr ""
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:7
+msgid "My Favorite Collaborators"
+msgstr "我收藏的合作者"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:10
+#: app/web/templates/advertiser/collaborator_search/history.html:10
+msgid "Search More Collaborators"
+msgstr "搜索更多合作者"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:28
+#: app/web/templates/advertiser/collaborator_search/history.html:28
+#: app/web/templates/advertiser/collaborator_search/list.html:91
+msgid "Platform not set"
+msgstr "未设置平台"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:29
+#: app/web/templates/advertiser/collaborator_search/history.html:29
+#: app/web/templates/advertiser/collaborator_search/list.html:92
+#: app/web/templates/advertiser/messages/followers.html:45
+#: app/web/templates/advertiser/messages/following.html:45
+#: app/web/templates/collaborator/home/overview.html:106
+msgid "Followers"
+msgstr "粉丝数"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:36
+#: app/web/templates/advertiser/collaborator_search/history.html:36
+#: app/web/templates/advertiser/collaborator_search/list.html:99
+#: app/web/templates/collaborator/home/overview.html:112
+#: app/web/templates/collaborator/profile/basic.html:126
+msgid "Likes"
+msgstr "获赞"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:40
+#: app/web/templates/advertiser/collaborator_search/history.html:40
+#: app/web/templates/advertiser/collaborator_search/list.html:103
+#: app/web/templates/collaborator/home/overview.html:124
+#: app/web/templates/collaborator/profile/basic.html:138
+msgid "Comments"
+msgstr "评论"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:44
+#: app/web/templates/advertiser/collaborator_search/history.html:44
+#: app/web/templates/advertiser/collaborator_search/list.html:107
+#: app/web/templates/collaborator/home/overview.html:118
+#: app/web/templates/collaborator/profile/basic.html:134
+msgid "Shares"
+msgstr "分享"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:71
+msgid "You have not favorited any collaborators yet"
+msgstr "您还没有收藏任何合作者"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:72
+msgid ""
+"You can find and favorite collaborators you are interested in from the "
+"collaborator list"
+msgstr "可以在合作者列表中找到您感兴趣的合作者并收藏"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:7
+msgid "Recently Viewed Collaborators"
+msgstr "最近浏览的合作者"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:60
+msgid "Viewed at"
+msgstr "浏览时间"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:73
+msgid "You have not viewed any collaborators yet"
+msgstr "您还没有浏览过任何合作者"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:74
+msgid ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+msgstr "可以在合作者列表中找到您感兴趣的合作者并查看详情"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:13
+msgid "Search Collaborators"
+msgstr "搜索合作者"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:18
+#: app/web/templates/collaborator/ad_opportunities/list.html:18
+msgid "All Platforms"
+msgstr "全部平台"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:30
+#: app/web/templates/collaborator/ad_opportunities/list.html:30
+msgid "All Formats"
+msgstr "全部形式"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:32
+#: app/web/templates/collaborator/ad_opportunities/list.html:32
+msgid "Short Video"
+msgstr "短视频"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:34
+msgid "Long Video"
+msgstr "长视频"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:42
+#: app/web/templates/collaborator/ad_opportunities/list.html:42
+msgid "All Domains"
+msgstr "全部领域"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:52
+msgid "Minimum Followers"
+msgstr "最低粉丝数"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:53
+msgid "e.g.: 10000"
+msgstr "例如：10000"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:58
+#: app/web/templates/collaborator/ad_opportunities/list.html:58
+msgid "All Styles"
+msgstr "全部风格"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:68
+msgid "Keyword"
+msgstr "关键词"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:69
+msgid "Search username or content features"
+msgstr "搜索用户名或内容特征"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:72
+#: app/web/templates/collaborator/ad_opportunities/list.html:72
+msgid "Reset"
+msgstr "重置"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:134
+msgid "No suitable collaborators found"
+msgstr "暂无找到合适的合作者"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:135
+msgid ""
+"Adjust search criteria or try again later, we are constantly expanding "
+"our collaborator database"
+msgstr "调整搜索条件或稍后再试，我们正在不断扩充合作者资源库"
+
+#: app/web/templates/advertiser/home/base.html:17
+#: app/web/templates/collaborator/home/base.html:18
+msgid "Data Overview"
+msgstr "数据概览"
+
+#: app/web/templates/advertiser/home/base.html:22
+msgid "Recommended Collaborators"
+msgstr "推荐合作者"
+
+#: app/web/templates/advertiser/home/base.html:27
+#: app/web/templates/collaborator/home/base.html:28
+msgid "Platform Notifications"
+msgstr "平台通知"
+
+#: app/web/templates/advertiser/home/notifications.html:12
+#: app/web/templates/collaborator/home/notifications.html:12
+msgid "System Notifications"
+msgstr "系统通知"
+
+#: app/web/templates/advertiser/home/notifications.html:43
+#: app/web/templates/advertiser/home/notifications.html:75
+#: app/web/templates/collaborator/home/notifications.html:43
+#: app/web/templates/collaborator/home/notifications.html:75
+msgid "Mark as Read"
+msgstr "标记为已读"
+
+#: app/web/templates/advertiser/home/notifications.html:53
+msgid "No system notifications"
+msgstr "暂无系统通知"
+
+#: app/web/templates/advertiser/home/notifications.html:54
+msgid "We will notify you here when there are important system messages"
+msgstr "当有重要的系统消息时，我们会在这里通知您"
+
+#: app/web/templates/advertiser/home/notifications.html:67
+#: app/web/templates/collaborator/home/notifications.html:67
+msgid "Notification Details"
+msgstr "通知详情"
+
+#: app/web/templates/advertiser/home/overview.html:20
+msgid "Total Tasks"
+msgstr "总任务数"
+
+#: app/web/templates/advertiser/home/overview.html:24
+msgid "Active Tasks"
+msgstr "进行中任务"
+
+#: app/web/templates/advertiser/home/overview.html:28
+msgid "Completed Tasks"
+msgstr "已完成任务"
+
+#: app/web/templates/advertiser/home/overview.html:41
+#: app/web/templates/collaborator/home/overview.html:69
+msgid "Collaboration Applications"
+msgstr "合作申请"
+
+#: app/web/templates/advertiser/home/overview.html:48
+msgid "Received Applications"
+msgstr "收到的申请"
+
+#: app/web/templates/advertiser/home/overview.html:52
+msgid "Sent Invitations"
+msgstr "发出的邀请"
+
+#: app/web/templates/advertiser/home/overview.html:56
+msgid "Pending Requests"
+msgstr "待处理请求"
+
+#: app/web/templates/advertiser/home/overview.html:69
+msgid "Interaction Data"
+msgstr "互动数据"
+
+#: app/web/templates/advertiser/home/overview.html:76
+msgid "Task Views"
+msgstr "任务浏览量"
+
+#: app/web/templates/advertiser/home/overview.html:80
+msgid "Followed Collaborators"
+msgstr "关注合作者"
+
+#: app/web/templates/advertiser/home/overview.html:106
+msgid "Draft"
+msgstr "草稿"
+
+#: app/web/templates/advertiser/home/overview.html:118
+msgid "In Progress"
+msgstr "进行中"
+
+#: app/web/templates/advertiser/home/overview.html:135
+#: app/web/templates/collaborator/home/overview.html:135
+msgid "Message Activity"
+msgstr "消息活跃度"
+
+#: app/web/templates/advertiser/home/overview.html:143
+msgid "Messages Sent"
+msgstr "已发送消息"
+
+#: app/web/templates/advertiser/home/overview.html:149
+msgid "Messages Received"
+msgstr "已接收消息"
+
+#: app/web/templates/advertiser/home/overview.html:155
+#: app/web/templates/collaborator/home/overview.html:155
+msgid "Unread Messages"
+msgstr "未读消息"
+
+#: app/web/templates/advertiser/home/overview.html:161
+#: app/web/templates/collaborator/home/overview.html:161
+msgid "Response Rate"
+msgstr "回复率"
+
+#: app/web/templates/advertiser/home/recommended.html:17
+#: app/web/templates/collaborator/home/recommended.html:17
+msgid "Recommended for You"
+msgstr "为您推荐"
+
+#: app/web/templates/advertiser/home/recommended.html:32
+msgid "followers"
+msgstr "粉丝"
+
+#: app/web/templates/advertiser/home/recommended.html:39
+msgid "General Domain"
+msgstr "通用领域"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "Diverse Style"
+msgstr "多样化风格"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "creator"
+msgstr "创作者"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "active on"
+msgstr "活跃"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "Multiple Platforms"
+msgstr "多平台"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "completed"
+msgstr "已完成"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "collaborations"
+msgstr "次合作"
+
+#: app/web/templates/advertiser/home/recommended.html:51
+#: app/web/templates/advertiser/home/recommended.html:101
+msgid "Send Invitation"
+msgstr "发送邀请"
+
+#: app/web/templates/advertiser/home/recommended.html:66
+#, fuzzy
+msgid "No suitable recommended collaborators"
+msgstr "推荐合作者"
+
+#: app/web/templates/advertiser/home/recommended.html:67
+msgid ""
+"Please try creating more ad tasks or modifying your preferences, we will "
+"provide more accurate recommendations"
+msgstr ""
+
+#: app/web/templates/advertiser/home/recommended.html:78
+#, fuzzy
+msgid "Send Collaboration Invitation"
+msgstr "合作者列表"
+
+#: app/web/templates/advertiser/home/recommended.html:86
+#, fuzzy
+msgid "Select Ad Task"
+msgstr "发布广告任务"
+
+#: app/web/templates/advertiser/home/recommended.html:88
+#, fuzzy
+msgid "Please select an ad task for collaboration"
+msgstr "我的合作"
+
+#: app/web/templates/advertiser/home/recommended.html:94
+#, fuzzy
+msgid "Invitation Description"
+msgstr "暂无描述"
+
+#: app/web/templates/advertiser/home/recommended.html:95
+msgid "Please briefly describe your collaboration intentions and requirements..."
+msgstr ""
+
+#: app/web/templates/advertiser/messages/base.html:20
+#: app/web/templates/collaborator/messages/base.html:21
+msgid "My Following"
+msgstr "我的关注"
+
+#: app/web/templates/advertiser/messages/base.html:25
+#: app/web/templates/collaborator/messages/base.html:26
+msgid "My Followers"
+msgstr "我的粉丝"
+
+#: app/web/templates/advertiser/messages/base.html:30
+#: app/web/templates/collaborator/messages/base.html:31
+msgid "Messages"
+msgstr "消息"
+
+#: app/web/templates/advertiser/messages/followers.html:13
+#: app/web/templates/collaborator/messages/followers.html:12
+#, fuzzy
+msgid "My Followers List"
+msgstr "我的粉丝"
+
+#: app/web/templates/advertiser/messages/followers.html:42
+#: app/web/templates/advertiser/messages/following.html:42
+msgid "Statistics"
+msgstr "统计数据"
+
+#: app/web/templates/advertiser/messages/followers.html:52
+#: app/web/templates/advertiser/messages/following.html:52
+#: app/web/templates/collaborator/messages/followers.html:51
+#: app/web/templates/collaborator/messages/following.html:51
+msgid "View Profile"
+msgstr "查看资料"
+
+#: app/web/templates/advertiser/messages/followers.html:56
+#: app/web/templates/collaborator/messages/followers.html:55
+#, fuzzy
+msgid "Follow Back"
+msgstr "取消关注"
+
+#: app/web/templates/advertiser/messages/followers.html:65
+msgid "No collaborators are following you yet"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/followers.html:66
+msgid ""
+"As you publish more quality ad tasks and establish more collaborations, "
+"more collaborators will follow your account"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/following.html:13
+#: app/web/templates/collaborator/messages/following.html:12
+msgid "My Following List"
+msgstr "我的关注列表"
+
+#: app/web/templates/advertiser/messages/following.html:55
+#: app/web/templates/collaborator/messages/following.html:54
+msgid "Unfollow"
+msgstr "取消关注"
+
+#: app/web/templates/advertiser/messages/following.html:64
+msgid "You have not followed any collaborators yet"
+msgstr "您还没有关注任何合作者"
+
+#: app/web/templates/advertiser/messages/following.html:65
+msgid ""
+"You can browse the collaborator list to find and follow collaborators you"
+" are interested in to establish long-term cooperation"
+msgstr "您可以通过浏览合作者列表页面寻找并关注感兴趣的合作者，建立长期合作关系"
+
+#: app/web/templates/advertiser/messages/inbox.html:27
+#, fuzzy
+msgid "No recent messages"
+msgstr "未读消息"
+
+#: app/web/templates/advertiser/messages/inbox.html:43
+#, fuzzy
+msgid "No friends yet, please follow collaborators you are interested in first"
+msgstr "可以在合作者列表中找到您感兴趣的合作者并查看详情"
+
+#: app/web/templates/advertiser/messages/inbox.html:60
+#: app/web/templates/collaborator/messages/inbox.html:53
+msgid "Online"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/inbox.html:70
+#: app/web/templates/collaborator/messages/inbox.html:63
+msgid "Read"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/inbox.html:74
+#: app/web/templates/collaborator/messages/inbox.html:67
+msgid "No chat history yet, send a message to start the conversation"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/inbox.html:83
+#: app/web/templates/collaborator/messages/inbox.html:76
+#, fuzzy
+msgid "Type a message..."
+msgstr "未读消息"
+
+#: app/web/templates/advertiser/messages/inbox.html:95
+#: app/web/templates/collaborator/messages/inbox.html:88
+msgid "Select a contact to start chatting"
+msgstr ""
+
+#: app/web/templates/advertiser/profile/base.html:17
+#: app/web/templates/advertiser/profile/basic.html:6
+#: app/web/templates/collaborator/profile/base.html:18
+#: app/web/templates/collaborator/profile/basic.html:6
+msgid "Basic Profile"
+msgstr "基本资料"
+
+#: app/web/templates/advertiser/profile/base.html:22
+#: app/web/templates/collaborator/profile/base.html:23
+msgid "Edit Information"
+msgstr "信息修改"
+
+#: app/web/templates/advertiser/profile/base.html:27
+msgid "Asset Management"
+msgstr "财产管理"
+
+#: app/web/templates/advertiser/profile/basic.html:31
+msgid "Account Name"
+msgstr "账户名"
+
+#: app/web/templates/advertiser/profile/basic.html:43
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:215
+msgid "Contact Information"
+msgstr "联系信息"
+
+#: app/web/templates/advertiser/profile/basic.html:55
+#: app/web/templates/collaborator/profile/edit.html:61
+msgid "Email Address"
+msgstr "邮箱地址"
+
+#: app/web/templates/advertiser/profile/basic.html:81
+#: app/web/templates/collaborator/profile/basic.html:106
+msgid "Last Login Date"
+msgstr "上次登录日期"
+
+#: app/web/templates/advertiser/profile/basic.html:95
+msgid "Collaboration Data"
+msgstr "合作数据"
+
+#: app/web/templates/advertiser/profile/basic.html:101
+#: app/web/templates/advertiser/profile/edit.html:83
+#: app/web/templates/advertiser/profile/finance.html:10
+#: app/web/templates/collaborator/profile/finance.html:10
+msgid "Account Balance"
+msgstr "账户余额"
+
+#: app/web/templates/advertiser/profile/basic.html:117
+#: app/web/templates/collaborator/profile/basic.html:154
+msgid "Logout"
+msgstr "退出系统"
+
+#: app/web/templates/advertiser/profile/edit.html:8
+msgid "Company Information Edit"
+msgstr "企业信息修改"
+
+#: app/web/templates/advertiser/profile/edit.html:10
+#: app/web/templates/collaborator/profile/edit.html:10
+msgid "Last Updated"
+msgstr "上次更新"
+
+#: app/web/templates/advertiser/profile/edit.html:27
+msgid "Company Logo"
+msgstr "企业LOGO"
+
+#: app/web/templates/advertiser/profile/edit.html:31
+msgid "Change Logo"
+msgstr "更换LOGO"
+
+#: app/web/templates/advertiser/profile/edit.html:36
+#: app/web/templates/collaborator/profile/edit.html:38
+msgid "Supports JPG, PNG formats"
+msgstr "支持JPG、PNG格式"
+
+#: app/web/templates/advertiser/profile/edit.html:38
+#: app/web/templates/collaborator/profile/edit.html:40
+msgid "Image selected, will take effect after saving"
+msgstr "图片已选择，保存后生效"
+
+#: app/web/templates/advertiser/profile/edit.html:44
+#: app/web/templates/collaborator/profile/edit.html:46
+msgid "Username cannot be modified"
+msgstr "用户名不可修改"
+
+#: app/web/templates/advertiser/profile/edit.html:54
+msgid "Company Basic Information"
+msgstr "企业基本信息"
+
+#: app/web/templates/advertiser/profile/edit.html:79
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:224
+#: app/web/templates/index/register.html:69
+msgid "Phone"
+msgstr "电话"
+
+#: app/web/templates/advertiser/profile/edit.html:85
+msgid "Account balance cannot be directly modified"
+msgstr "账户余额不可直接修改"
+
+#: app/web/templates/advertiser/profile/edit.html:106
+#: app/web/templates/collaborator/profile/edit.html:147
+msgid "Security Settings"
+msgstr "安全设置"
+
+#: app/web/templates/advertiser/profile/edit.html:114
+#: app/web/templates/collaborator/profile/edit.html:155
+msgid "Account Security Options"
+msgstr "账号安全选项"
+
+#: app/web/templates/advertiser/profile/edit.html:120
+#: app/web/templates/collaborator/profile/edit.html:161
+msgid "Current Password"
+msgstr "当前密码"
+
+#: app/web/templates/advertiser/profile/edit.html:121
+#: app/web/templates/collaborator/profile/edit.html:162
+msgid "Enter current password"
+msgstr "输入当前密码"
+
+#: app/web/templates/advertiser/profile/edit.html:124
+#: app/web/templates/collaborator/profile/edit.html:165
+msgid "New Password"
+msgstr "新密码"
+
+#: app/web/templates/advertiser/profile/edit.html:125
+#: app/web/templates/collaborator/profile/edit.html:166
+msgid "Enter new password"
+msgstr "输入新密码"
+
+#: app/web/templates/advertiser/profile/edit.html:128
+#: app/web/templates/collaborator/profile/edit.html:169
+msgid "Confirm New Password"
+msgstr "确认新密码"
+
+#: app/web/templates/advertiser/profile/edit.html:129
+#: app/web/templates/collaborator/profile/edit.html:170
+msgid "Enter new password again"
+msgstr "再次输入新密码"
+
+#: app/web/templates/advertiser/profile/edit.html:134
+#: app/web/templates/collaborator/profile/edit.html:175
+msgid "Confirm Changes"
+msgstr "确认修改"
+
+#: app/web/templates/advertiser/profile/edit.html:143
+#: app/web/templates/collaborator/profile/edit.html:184
+msgid "Change Password"
+msgstr "修改密码"
+
+#: app/web/templates/advertiser/profile/edit.html:144
+msgid "Regularly updating your password can improve account security"
+msgstr "定期更新密码可以提高账号安全性"
+
+#: app/web/templates/advertiser/profile/edit.html:147
+msgid "Modify"
+msgstr "修改"
+
+#: app/web/templates/advertiser/profile/finance.html:18
+#: app/web/templates/collaborator/profile/finance.html:18
+msgid "Available Balance"
+msgstr "可用余额"
+
+#: app/web/templates/advertiser/profile/finance.html:22
+msgid "Last Recharge Time"
+msgstr "上次充值时间"
+
+#: app/web/templates/advertiser/profile/finance.html:22
+#: app/web/templates/advertiser/profile/finance.html:94
+msgid "No balance records"
+msgstr "暂无余额记录"
+
+#: app/web/templates/advertiser/profile/finance.html:27
+msgid "Recharge Now"
+msgstr "立即充值"
+
+#: app/web/templates/advertiser/profile/finance.html:30
+#: app/web/templates/advertiser/profile/finance.html:160
+#: app/web/templates/collaborator/profile/finance.html:27
+#: app/web/templates/collaborator/profile/finance.html:109
+msgid "Apply for Withdrawal"
+msgstr "申请提现"
+
+#: app/web/templates/advertiser/profile/finance.html:41
+#: app/web/templates/collaborator/profile/finance.html:38
+msgid "Financial Statistics"
+msgstr "财务统计"
+
+#: app/web/templates/advertiser/profile/finance.html:47
+msgid "Total Expenditure"
+msgstr "总支出"
+
+#: app/web/templates/advertiser/profile/finance.html:47
+#: app/web/templates/advertiser/profile/finance.html:55
+msgid "Yuan"
+msgstr "元"
+
+#: app/web/templates/advertiser/profile/finance.html:51
+#: app/web/templates/collaborator/profile/finance.html:48
+msgid "Collaboration Count"
+msgstr "合作次数"
+
+#: app/web/templates/advertiser/profile/finance.html:55
+msgid "Average Ad Budget"
+msgstr "平均广告预算"
+
+#: app/web/templates/advertiser/profile/finance.html:68
+#: app/web/templates/collaborator/profile/finance.html:65
+msgid "Balance Records"
+msgstr "余额记录"
+
+#: app/web/templates/advertiser/profile/finance.html:76
+#: app/web/templates/collaborator/profile/finance.html:73
+msgid "Time"
+msgstr "时间"
+
+#: app/web/templates/advertiser/profile/finance.html:89
+#: app/web/templates/collaborator/profile/finance.html:86
+msgid "Success"
+msgstr "成功"
+
+#: app/web/templates/advertiser/profile/finance.html:112
+msgid "Account Recharge"
+msgstr "账户充值"
+
+#: app/web/templates/advertiser/profile/finance.html:118
+msgid "Recharge Amount"
+msgstr "充值金额"
+
+#: app/web/templates/advertiser/profile/finance.html:125
+msgid "Payment Method"
+msgstr "充值方式"
+
+#: app/web/templates/advertiser/profile/finance.html:129
+#: app/web/templates/advertiser/profile/finance.html:182
+#: app/web/templates/collaborator/profile/finance.html:131
+msgid "Alipay"
+msgstr "支付宝"
+
+#: app/web/templates/advertiser/profile/finance.html:135
+#: app/web/templates/advertiser/profile/finance.html:188
+#: app/web/templates/collaborator/profile/finance.html:137
+msgid "WeChat Pay"
+msgstr "微信支付"
+
+#: app/web/templates/advertiser/profile/finance.html:141
+#: app/web/templates/advertiser/profile/finance.html:194
+#: app/web/templates/collaborator/profile/finance.html:143
+msgid "Bank Card"
+msgstr "银行卡"
+
+#: app/web/templates/advertiser/profile/finance.html:148
+msgid "Confirm Recharge"
+msgstr "确认充值"
+
+#: app/web/templates/advertiser/profile/finance.html:166
+#: app/web/templates/collaborator/profile/finance.html:115
+msgid "Withdrawal Amount"
+msgstr "提现金额"
+
+#: app/web/templates/advertiser/profile/finance.html:171
+msgid "Current withdrawable amount"
+msgstr "当前可提现金额"
+
+#: app/web/templates/advertiser/profile/finance.html:174
+#: app/web/templates/collaborator/profile/finance.html:123
+msgid "Receiving Account"
+msgstr "收款账号"
+
+#: app/web/templates/advertiser/profile/finance.html:178
+#: app/web/templates/collaborator/profile/finance.html:127
+msgid "Withdrawal Method"
+msgstr "提现方式"
+
+#: app/web/templates/advertiser/profile/finance.html:201
+#: app/web/templates/collaborator/profile/finance.html:150
+msgid "Confirm Withdrawal"
+msgstr "确认提现"
+
+#: app/web/templates/collaborator/base.html:24
+#: app/web/templates/collaborator/my_collaborations/base.html:3
+#: app/web/templates/collaborator/my_collaborations/base.html:12
+msgid "My Collaborations"
+msgstr "我的合作"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:145
+#, fuzzy
+msgid "Back to Previous Page"
+msgstr "返回首页"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:152
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:600
+msgid "Advertiser Details"
+msgstr "广告主详情"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:168
+#, fuzzy
+msgid "Advertiser Username"
+msgstr "查看详情"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:184
+#, fuzzy
+msgid "Registration Date"
+msgstr "互动数据"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:192
+#: app/web/templates/collaborator/messages/followers.html:41
+#: app/web/templates/collaborator/messages/following.html:41
+msgid "Collaboration Statistics"
+msgstr "合作统计"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:196
+#, fuzzy
+msgid "Total Historical Collaborations"
+msgstr "历史合作数"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:200
+#, fuzzy
+msgid "Average Collaboration Budget"
+msgstr "平均广告预算"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:204
+#, fuzzy
+msgid "Collaboration Acceptance Rate"
+msgstr "合作次数"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:237
+#, fuzzy
+msgid "Recent Collaboration Tasks"
+msgstr "合作数据"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:252
+#, fuzzy
+msgid "No historical collaboration records"
+msgstr "历史合作数"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:261
+msgid "View All Tasks from This Advertiser"
+msgstr ""
+
+#: app/web/templates/collaborator/ad_opportunities/base.html:18
+msgid "Task List"
+msgstr "任务列表"
+
+#: app/web/templates/collaborator/ad_opportunities/base.html:23
+msgid "Favorite Tasks"
+msgstr "收藏任务"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:7
+msgid "My Favorite Ad Tasks"
+msgstr "我的收藏任务"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:10
+#: app/web/templates/collaborator/ad_opportunities/history.html:10
+msgid "Search More Ad Tasks"
+msgstr "搜索更多任务"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:29
+#: app/web/templates/collaborator/ad_opportunities/history.html:29
+#: app/web/templates/collaborator/ad_opportunities/list.html:91
+msgid "No Platform Limit"
+msgstr "不限平台"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:47
+#: app/web/templates/collaborator/ad_opportunities/history.html:47
+#: app/web/templates/collaborator/ad_opportunities/list.html:109
+msgid "Expired"
+msgstr "已过期"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:52
+#: app/web/templates/collaborator/ad_opportunities/history.html:52
+#: app/web/templates/collaborator/ad_opportunities/list.html:114
+msgid "Days Left"
+msgstr "剩余天数"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:68
+#: app/web/templates/collaborator/ad_opportunities/history.html:73
+#: app/web/templates/collaborator/ad_opportunities/list.html:130
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:603
+#: app/web/templates/collaborator/home/recommended.html:51
+msgid "Apply for Collaboration"
+msgstr "申请合作"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:79
+#, fuzzy
+msgid "You have not favorited any ad tasks yet"
+msgstr "您还没有收藏任何合作者"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:80
+#, fuzzy
+msgid ""
+"You can find tasks you are interested in from the ad task list and "
+"favorite them"
+msgstr "可以在合作者列表中找到您感兴趣的合作者并查看详情"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:82
+#: app/web/templates/collaborator/ad_opportunities/history.html:84
+#, fuzzy
+msgid "Find Ad Tasks"
+msgstr "广告任务"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:7
+msgid "Recently Viewed Ad Tasks"
+msgstr "最近浏览的任务"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:68
+#, fuzzy
+msgid "Viewed Time"
+msgstr "浏览时间"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:81
+#, fuzzy
+msgid "You have not viewed any ad tasks yet"
+msgstr "您还没有浏览过任何合作者"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:82
+#, fuzzy
+msgid ""
+"You can find tasks you are interested in from the ad task list and view "
+"their details"
+msgstr "可以在合作者列表中找到您感兴趣的合作者并查看详情"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:13
+msgid "Search Ad Tasks"
+msgstr "搜索广告任务"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:19
+#: app/web/templates/collaborator/profile/edit.html:75
+msgid "Zhihu"
+msgstr "知乎"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:20
+#: app/web/templates/collaborator/profile/edit.html:73
+msgid "Weibo"
+msgstr "微博"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:21
+#: app/web/templates/collaborator/profile/edit.html:71
+msgid "TikTok"
+msgstr "抖音"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:22
+#: app/web/templates/collaborator/profile/edit.html:72
+msgid "Xiaohongshu"
+msgstr "小红书"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:23
+#: app/web/templates/collaborator/profile/edit.html:74
+msgid "Bilibili"
+msgstr "B站"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:24
+#: app/web/templates/collaborator/profile/edit.html:76
+msgid "Douban"
+msgstr "豆瓣"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:31
+#: app/web/templates/collaborator/profile/edit.html:100
+msgid "Image & Text"
+msgstr "图文"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:43
+#: app/web/templates/collaborator/profile/edit.html:118
+msgid "Food"
+msgstr "美食"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:44
+#: app/web/templates/collaborator/profile/edit.html:122
+msgid "Travel"
+msgstr "旅游"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:45
+#: app/web/templates/collaborator/profile/edit.html:121
+msgid "Gaming"
+msgstr "游戏"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:46
+#: app/web/templates/collaborator/profile/edit.html:124
+msgid "Beauty"
+msgstr "美妆"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:47
+#: app/web/templates/collaborator/profile/edit.html:119
+msgid "Education"
+msgstr "教育"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:48
+#: app/web/templates/collaborator/ad_opportunities/list.html:61
+#: app/web/templates/collaborator/profile/edit.html:120
+msgid "Technology"
+msgstr "科技"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:52
+msgid "Minimum Budget"
+msgstr "最低预算"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:53
+#, fuzzy
+msgid "e.g.: 1000"
+msgstr "例如：10000"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:59
+msgid "Lifestyle"
+msgstr "生活方式"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:63
+#: app/web/templates/collaborator/profile/edit.html:110
+msgid "Humorous"
+msgstr "幽默"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:68
+msgid "Keywords"
+msgstr "关键词"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:69
+msgid "Search task title or description"
+msgstr "搜索任务标题或描述"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:141
+#, fuzzy
+msgid "No suitable ad tasks found"
+msgstr "暂无找到合适的合作者"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:142
+#, fuzzy
+msgid ""
+"Adjust search criteria or try again later, we are constantly updating our"
+" ad task database"
+msgstr "调整搜索条件或稍后再试，我们正在不断扩充合作者资源库"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:442
+#, fuzzy
+msgid "Back to Task List"
+msgstr "合作者列表"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:472
+msgid "Task Budget"
+msgstr "任务预算"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:498
+msgid "Task Requirements"
+msgstr "任务要求"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:505
+#, fuzzy
+msgid "Advertiser has not provided detailed requirements"
+msgstr "详细要求"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:523
+msgid "Advertiser has not provided target audience information"
+msgstr ""
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:534
+#, fuzzy
+msgid "Task Tags"
+msgstr "任务浏览量"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:564
+#, fuzzy
+msgid "Advertiser Information"
+msgstr "信息修改"
+
+#: app/web/templates/collaborator/collaboration_requests/base.html:3
+#: app/web/templates/collaborator/collaboration_requests/base.html:20
+msgid "Collaboration Invitations"
+msgstr "合作邀请"
+
+#: app/web/templates/collaborator/collaboration_requests/received.html:61
+#, fuzzy
+msgid "You currently have no collaboration invitations to process"
+msgstr "您目前没有需要处理的合作申请"
+
+#: app/web/templates/collaborator/collaboration_requests/received.html:116
+#, fuzzy
+msgid "You have not accepted any collaboration invitations from advertisers yet"
+msgstr "您暂未取消任何合作邀请"
+
+#: app/web/templates/collaborator/collaboration_requests/received.html:171
+#, fuzzy
+msgid "You have not rejected any collaboration invitations from advertisers yet"
+msgstr "您还没有拒绝任何合作申请"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:7
+#: app/web/templates/collaborator/collaboration_requests/sent.html:24
+msgid "Pending Response"
+msgstr "待回复"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:53
+#, fuzzy
+msgid ""
+"You currently have no applications waiting for advertiser response. You "
+"can browse ad tasks and send collaboration requests"
+msgstr "您目前没有等待合作者回应的邀请，可以发送新的邀请开始合作"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:108
+#, fuzzy
+msgid ""
+"Your applications have not been accepted by advertisers yet, please wait "
+"patiently for their response"
+msgstr "您的邀请暂未被合作者接受，耐心等待对方回应"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:163
+#, fuzzy
+msgid ""
+"Currently no advertisers have rejected your applications, which is good "
+"news"
+msgstr "目前没有合作者拒绝您的邀请，这是好事情"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:170
+#: app/web/templates/collaborator/collaboration_requests/sent.html:187
+msgid "Canceled"
+msgstr "已取消"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:217
+msgid "No canceled requests"
+msgstr "暂无已取消的请求"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:218
+msgid "You have not canceled any collaboration applications yet"
+msgstr "您还没有取消过任何合作申请"
+
+#: app/web/templates/collaborator/home/base.html:23
+msgid "Recommended Tasks"
+msgstr "推荐任务"
+
+#: app/web/templates/collaborator/home/notifications.html:53
+#, fuzzy
+msgid "No System Notifications"
+msgstr "暂无系统通知"
+
+#: app/web/templates/collaborator/home/notifications.html:54
+#, fuzzy
+msgid "When there are important system messages, we will notify you here"
+msgstr "当有重要的系统消息时，我们会在这里通知您"
+
+#: app/web/templates/collaborator/home/overview.html:13
+msgid "Browsing Statistics"
+msgstr "浏览统计"
+
+#: app/web/templates/collaborator/home/overview.html:24
+msgid "Tasks Viewed"
+msgstr "已浏览任务"
+
+#: app/web/templates/collaborator/home/overview.html:28
+msgid "Recent Views"
+msgstr "最近浏览"
+
+#: app/web/templates/collaborator/home/overview.html:41
+msgid "Favorite Statistics"
+msgstr "收藏统计"
+
+#: app/web/templates/collaborator/home/overview.html:48
+msgid "Favorited Tasks"
+msgstr "收藏任务"
+
+#: app/web/templates/collaborator/home/overview.html:52
+msgid "Recent Favorites"
+msgstr "最近收藏"
+
+#: app/web/templates/collaborator/home/overview.html:56
+msgid "Favorite Rate"
+msgstr "收藏率"
+
+#: app/web/templates/collaborator/home/overview.html:76
+msgid "Sent Applications"
+msgstr "已发送申请"
+
+#: app/web/templates/collaborator/home/overview.html:80
+msgid "Pending Applications"
+msgstr "待处理申请"
+
+#: app/web/templates/collaborator/home/overview.html:84
+msgid "Approval Rate"
+msgstr "通过率"
+
+#: app/web/templates/collaborator/home/overview.html:98
+msgid "Platform Statistics"
+msgstr "平台统计"
+
+#: app/web/templates/collaborator/home/overview.html:143
+msgid "Sent Messages"
+msgstr "已发送消息"
+
+#: app/web/templates/collaborator/home/overview.html:149
+msgid "Received Messages"
+msgstr "已接收消息"
+
+#: app/web/templates/collaborator/home/recommended.html:66
+#, fuzzy
+msgid "No suitable recommended tasks"
+msgstr "推荐合作者"
+
+#: app/web/templates/collaborator/home/recommended.html:67
+msgid ""
+"Please complete your profile and professional field information, we will "
+"provide more accurate task recommendations for you"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:78
+#, fuzzy
+msgid "Apply for Collaboration Task"
+msgstr "我的合作"
+
+#: app/web/templates/collaborator/home/recommended.html:86
+#, fuzzy
+msgid "Application Description"
+msgstr "暂无描述"
+
+#: app/web/templates/collaborator/home/recommended.html:87
+msgid "Please briefly introduce your expertise and understanding of this task..."
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:91
+msgid "Portfolio Links"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:92
+msgid "Please provide your work or case study links (optional)"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:93
+msgid "Providing relevant portfolio links helps improve application success rate"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:99
+#, fuzzy
+msgid "Submit Application"
+msgstr "收到的申请"
+
+#: app/web/templates/collaborator/messages/followers.html:64
+msgid "No advertisers are following you yet"
+msgstr ""
+
+#: app/web/templates/collaborator/messages/followers.html:65
+msgid ""
+"As you publish more quality content and build more partnerships, more "
+"advertisers will follow your account."
+msgstr ""
+
+#: app/web/templates/collaborator/messages/followers.html:67
+#: app/web/templates/collaborator/messages/following.html:66
+#, fuzzy
+msgid "Browse Ad Tasks"
+msgstr "广告任务"
+
+#: app/web/templates/collaborator/messages/following.html:63
+#, fuzzy
+msgid "You have not followed any advertisers yet"
+msgstr "您还没有关注任何合作者"
+
+#: app/web/templates/collaborator/messages/following.html:64
+#, fuzzy
+msgid ""
+"You can browse the ad opportunities page to find and follow advertisers "
+"you are interested in, establishing long-term partnerships."
+msgstr "您可以通过浏览合作者列表页面寻找并关注感兴趣的合作者，建立长期合作关系"
+
+#: app/web/templates/collaborator/messages/inbox.html:36
+#, fuzzy
+msgid "No friends yet, please follow advertisers you are interested in first"
+msgstr "可以在合作者列表中找到您感兴趣的合作者并查看详情"
+
+#: app/web/templates/collaborator/my_collaborations/completed.html:42
+msgid "Completion Date"
+msgstr "完成日期"
+
+#: app/web/templates/collaborator/my_collaborations/completed.html:53
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:53
+msgid "View Advertiser"
+msgstr "查看广告主"
+
+#: app/web/templates/collaborator/my_collaborations/completed.html:66
+msgid ""
+"You currently have no completed collaboration projects. Once you complete"
+" projects, they will be displayed here."
+msgstr ""
+
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:66
+msgid ""
+"You currently have no ongoing collaboration projects. You can browse ad "
+"opportunities and apply for advertising campaigns you are interested in."
+msgstr ""
+
+#: app/web/templates/collaborator/profile/base.html:12
+msgid "Profile Center"
+msgstr "个人中心"
+
+#: app/web/templates/collaborator/profile/basic.html:36
+#: app/web/templates/collaborator/profile/basic.html:54
+#: app/web/templates/collaborator/profile/basic.html:69
+#: app/web/templates/collaborator/profile/basic.html:75
+#: app/web/templates/collaborator/profile/basic.html:81
+msgid "Not Set"
+msgstr "未设置"
+
+#: app/web/templates/collaborator/profile/basic.html:47
+msgid "Detailed Information"
+msgstr "详细信息"
+
+#: app/web/templates/collaborator/profile/basic.html:53
+#: app/web/templates/collaborator/profile/edit.html:65
+msgid "Phone Number"
+msgstr "手机号码"
+
+#: app/web/templates/collaborator/profile/basic.html:59
+#: app/web/templates/collaborator/profile/edit.html:80
+msgid "Followers Count"
+msgstr "粉丝数量"
+
+#: app/web/templates/collaborator/profile/basic.html:130
+msgid "Favorites"
+msgstr "收藏"
+
+#: app/web/templates/collaborator/profile/basic.html:142
+msgid "Clicks"
+msgstr "点击"
+
+#: app/web/templates/collaborator/profile/edit.html:8
+msgid "Basic Information Edit"
+msgstr "基本信息编辑"
+
+#: app/web/templates/collaborator/profile/edit.html:29
+msgid "Update Avatar"
+msgstr "更新头像"
+
+#: app/web/templates/collaborator/profile/edit.html:69
+msgid "Content Platform"
+msgstr "内容平台"
+
+#: app/web/templates/collaborator/profile/edit.html:111
+msgid "Practical"
+msgstr "实用"
+
+#: app/web/templates/collaborator/profile/edit.html:123
+msgid "Sports"
+msgstr "体育"
+
+#: app/web/templates/collaborator/profile/edit.html:126
+msgid "Health"
+msgstr "健康"
+
+#: app/web/templates/collaborator/profile/edit.html:185
+msgid "Regular password updates can improve account security"
+msgstr "定期更新密码可以提高账户安全性"
+
+#: app/web/templates/collaborator/profile/edit.html:188
+msgid "Change"
+msgstr "修改"
+
+#: app/web/templates/collaborator/profile/finance.html:22
+msgid "Last Income Time"
+msgstr "最后收入时间"
+
+#: app/web/templates/collaborator/profile/finance.html:22
+msgid "No Income Records"
+msgstr "暂无收入记录"
+
+#: app/web/templates/collaborator/profile/finance.html:44
+msgid "Total Income"
+msgstr "总收入"
+
+#: app/web/templates/collaborator/profile/finance.html:44
+#: app/web/templates/collaborator/profile/finance.html:52
+msgid "CNY"
+msgstr "元"
+
+#: app/web/templates/collaborator/profile/finance.html:52
+msgid "Average Income per Collaboration"
+msgstr "平均每次合作收入"
+
+#: app/web/templates/collaborator/profile/finance.html:91
+#, fuzzy
+msgid "No Balance Records"
+msgstr "暂无余额记录"
+
+#: app/web/templates/collaborator/profile/finance.html:120
+#, fuzzy
+msgid "Current Available Amount"
+msgstr "当前可提现金额"
+
+#: app/web/templates/index/admin_login.html:3
+#: app/web/templates/index/admin_login.html:12
+msgid "Admin Login"
+msgstr "管理员登录"
+
+#: app/web/templates/index/admin_login.html:3
+#: app/web/templates/index/index.html:3 app/web/templates/index/index.html:10
+#: app/web/templates/index/index.html:192 app/web/templates/index/login.html:3
+#: app/web/templates/index/register.html:3
+msgid "Advertising Collaboration Platform"
+msgstr "广告传播合作平台"
+
+#: app/web/templates/index/admin_login.html:21
+msgid "Please enter administrator account information"
+msgstr "请输入管理员账号信息"
+
+#: app/web/templates/index/admin_login.html:26
+msgid "Administrator Account"
+msgstr "管理员账号"
+
+#: app/web/templates/index/admin_login.html:31
+msgid "Enter administrator account"
+msgstr "请输入管理员账号"
+
+#: app/web/templates/index/admin_login.html:35
+msgid "Administrator Password"
+msgstr "管理员密码"
+
+#: app/web/templates/index/admin_login.html:40
+msgid "Enter administrator password"
+msgstr "请输入管理员密码"
+
+#: app/web/templates/index/admin_login.html:46
+msgid "Login to System"
+msgstr "登录系统"
+
+#: app/web/templates/index/admin_login.html:54
+msgid "User Login"
+msgstr "用户登录"
+
+#: app/web/templates/index/index.html:32 app/web/templates/index/login.html:3
+#: app/web/templates/index/login.html:66
+msgid "Login"
+msgstr "登录"
+
+#: app/web/templates/index/index.html:33
+#: app/web/templates/index/register.html:3
+msgid "Register"
+msgstr "注册"
+
+#: app/web/templates/index/index.html:44
+msgid "Bridge between Advertisers and Collaborators"
+msgstr "连接广告主与合作者的桥梁"
+
+#: app/web/templates/index/index.html:47
+msgid "Platform Description"
+msgstr "我们的平台帮助广告主找到合适的合作者，让您的广告投放更加精准高效。同时，为合作者提供更多优质的广告合作机会。"
+
+#: app/web/templates/index/index.html:53
+msgid "Our Advantages"
+msgstr "我们的优势"
+
+#: app/web/templates/index/index.html:59
+msgid "Precise Matching"
+msgstr "精准匹配"
+
+#: app/web/templates/index/index.html:60
+msgid "Precise Matching Description"
+msgstr "通过智能算法，为广告主匹配最合适的合作者，提高广告投放效果。"
+
+#: app/web/templates/index/index.html:66
+msgid "Safe and Reliable"
+msgstr "安全可靠"
+
+#: app/web/templates/index/index.html:67
+msgid "Safe and Reliable Description"
+msgstr "严格的审核机制，确保平台上的广告主和合作者资质真实可靠。"
+
+#: app/web/templates/index/index.html:73
+msgid "Efficient Cooperation"
+msgstr "高效合作"
+
+#: app/web/templates/index/index.html:74
+msgid "Efficient Cooperation Description"
+msgstr "简化合作流程，提供便捷的沟通工具，让广告合作更加高效。"
+
+#: app/web/templates/index/index.html:92
+msgid "If you are an advertiser, we can help you:"
+msgstr "如果您是广告主，我们可以帮助您："
+
+#: app/web/templates/index/index.html:94
+msgid "Quickly find suitable advertising channels"
+msgstr "快速找到合适的广告投放渠道"
+
+#: app/web/templates/index/index.html:95
+msgid "Manage multiple advertising collaboration projects"
+msgstr "管理多个广告合作项目"
+
+#: app/web/templates/index/index.html:96
+msgid "Track advertising performance data"
+msgstr "追踪广告投放效果数据"
+
+#: app/web/templates/index/index.html:97
+msgid "Optimize advertising strategies"
+msgstr "优化广告投放策略"
+
+#: app/web/templates/index/index.html:100
+#: app/web/templates/index/index.html:152
+msgid "Click to view more"
+msgstr "点击查看更多"
+
+#: app/web/templates/index/index.html:105
+msgid "Advertiser Exclusive Features"
+msgstr "广告主专属功能"
+
+#: app/web/templates/index/index.html:109
+msgid "Intelligent Collaborator Matching"
+msgstr "智能合作者匹配"
+
+#: app/web/templates/index/index.html:113
+msgid "Real-time Data Analysis"
+msgstr "实时数据分析"
+
+#: app/web/templates/index/index.html:117
+msgid "Flexible Budget Management"
+msgstr "灵活预算管理"
+
+#: app/web/templates/index/index.html:121
+msgid "One-click Communication"
+msgstr "一键沟通协作"
+
+#: app/web/templates/index/index.html:126
+msgid "Register as Advertiser"
+msgstr "注册为广告主"
+
+#: app/web/templates/index/index.html:144
+msgid "If you are a collaborator, we can help you:"
+msgstr "如果您是合作者，我们可以帮助您："
+
+#: app/web/templates/index/index.html:146
+msgid "Get more quality advertising resources"
+msgstr "获取更多优质广告资源"
+
+#: app/web/templates/index/index.html:147
+msgid "Improve traffic monetization efficiency"
+msgstr "提高流量变现效率"
+
+#: app/web/templates/index/index.html:148
+msgid "Manage multiple advertising partnerships"
+msgstr "管理多个广告合作关系"
+
+#: app/web/templates/index/index.html:149
+msgid "Enhance professional image and influence"
+msgstr "提升专业形象与影响力"
+
+#: app/web/templates/index/index.html:157
+msgid "Collaborator Exclusive Features"
+msgstr "合作者专属功能"
+
+#: app/web/templates/index/index.html:161
+msgid "Showcase Personal Resources"
+msgstr "展示个人资源"
+
+#: app/web/templates/index/index.html:165
+msgid "Diverse Monetization Methods"
+msgstr "多样变现方式"
+
+#: app/web/templates/index/index.html:169
+msgid "Traffic Value Assessment"
+msgstr "流量价值评估"
+
+#: app/web/templates/index/index.html:173
+msgid "Project Progress Management"
+msgstr "项目进度管理"
+
+#: app/web/templates/index/index.html:178
+msgid "Register as Collaborator"
+msgstr "注册为合作者"
+
+#: app/web/templates/index/login.html:18
+msgid "Welcome Back"
+msgstr "欢迎回来"
+
+#: app/web/templates/index/login.html:19
+msgid "Please login to your account"
+msgstr "请登录您的账号"
+
+#: app/web/templates/index/login.html:29
+#: app/web/templates/index/register.html:53
+msgid "Enter your username"
+msgstr "请输入用户名"
+
+#: app/web/templates/index/login.html:38
+#: app/web/templates/index/register.html:84
+msgid "Enter your password"
+msgstr "请输入密码"
+
+#: app/web/templates/index/login.html:43
+msgid "Role Selection"
+msgstr "角色选择"
+
+#: app/web/templates/index/login.html:51
+#: app/web/templates/index/register.html:34
+msgid "Suitable for businesses or individuals who need to place ads"
+msgstr "适合需要投放广告的企业或个人"
+
+#: app/web/templates/index/login.html:59
+#: app/web/templates/index/register.html:42
+msgid "Suitable for individuals or organizations with traffic resources"
+msgstr "适合拥有流量资源的个人或机构"
+
+#: app/web/templates/index/login.html:70
+msgid "Don't have an account?"
+msgstr "还没有账户？"
+
+#: app/web/templates/index/login.html:71
+msgid "Sign up here"
+msgstr "在此注册"
+
+#: app/web/templates/index/register.html:12
+msgid "Create Account"
+msgstr "创建账户"
+
+#: app/web/templates/index/register.html:21
+msgid "Join our platform"
+msgstr "加入我们的平台"
+
+#: app/web/templates/index/register.html:26
+msgid "Select Account Type"
+msgstr "选择账号类型"
+
+#: app/web/templates/index/register.html:55
+msgid ""
+"Username should be 4-20 characters, supporting letters, numbers and "
+"underscores"
+msgstr "用户名长度为4-20个字符，支持字母、数字和下划线"
+
+#: app/web/templates/index/register.html:64
+msgid "Enter your email"
+msgstr "请输入邮箱"
+
+#: app/web/templates/index/register.html:74
+msgid "Enter your phone number"
+msgstr "请输入手机号"
+
+#: app/web/templates/index/register.html:86
+msgid ""
+"Password should be at least 8 characters, including uppercase, lowercase,"
+" numbers and special characters"
+msgstr "密码长度至少8位，包含大小写字母、数字和特殊符号"
+
+#: app/web/templates/index/register.html:90
+msgid "Confirm Password"
+msgstr "确认密码"
+
+#: app/web/templates/index/register.html:95
+msgid "Please enter password again"
+msgstr "请再次输入密码"
+
+#: app/web/templates/index/register.html:101
+msgid "Register Now"
+msgstr "立即注册"
+
+#: app/web/templates/index/register.html:105
+msgid "Already have an account?"
+msgstr "已有账户？"
+
+#: app/web/templates/index/register.html:106
+msgid "Sign in here"
+msgstr "在此登录"
+
+#~ msgid "Accept Request"
+#~ msgstr "接受请求"
+
+#~ msgid "Acceptance Rate"
+#~ msgstr "申请通过率"
+
+#~ msgid "Account Settings"
+#~ msgstr "账户设置"
+
+#~ msgid "Ad Task Browsing"
+#~ msgstr "广告机会浏览"
+
+#~ msgid "Add to Favorites"
+#~ msgstr "添加收藏"
+
+#~ msgid "Address"
+#~ msgstr "地址"
+
+#~ msgid "Administrator"
+#~ msgstr "管理员"
+
+#~ msgid "Administrator Access"
+#~ msgstr "管理员入口"
+
+#~ msgid "Alerts"
+#~ msgstr "提醒"
+
+#~ msgid "All Tasks"
+#~ msgstr "所有任务"
+
+#~ msgid "Analytics"
+#~ msgstr "分析"
+
+#~ msgid "Application Message"
+#~ msgstr "申请留言"
+
+#~ msgid "Application Time"
+#~ msgstr "申请时间"
+
+#~ msgid "Applications"
+#~ msgstr "申请数"
+
+#~ msgid ""
+#~ "Are you sure you want to cancel"
+#~ " this task? The task will be "
+#~ "marked as cancelled and cannot be "
+#~ "recovered."
+#~ msgstr "确定要取消此任务吗？任务将变为已取消状态，无法恢复。"
+
+#~ msgid "Are you sure you want to mark this task as complete?"
+#~ msgstr "确定要将此任务标记为已完成吗？"
+
+#~ msgid "Are you sure?"
+#~ msgstr "您确定吗？"
+
+#~ msgid "Attach File"
+#~ msgstr "附加文件"
+
+#~ msgid "Attachments"
+#~ msgstr "附件"
+
+#~ msgid "Availability"
+#~ msgstr "可用性"
+
+#~ msgid "Avatar"
+#~ msgstr "头像"
+
+#~ msgid "Average Rating"
+#~ msgstr "平均评分"
+
+#~ msgid "Back"
+#~ msgstr "返回"
+
+#~ msgid "Bio"
+#~ msgstr "个人简介"
+
+#~ msgid "Business Information"
+#~ msgstr "商业信息"
+
+#~ msgid "Category"
+#~ msgstr "分类"
+
+#~ msgid "Change Avatar"
+#~ msgstr "更换头像"
+
+#~ msgid "Chat History"
+#~ msgstr "聊天记录"
+
+#~ msgid "City"
+#~ msgstr "城市"
+
+#~ msgid "Clear All"
+#~ msgstr "清空全部"
+
+#~ msgid "Clear all"
+#~ msgstr "清空所有"
+
+#~ msgid "Collaboration Agreement"
+#~ msgstr "合作协议"
+
+#~ msgid "Collaboration Details"
+#~ msgstr "合作详情"
+
+#~ msgid "Collaboration History"
+#~ msgstr "合作历史"
+
+#~ msgid "Collaborator Info"
+#~ msgstr "合作者信息"
+
+#~ msgid "Company"
+#~ msgstr "公司"
+
+#~ msgid "Complete Task"
+#~ msgstr "完成任务"
+
+#~ msgid "Completed"
+#~ msgstr "已完成"
+
+#~ msgid "Completed Collaborations"
+#~ msgstr "完成合作数"
+
+#~ msgid "Confirm"
+#~ msgstr "确认"
+
+#~ msgid "Confirm Action"
+#~ msgstr "确认操作"
+
+#~ msgid "Confirm Delete"
+#~ msgstr "确认删除"
+
+#~ msgid "Contact"
+#~ msgstr "联系"
+
+#~ msgid "Contact Us"
+#~ msgstr "联系我们"
+
+#~ msgid "Conversation"
+#~ msgstr "对话"
+
+#~ msgid "Copyright"
+#~ msgstr "版权所有"
+
+#~ msgid "Country"
+#~ msgstr "国家"
+
+#~ msgid "Create Task"
+#~ msgstr "创建任务"
+
+#~ msgid "Created successfully"
+#~ msgstr "创建成功"
+
+#~ msgid "Current Collaborations"
+#~ msgstr "当前合作"
+
+#~ msgid "Dashboard"
+#~ msgstr "仪表盘"
+
+#~ msgid "Date"
+#~ msgstr "日期"
+
+#~ msgid "Decline Request"
+#~ msgstr "拒绝请求"
+
+#~ msgid "Delete"
+#~ msgstr "删除"
+
+#~ msgid "Delete Task"
+#~ msgstr "删除任务"
+
+#~ msgid "Deleted successfully"
+#~ msgstr "删除成功"
+
+#~ msgid "Deliverables"
+#~ msgstr "交付物"
+
+#~ msgid "Description"
+#~ msgstr "描述"
+
+#~ msgid "Discard Changes"
+#~ msgstr "放弃更改"
+
+#~ msgid "Documentation"
+#~ msgstr "文档"
+
+#~ msgid "Download"
+#~ msgstr "下载"
+
+#~ msgid "Earnings"
+#~ msgstr "收入"
+
+#~ msgid "Edit"
+#~ msgstr "编辑"
+
+#~ msgid "Edit Profile"
+#~ msgstr "编辑资料"
+
+#~ msgid "Edit Task"
+#~ msgstr "编辑任务"
+
+#~ msgid "Email Notification"
+#~ msgstr "邮件通知"
+
+#~ msgid "Email already registered"
+#~ msgstr "邮箱已被注册"
+
+#~ msgid "Error"
+#~ msgstr "错误"
+
+#~ msgid "Expenses"
+#~ msgstr "支出"
+
+#~ msgid "Experience"
+#~ msgstr "经验"
+
+#~ msgid "Export"
+#~ msgstr "导出"
+
+#~ msgid "FAQ"
+#~ msgstr "常见问题"
+
+#~ msgid "Failed"
+#~ msgstr "失败"
+
+#~ msgid "Favorite Rate"
+#~ msgstr "收藏率"
+
+#~ msgid "Favorite Tasks"
+#~ msgstr "收藏的任务"
+
+#~ msgid "Favorites Data"
+#~ msgstr "收藏数据"
+
+#~ msgid "Featured"
+#~ msgstr "精选"
+
+#~ msgid "Feedback"
+#~ msgstr "反馈"
+
+#~ msgid "Filter"
+#~ msgstr "筛选"
+
+#~ msgid "Filter by"
+#~ msgstr "筛选条件"
+
+#~ msgid "Followers Count"
+#~ msgstr "粉丝数"
+
+#~ msgid "Following Count"
+#~ msgstr "关注数"
+
+#~ msgid "Forgot Password"
+#~ msgstr "忘记密码"
+
+#~ msgid "Forward"
+#~ msgstr "转发"
+
+#~ msgid "Full Name"
+#~ msgstr "姓名"
+
+#~ msgid "Growth"
+#~ msgstr "增长"
+
+#~ msgid "Help"
+#~ msgstr "帮助"
+
+#~ msgid "Hot"
+#~ msgstr "热门"
+
+#~ msgid "I am a collaborator"
+#~ msgstr "我是合作者"
+
+#~ msgid "I am an advertiser"
+#~ msgstr "我是广告主"
+
+#~ msgid "Import"
+#~ msgstr "导入"
+
+#~ msgid "Inactive"
+#~ msgstr "不活跃"
+
+#~ msgid "Inbox"
+#~ msgstr "收件箱"
+
+#~ msgid "Information"
+#~ msgstr "信息"
+
+#~ msgid "Instructions"
+#~ msgstr "说明"
+
+#~ msgid "Insufficient balance, would you like to go to the recharge page?"
+#~ msgstr "余额不足，是否立即前往充值页面？"
+
+#~ msgid "Invalid email format"
+#~ msgstr "邮箱格式不正确"
+
+#~ msgid "Invalid format"
+#~ msgstr "格式不正确"
+
+#~ msgid "Invalid username or password"
+#~ msgstr "用户名或密码错误"
+
+#~ msgid "Last month"
+#~ msgstr "上月"
+
+#~ msgid "Last seen"
+#~ msgstr "最后在线"
+
+#~ msgid "Last week"
+#~ msgstr "上周"
+
+#~ msgid "Loading"
+#~ msgstr "加载中"
+
+#~ msgid "Loading..."
+#~ msgstr "加载中..."
+
+#~ msgid "Location"
+#~ msgstr "地点"
+
+#~ msgid "Login successful"
+#~ msgstr "登录成功"
+
+#~ msgid "Mark All as Read"
+#~ msgstr "全部标记为已读"
+
+#~ msgid "Mark all as read"
+#~ msgstr "全部标记为已读"
+
+#~ msgid "Mark as Unread"
+#~ msgstr "标记为未读"
+
+#~ msgid "Message"
+#~ msgstr "消息"
+
+#~ msgid "My Profile"
+#~ msgstr "我的资料"
+
+#~ msgid "My Tasks"
+#~ msgstr "我的任务"
+
+#~ msgid "Network error"
+#~ msgstr "网络错误"
+
+#~ msgid "New"
+#~ msgstr "最新"
+
+#~ msgid "New Message"
+#~ msgstr "新消息"
+
+#~ msgid "Next"
+#~ msgstr "下一步"
+
+#~ msgid "No browse history"
+#~ msgstr "暂无浏览记录"
+
+#~ msgid "No collaborators found"
+#~ msgstr "未找到合作者"
+
+#~ msgid "No data available"
+#~ msgstr "暂无数据"
+
+#~ msgid "No favorites yet"
+#~ msgstr "暂无收藏"
+
+#~ msgid "No messages"
+#~ msgstr "暂无消息"
+
+#~ msgid "No notifications"
+#~ msgstr "暂无通知"
+
+#~ msgid "No results found"
+#~ msgstr "未找到结果"
+
+#~ msgid "No, keep it"
+#~ msgstr "不，保留它"
+
+#~ msgid "Notification"
+#~ msgstr "通知"
+
+#~ msgid "Notification Settings"
+#~ msgstr "通知设置"
+
+#~ msgid "Notifications"
+#~ msgstr "通知"
+
+#~ msgid "Offline"
+#~ msgstr "离线"
+
+#~ msgid "Online"
+#~ msgstr "在线"
+
+#~ msgid "Operation failed"
+#~ msgstr "操作失败"
+
+#~ msgid "Operation successful"
+#~ msgstr "操作成功"
+
+#~ msgid "Optional"
+#~ msgstr "可选"
+
+#~ msgid "Password too short"
+#~ msgstr "密码太短"
+
+#~ msgid "Passwords do not match"
+#~ msgstr "两次输入的密码不一致"
+
+#~ msgid "Payment"
+#~ msgstr "付款"
+
+#~ msgid "Performance"
+#~ msgstr "表现"
+
+#~ msgid "Personal Information"
+#~ msgstr "个人信息"
+
+#~ msgid "Please enter"
+#~ msgstr "请输入"
+
+#~ msgid "Please fill in all required fields"
+#~ msgstr "请填写所有必填字段"
+
+#~ msgid "Please try again"
+#~ msgstr "请重试"
+
+#~ msgid "Please wait"
+#~ msgstr "请稍候"
+
+#~ msgid "Popular"
+#~ msgstr "流行"
+
+#~ msgid "Portfolio"
+#~ msgstr "作品集"
+
+#~ msgid "Postal Code"
+#~ msgstr "邮政编码"
+
+#~ msgid "Preview"
+#~ msgstr "预览"
+
+#~ msgid "Previous"
+#~ msgstr "上一步"
+
+#~ msgid "Price"
+#~ msgstr "价格"
+
+#~ msgid "Price Range"
+#~ msgstr "价格范围"
+
+#~ msgid "Processing..."
+#~ msgstr "处理中..."
+
+#~ msgid "Profit"
+#~ msgstr "利润"
+
+#~ msgid "Province"
+#~ msgstr "省份"
+
+#~ msgid "Push Notification"
+#~ msgstr "推送通知"
+
+#~ msgid "Rating"
+#~ msgstr "评分"
+
+#~ msgid "Recent Favorites"
+#~ msgstr "近期收藏"
+
+#~ msgid "Recent Views"
+#~ msgstr "近期浏览"
+
+#~ msgid "Recharge"
+#~ msgstr "充值"
+
+#~ msgid "Recommended"
+#~ msgstr "推荐"
+
+#~ msgid "Refresh"
+#~ msgstr "刷新"
+
+#~ msgid "Registration successful"
+#~ msgstr "注册成功"
+
+#~ msgid "Remember Me"
+#~ msgstr "记住我"
+
+#~ msgid "Remove from Favorites"
+#~ msgstr "取消收藏"
+
+#~ msgid "Reply"
+#~ msgstr "回复"
+
+#~ msgid "Report Issue"
+#~ msgstr "报告问题"
+
+#~ msgid "Reports"
+#~ msgstr "报告"
+
+#~ msgid "Request Status"
+#~ msgstr "请求状态"
+
+#~ msgid "Required field"
+#~ msgstr "必填项"
+
+#~ msgid "Response Message"
+#~ msgstr "回复留言"
+
+#~ msgid "Response Time"
+#~ msgstr "回复时间"
+
+#~ msgid "Reviews"
+#~ msgstr "评价"
+
+#~ msgid "Save"
+#~ msgstr "保存"
+
+#~ msgid "Search Results"
+#~ msgstr "搜索结果"
+
+#~ msgid "Select your role"
+#~ msgstr "选择您的角色"
+
+#~ msgid "Send"
+#~ msgstr "发送"
+
+#~ msgid "Send Message"
+#~ msgstr "发送消息"
+
+#~ msgid "Send Request"
+#~ msgstr "发送请求"
+
+#~ msgid "Sent Messages"
+#~ msgstr "已发送"
+
+#~ msgid "Sent Requests"
+#~ msgstr "已发送申请"
+
+#~ msgid "Server error"
+#~ msgstr "服务器错误"
+
+#~ msgid "Settings"
+#~ msgstr "设置"
+
+#~ msgid "Sign In"
+#~ msgstr "登录"
+
+#~ msgid "Sign Up"
+#~ msgstr "注册"
+
+#~ msgid "Skills"
+#~ msgstr "技能"
+
+#~ msgid "Social Media"
+#~ msgstr "社交媒体"
+
+#~ msgid "Something went wrong"
+#~ msgstr "出现错误"
+
+#~ msgid "Sort"
+#~ msgstr "排序"
+
+#~ msgid "Sort by"
+#~ msgstr "排序方式"
+
+#~ msgid "Specialization"
+#~ msgstr "专业领域"
+
+#~ msgid "Statistics"
+#~ msgstr "统计"
+
+#~ msgid "Submit"
+#~ msgstr "提交"
+
+#~ msgid "Summary"
+#~ msgstr "摘要"
+
+#~ msgid "Support"
+#~ msgstr "支持"
+
+#~ msgid "System Messages"
+#~ msgstr "系统消息"
+
+#~ msgid "System Notification"
+#~ msgstr "系统通知"
+
+#~ msgid "Task Details"
+#~ msgstr "任务详情"
+
+#~ msgid "Task Distribution"
+#~ msgstr "任务分布"
+
+#~ msgid "Task List"
+#~ msgstr "任务列表"
+
+#~ msgid "Task Requirements"
+#~ msgstr "任务要求"
+
+#~ msgid "Task Status"
+#~ msgstr "任务状态"
+
+#~ msgid "Tasks Viewed"
+#~ msgstr "已浏览任务数"
+
+#~ msgid "Terms and Conditions"
+#~ msgstr "条款和条件"
+
+#~ msgid "This action cannot be undone"
+#~ msgstr "此操作无法撤销"
+
+#~ msgid "This field is required"
+#~ msgstr "此字段为必填项"
+
+#~ msgid "This month"
+#~ msgstr "本月"
+
+#~ msgid "This week"
+#~ msgstr "本周"
+
+#~ msgid "Title"
+#~ msgstr "标题"
+
+#~ msgid "Today"
+#~ msgstr "今天"
+
+#~ msgid "Too long"
+#~ msgstr "太长"
+
+#~ msgid "Too short"
+#~ msgstr "太短"
+
+#~ msgid "Total Browse Count"
+#~ msgstr "总浏览次数"
+
+#~ msgid "Total Views"
+#~ msgstr "总浏览量"
+
+#~ msgid "Transaction History"
+#~ msgstr "交易记录"
+
+#~ msgid "Transaction Status"
+#~ msgstr "交易状态"
+
+#~ msgid "Transaction Time"
+#~ msgstr "交易时间"
+
+#~ msgid "Transaction Type"
+#~ msgstr "交易类型"
+
+#~ msgid "Trending"
+#~ msgstr "趋势"
+
+#~ msgid "Trends"
+#~ msgstr "趋势"
+
+#~ msgid "Tutorial"
+#~ msgstr "教程"
+
+#~ msgid "Type your message"
+#~ msgstr "输入消息内容"
+
+#~ msgid "Update Password"
+#~ msgstr "更新密码"
+
+#~ msgid "Updated successfully"
+#~ msgstr "更新成功"
+
+#~ msgid "Upload"
+#~ msgstr "上传"
+
+#~ msgid "User Guide"
+#~ msgstr "用户指南"
+
+#~ msgid "Username already exists"
+#~ msgstr "用户名已存在"
+
+#~ msgid "View Task"
+#~ msgstr "查看任务"
+
+#~ msgid "Warning"
+#~ msgstr "警告"
+
+#~ msgid "Website"
+#~ msgstr "网站"
+
+#~ msgid "Withdraw"
+#~ msgstr "提现"
+
+#~ msgid "Yes, delete it"
+#~ msgstr "是的，删除它"
+
+#~ msgid "Yesterday"
+#~ msgstr "昨天"
+

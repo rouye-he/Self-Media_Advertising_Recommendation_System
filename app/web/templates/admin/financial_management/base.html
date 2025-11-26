@@ -1,21 +1,21 @@
 {% extends "admin/base.html" %}
 
-{% block title %}管理员 - 财务管理{% endblock %}
+{% block title %}{{ _("Administrator") }} - {{ _("Financial Management") }}{% endblock %}
 
 {% block dashboard_content %}
 <div class="container-fluid mt-4">
-    <h2>财务管理</h2>
+    <h2>{{ _("Financial Management") }}</h2>
     
     <!-- 横向导航栏 -->
     <ul class="nav nav-tabs mt-3">
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'advertiser_transactions' %}active{% endif %}" href="{{ url_for('admin.financial_management_advertiser_transactions') }}">
-                <i class="bi bi-megaphone"></i> 广告主交易记录
+                <i class="bi bi-megaphone"></i> {{ _("Advertiser Transaction Records") }}
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {% if active_tab == 'collaborator_transactions' %}active{% endif %}" href="{{ url_for('admin.financial_management_collaborator_transactions') }}">
-                <i class="bi bi-people"></i> 合作者交易记录
+                <i class="bi bi-people"></i> {{ _("Collaborator Transaction Records") }}
             </a>
         </li>
     </ul>

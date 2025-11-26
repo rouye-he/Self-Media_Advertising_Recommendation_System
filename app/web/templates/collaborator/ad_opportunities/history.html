@@ -4,10 +4,10 @@
 <div class="collaborator-list-container">
     <!-- 页面标题和操作按钮 -->
     <div class="collaborator-list-header">
-        <h1 class="collaborator-list-title">最近浏览的广告任务</h1>
+        <h1 class="collaborator-list-title">{{ _('Recently Viewed Ad Tasks') }}</h1>
         <div class="collaborator-list-actions">
             <a href="{{ url_for('collaborator.ad_opportunities_list') }}" class="collaborator-list-action-btn">
-                <i class="bi bi-search"></i> 搜索更多广告任务
+                <i class="bi bi-search"></i> {{ _('Search More Ad Tasks') }}
             </a>
         </div>
     </div>
@@ -26,30 +26,30 @@
                     {% endif %}
                     <div class="collaborator-list-card-info">
                         <div class="collaborator-list-name">{{ task.title }}</div>
-                        <div class="collaborator-list-platform-tag">{{ task.platform_requirements or '不限平台' }}</div>
-                        <div class="collaborator-list-followers">预算: <span>¥{{ task.budget|number_format }}</span></div>
+                        <div class="collaborator-list-platform-tag">{{ task.platform_requirements or _('No Platform Limit') }}</div>
+                        <div class="collaborator-list-followers">{{ _('Budget') }}: <span>¥{{ task.budget|number_format }}</span></div>
                     </div>
                 </div>
                 <div class="collaborator-list-card-body">
                     <div class="collaborator-list-stats">
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ task.views_count|default(0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">浏览</span>
+                            <span class="collaborator-list-stat-label">{{ _('Views') }}</span>
                         </div>
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">{{ task.applications_count|default(0)|number_format }}</span>
-                            <span class="collaborator-list-stat-label">申请</span>
+                            <span class="collaborator-list-stat-label">{{ _('Applications') }}</span>
                         </div>
                         <div class="collaborator-list-stat-item">
                             <span class="collaborator-list-stat-value">
                                 {% if task.deadline %}
                                     {% set days_left = (task.deadline - now).days %}
-                                    {{ days_left if days_left > 0 else '已截止' }}
+                                    {{ days_left if days_left > 0 else _('Expired') }}
                                 {% else %}
                                     -
                                 {% endif %}
                             </span>
-                            <span class="collaborator-list-stat-label">剩余天数</span>
+                            <span class="collaborator-list-stat-label">{{ _('Days Left') }}</span>
                         </div>
                     </div>
                     <div class="collaborator-list-tags">
@@ -65,12 +65,12 @@
                     </div>
                     <div class="collaborator-list-meta">
                         <span class="collaborator-list-view-time">
-                            <i class="bi bi-clock"></i> 浏览时间: {{ task.last_viewed_at|date_time }}
+                            <i class="bi bi-clock"></i> {{ _('Viewed Time') }}: {{ task.last_viewed_at|date_time }}
                         </span>
                     </div>
                     <div class="collaborator-list-card-actions">
-                        <a href="{{ url_for('collaborator.task_detail', id=task.id) }}" class="collaborator-list-action collaborator-list-action-view" style="text-decoration: none;">查看详情</a>
-                        <a class="collaborator-list-action collaborator-list-action-invite apply-btn" data-id="{{ task.id }}" data-advertiser-id="{{ task.advertiser_id }}" data-advertiser-name="{{ task.advertiser_name }}" style="text-decoration: none;">申请合作</a>
+                        <a href="{{ url_for('collaborator.task_detail', id=task.id) }}" class="collaborator-list-action collaborator-list-action-view" style="text-decoration: none;">{{ _('View Details') }}</a>
+                        <a class="collaborator-list-action collaborator-list-action-invite apply-btn" data-id="{{ task.id }}" data-advertiser-id="{{ task.advertiser_id }}" data-advertiser-name="{{ task.advertiser_name }}" style="text-decoration: none;">{{ _('Apply for Collaboration') }}</a>
                     </div>
                 </div>
             </div>
@@ -78,10 +78,10 @@
         {% else %}
             <div class="collaborator-list-empty">
                 <i class="bi bi-clock-history"></i>
-                <h3 class="collaborator-list-empty-title">您还没有浏览过任何广告任务</h3>
-                <p class="collaborator-list-empty-text">可以在广告任务列表中找到您感兴趣的任务并查看详情</p>
+                <h3 class="collaborator-list-empty-title">{{ _('You have not viewed any ad tasks yet') }}</h3>
+                <p class="collaborator-list-empty-text">{{ _('You can find tasks you are interested in from the ad task list and view their details') }}</p>
                 <a href="{{ url_for('collaborator.ad_opportunities_list') }}" class="btn btn-primary mt-3">
-                    <i class="bi bi-search me-1"></i> 寻找广告任务
+                    <i class="bi bi-search me-1"></i> {{ _('Find Ad Tasks') }}
                 </a>
             </div>
         {% endif %}

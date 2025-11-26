@@ -1,5 +1,10 @@
 {% extends "advertiser/messages/base.html" %}
 
+{% block head %}
+{{ super() }}
+<script src="{{ url_for('static', filename='js/i18n.js') }}"></script>
+{% endblock %}
+
 {% block messages_content %}
 <div class="messages-container">
     <!-- 左侧联系人列表 -->
@@ -19,7 +24,7 @@
                     <div class="contact-info">
                         <div class="contact-name">{{ friend.username }}</div>
                         <div class="contact-last-message">
-                            {% if friend.last_message %}{{ friend.last_message }}{% else %}暂无最新消息{% endif %}
+                            {% if friend.last_message %}{{ friend.last_message }}{% else %}{{ _('No recent messages') }}{% endif %}
                         </div>
                     </div>
                 </div>
@@ -35,7 +40,7 @@
             {% endfor %}
         {% else %}
             <div class="no-contacts">
-                <p class="text-center mt-4">暂无好友，请先关注感兴趣的合作者</p>
+                <p class="text-center mt-4">{{ _('No friends yet, please follow collaborators you are interested in first') }}</p>
             </div>
         {% endif %}
     </div>
@@ -52,7 +57,7 @@
             {% endif %}
             <div class="contact-info">
                 <div class="contact-name">{{ active_contact.username }}</div>
-                <div class="contact-status">在线</div>
+                <div class="contact-status">{{ _('Online') }}</div>
             </div>
         </div>
         
@@ -62,11 +67,11 @@
                 {% for msg in messages %}
                     <div class="message {{ 'sent' if msg.is_sent else 'received' }} {{ 'unread' if not msg.is_read else '' }}">
                         <div class="message-text">{{ msg.content }}</div>
-                        <div class="message-time">{{ msg.time }}{% if msg.is_sent and msg.is_read %} <span class="message-status">已读</span>{% endif %}</div>
+                        <div class="message-time">{{ msg.time }}{% if msg.is_sent and msg.is_read %} <span class="message-status">{{ _('Read') }}</span>{% endif %}</div>
                     </div>
                 {% endfor %}
             {% else %}
-                <div class="text-center p-3 text-muted">还没有聊天记录，发送消息开始对话吧</div>
+                <div class="text-center p-3 text-muted">{{ _('No chat history yet, send a message to start the conversation') }}</div>
             {% endif %}
         </div>
         
@@ -75,7 +80,7 @@
             <form id="message-form" method="post" action="{{ url_for('advertiser.send_message_post') }}">
                 <input type="hidden" name="receiver_id" value="{{ active_contact.id }}">
                 <div class="d-flex">
-                    <textarea name="content" id="message-input" class="message-input form-control" placeholder="输入消息..."></textarea>
+                    <textarea name="content" id="message-input" class="message-input form-control" placeholder="{{ _('Type a message...') }}"></textarea>
                     <button type="submit" class="send-button btn btn-primary">
                         <i class="bi bi-send-fill"></i>
                     </button>
@@ -87,7 +92,7 @@
     <!-- 初始空状态 -->
     <div class="empty-state flex-grow-1">
         <i class="bi bi-chat-dots"></i>
-        <p>选择联系人开始聊天</p>
+        <p>{{ _('Select a contact to start chatting') }}</p>
     </div>
     {% endif %}
 </div>
@@ -161,7 +166,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         // 滚动到底部
                         scrollToBottom();
                     } else {
-                        alert('发送失败: ' + (data.error || '未知错误'));
+                        alert((window.t ? window.t('Send failed') : '发送失败') + ': ' + (data.error || (window.t ? window.t('Unknown error') : '未知错误')));
                     }
                 })
                 .catch(error => {

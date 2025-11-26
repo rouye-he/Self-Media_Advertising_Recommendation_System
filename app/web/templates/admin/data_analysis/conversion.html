@@ -14,11 +14,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #4b6cb7, #182848);">
                         <i class="bi bi-eye"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">浏览转化率</h5>
+                    <h5 class="profile-inner-card-title">{{ _("View Conversion Rate") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="view-to-application-rate">0%</div>
-                    <div class="profile-stat-label">浏览到申请</div>
+                    <div class="profile-stat-label">{{ _("View to Application") }}</div>
                 </div>
             </div>
         </div>
@@ -28,11 +28,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
                         <i class="bi bi-hand-thumbs-up"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">申请转化率</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Application Conversion Rate") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="application-to-collaboration-rate">0%</div>
-                    <div class="profile-stat-label">申请到合作</div>
+                    <div class="profile-stat-label">{{ _("Application to Collaboration") }}</div>
                 </div>
             </div>
         </div>
@@ -42,11 +42,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #fc5c7d, #6a82fb);">
                         <i class="bi bi-diagram-3"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">整体转化率</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Overall Conversion Rate") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="overall-conversion-rate">0%</div>
-                    <div class="profile-stat-label">发布到完成</div>
+                    <div class="profile-stat-label">{{ _("Publish to Complete") }}</div>
                 </div>
             </div>
         </div>
@@ -56,11 +56,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #f857a6, #ff5858);">
                         <i class="bi bi-layers"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">转化漏斗比例</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Conversion Funnel Ratio") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="funnel-ratio">0:0:0</div>
-                    <div class="profile-stat-label">浏览:申请:完成</div>
+                    <div class="profile-stat-label">{{ _("View:Apply:Complete") }}</div>
                 </div>
             </div>
         </div>
@@ -71,7 +71,7 @@
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
                 <div class="card-header d-flex justify-content-between align-items-center">
-                    <span>转化率趋势</span>
+                    <span>{{ _("Conversion Rate Trend") }}</span>
                     <div class="btn-group btn-group-sm">
                         <button type="button" class="btn btn-outline-light active" data-period="6">近6个月</button>
                         <button type="button" class="btn btn-outline-light" data-period="12">近1年</button>
@@ -87,7 +87,7 @@
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
                 <div class="card-header">
-                    <span>转化漏斗</span>
+                    <span>{{ _("Conversion Funnel") }}</span>
                 </div>
                 <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="conversion-funnel-chart" height="300"></canvas>

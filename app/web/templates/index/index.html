@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 
-{% block title %}广告传播合作平台 - 首页{% endblock %}
+{% block title %}{{ _('Advertising Collaboration Platform') }} - {{ _('Home') }}{% endblock %}
 
 {% block content %}
 <div class="bg-light min-vh-100">
     <!-- 导航栏 -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
         <div class="container">
-            <a class="navbar-brand fw-bold animated-gradient" href="#">广告传播合作平台</a>
+            <a class="navbar-brand fw-bold animated-gradient" href="#">{{ _('Advertising Collaboration Platform') }}</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -17,9 +17,20 @@
             
                     </li>
                 </ul>
-                <div class="d-flex">
-                    <a href="{{ url_for('index.login') }}" class="btn btn-outline-primary me-2 btn-glow">登录</a>
-                    <a href="{{ url_for('index.register') }}" class="btn btn-primary btn-glow">注册</a>
+                <div class="d-flex align-items-center">
+                    <!-- 语言切换按钮 -->
+                    <div class="language-switcher me-3">
+                        <div class="btn-group btn-group-sm" role="group">
+                            <a href="{{ url_for('index.set_language', language='zh') }}" 
+                               class="btn btn-outline-secondary {% if get_locale() == 'zh' %}active{% endif %}" 
+                               title="中文">中</a>
+                            <a href="{{ url_for('index.set_language', language='en') }}" 
+                               class="btn btn-outline-secondary {% if get_locale() == 'en' %}active{% endif %}" 
+                               title="English">EN</a>
+                        </div>
+                    </div>
+                    <a href="{{ url_for('index.login') }}" class="btn btn-outline-primary me-2 btn-glow">{{ _('Login') }}</a>
+                    <a href="{{ url_for('index.register') }}" class="btn btn-primary btn-glow">{{ _('Register') }}</a>
                 </div>
             </div>
         </div>
@@ -30,37 +41,37 @@
         <!-- 主标题卡片 -->
         <div class="profile-info-card mb-5 shine-effect">
             <div class="card-header">
-                <h2 class="m-0 animated-text">连接广告主与合作者的桥梁</h2>
+                <h2 class="m-0 animated-text">{{ _('Bridge between Advertisers and Collaborators') }}</h2>
             </div>
             <div class="card-body">
-                <p class="lead">我们的平台帮助广告主找到合适的合作者，让您的广告投放更加精准高效。同时，为合作者提供更多优质的广告合作机会。</p>
+                <p class="lead">{{ _('Platform Description') }}</p>
             </div>
         </div>
 
         <!-- 优势说明 -->
         <div class="profile-stats-container mb-5">
-            <h2 class="profile-stats-title animated-underline">我们的优势</h2>
+            <h2 class="profile-stats-title animated-underline">{{ _('Our Advantages') }}</h2>
             <div class="profile-stats-grid">
                 <div class="profile-stat-card hover-float">
                     <div class="feature-icon-wrapper">
                         <i class="bi bi-graph-up feature-icon"></i>
                     </div>
-                    <h4 class="mt-3">精准匹配</h4>
-                    <p class="small text-muted">通过智能算法，为广告主匹配最合适的合作者，提高广告投放效果。</p>
+                    <h4 class="mt-3">{{ _('Precise Matching') }}</h4>
+                    <p class="small text-muted">{{ _('Precise Matching Description') }}</p>
                 </div>
                 <div class="profile-stat-card hover-float">
                     <div class="feature-icon-wrapper">
                         <i class="bi bi-shield-check feature-icon"></i>
                     </div>
-                    <h4 class="mt-3">安全可靠</h4>
-                    <p class="small text-muted">严格的审核机制，确保平台上的广告主和合作者资质真实可靠。</p>
+                    <h4 class="mt-3">{{ _('Safe and Reliable') }}</h4>
+                    <p class="small text-muted">{{ _('Safe and Reliable Description') }}</p>
                 </div>
                 <div class="profile-stat-card hover-float">
                     <div class="feature-icon-wrapper">
                         <i class="bi bi-lightning-charge feature-icon"></i>
                     </div>
-                    <h4 class="mt-3">高效合作</h4>
-                    <p class="small text-muted">简化合作流程，提供便捷的沟通工具，让广告合作更加高效。</p>
+                    <h4 class="mt-3">{{ _('Efficient Cooperation') }}</h4>
+                    <p class="small text-muted">{{ _('Efficient Cooperation Description') }}</p>
                 </div>
             </div>
         </div>
@@ -75,44 +86,44 @@
                                 <div class="profile-inner-card-icon">
                                     <i class="bi bi-briefcase"></i>
                                 </div>
-                                <h3 class="profile-inner-card-title">广告主</h3>
+                                <h3 class="profile-inner-card-title">{{ _('Advertiser') }}</h3>
                             </div>
                             <div class="profile-inner-card-content">
-                                <p>如果您是广告主，我们可以帮助您：</p>
+                                <p>{{ _('If you are an advertiser, we can help you:') }}</p>
                                 <ul class="list-unstyled">
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>快速找到合适的广告投放渠道</li>
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>管理多个广告合作项目</li>
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>追踪广告投放效果数据</li>
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>优化广告投放策略</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Quickly find suitable advertising channels') }}</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Manage multiple advertising collaboration projects') }}</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Track advertising performance data') }}</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Optimize advertising strategies') }}</li>
                                 </ul>
                                 <div class="text-center mt-3">
-                                    <span class="flip-hint"><i class="bi bi-arrow-repeat me-1"></i>点击查看更多</span>
+                                    <span class="flip-hint"><i class="bi bi-arrow-repeat me-1"></i>{{ _('Click to view more') }}</span>
                                 </div>
                             </div>
                         </div>
                         <div class="flip-card-back">
-                            <h4 class="mb-1">广告主专属功能</h4>
+                            <h4 class="mb-1">{{ _('Advertiser Exclusive Features') }}</h4>
                             <div class="feature-list">
                                 <div class="feature-item">
                                     <i class="bi bi-search feature-item-icon"></i>
-                                    <div>智能合作者匹配</div>
+                                    <div>{{ _('Intelligent Collaborator Matching') }}</div>
                                 </div>
                                 <div class="feature-item">
                                     <i class="bi bi-bar-chart feature-item-icon"></i>
-                                    <div>实时数据分析</div>
+                                    <div>{{ _('Real-time Data Analysis') }}</div>
                                 </div>
                                 <div class="feature-item">
                                     <i class="bi bi-wallet2 feature-item-icon"></i>
-                                    <div>灵活预算管理</div>
+                                    <div>{{ _('Flexible Budget Management') }}</div>
                                 </div>
                                 <div class="feature-item">
                                     <i class="bi bi-chat-dots feature-item-icon"></i>
-                                    <div>一键沟通协作</div>
+                                    <div>{{ _('One-click Communication') }}</div>
                                 </div>
                             </div>
                             <div class="profile-actions mt-4">
                                 <a href="{{ url_for('index.register') }}" class="profile-action-btn">
-                                    <i class="bi bi-person-plus"></i>注册为广告主
+                                    <i class="bi bi-person-plus"></i>{{ _('Register as Advertiser') }}
                                 </a>
                             </div>
                         </div>
@@ -127,44 +138,44 @@
                                 <div class="profile-inner-card-icon">
                                     <i class="bi bi-people"></i>
                                 </div>
-                                <h3 class="profile-inner-card-title">合作者</h3>
+                                <h3 class="profile-inner-card-title">{{ _('Collaborator') }}</h3>
                             </div>
                             <div class="profile-inner-card-content">
-                                <p>如果您是合作者，我们可以帮助您：</p>
+                                <p>{{ _('If you are a collaborator, we can help you:') }}</p>
                                 <ul class="list-unstyled">
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>获取更多优质广告资源</li>
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>提高流量变现效率</li>
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>管理多个广告合作关系</li>
-                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>提升专业形象与影响力</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Get more quality advertising resources') }}</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Improve traffic monetization efficiency') }}</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Manage multiple advertising partnerships') }}</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{{ _('Enhance professional image and influence') }}</li>
                                 </ul>
                                 <div class="text-center mt-3">
-                                    <span class="flip-hint"><i class="bi bi-arrow-repeat me-1"></i>点击查看更多</span>
+                                    <span class="flip-hint"><i class="bi bi-arrow-repeat me-1"></i>{{ _('Click to view more') }}</span>
                                 </div>
                             </div>
                         </div>
                         <div class="flip-card-back">
-                            <h4 class="mb-1">合作者专属功能</h4>
+                            <h4 class="mb-1">{{ _('Collaborator Exclusive Features') }}</h4>
                             <div class="feature-list">
                                 <div class="feature-item">
                                     <i class="bi bi-megaphone feature-item-icon"></i>
-                                    <div>展示个人资源</div>
+                                    <div>{{ _('Showcase Personal Resources') }}</div>
                                 </div>
                                 <div class="feature-item">
                                     <i class="bi bi-cash-stack feature-item-icon"></i>
-                                    <div>多样变现方式</div>
+                                    <div>{{ _('Diverse Monetization Methods') }}</div>
                                 </div>
                                 <div class="feature-item">
                                     <i class="bi bi-graph-up-arrow feature-item-icon"></i>
-                                    <div>流量价值评估</div>
+                                    <div>{{ _('Traffic Value Assessment') }}</div>
                                 </div>
                                 <div class="feature-item">
                                     <i class="bi bi-calendar-check feature-item-icon"></i>
-                                    <div>项目进度管理</div>
+                                    <div>{{ _('Project Progress Management') }}</div>
                                 </div>
                             </div>
                             <div class="profile-actions mt-4">
                                 <a href="{{ url_for('index.register') }}" class="profile-action-btn">
-                                    <i class="bi bi-person-plus"></i>注册为合作者
+                                    <i class="bi bi-person-plus"></i>{{ _('Register as Collaborator') }}
                                 </a>
                             </div>
                         </div>
@@ -178,7 +189,7 @@
     <footer class="bg-dark text-white py-3">
         <div class="container position-relative">
             <div class="text-center text-muted">
-                <small>&copy; 2023 广告传播合作平台</small>
+                <small>&copy; 2023 {{ _('Advertising Collaboration Platform') }}</small>
             </div>
             
             <!-- 管理员登录按钮 -->

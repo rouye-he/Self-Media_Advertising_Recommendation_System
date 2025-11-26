@@ -29,12 +29,20 @@ def advertiser_required(f):
     """确保用户是广告主的装饰器"""
     @wraps(f)
     def decorated_function(*args, **kwargs):
+        print(f"[DEBUG] advertiser_required 检查 - session内容: {dict(session)}")
+        print(f"[DEBUG] user_id in session: {'user_id' in session}")
+        print(f"[DEBUG] session.get('role'): {session.get('role')}")
+        
         if 'user_id' not in session:
+            print(f"[DEBUG] 用户未登录，重定向到登录页面")
             notify_warning('请先登录再访问该页面')
             return redirect(url_for('index.login'))
         if session.get('role') != 'advertiser':
+            print(f"[DEBUG] 用户角色不匹配，当前角色: {session.get('role')}")
             notify_error('只有广告主才能访问该页面')
             return redirect(url_for('index.index'))
+        
+        print(f"[DEBUG] 权限验证通过，继续执行")
         return f(*args, **kwargs)
     return decorated_function
 

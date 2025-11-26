@@ -14,11 +14,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #4b6cb7, #182848);">
                         <i class="bi bi-credit-card"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">广告主交易总数</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Total Advertiser Transactions") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="advertiser-transaction-count">0</div>
-                    <div class="profile-stat-label">笔交易</div>
+                    <div class="profile-stat-label">{{ _("Transactions") }}</div>
                 </div>
             </div>
         </div>
@@ -28,11 +28,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
                         <i class="bi bi-cash-stack"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">广告主交易总额</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Total Advertiser Transaction Amount") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="advertiser-transaction-amount">¥0.00</div>
-                    <div class="profile-stat-label">总交易金额</div>
+                    <div class="profile-stat-label">{{ _("Total Transaction Amount") }}</div>
                 </div>
             </div>
         </div>
@@ -42,11 +42,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #fc5c7d, #6a82fb);">
                         <i class="bi bi-credit-card"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">合作者交易总数</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Total Collaborator Transactions") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="collaborator-transaction-count">0</div>
-                    <div class="profile-stat-label">笔交易</div>
+                    <div class="profile-stat-label">{{ _("Transactions") }}</div>
                 </div>
             </div>
         </div>
@@ -56,11 +56,11 @@
                     <div class="profile-inner-card-icon" style="background: linear-gradient(135deg, #f857a6, #ff5858);">
                         <i class="bi bi-cash-stack"></i>
                     </div>
-                    <h5 class="profile-inner-card-title">合作者交易总额</h5>
+                    <h5 class="profile-inner-card-title">{{ _("Total Collaborator Transaction Amount") }}</h5>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-stat-value" id="collaborator-transaction-amount">¥0.00</div>
-                    <div class="profile-stat-label">总交易金额</div>
+                    <div class="profile-stat-label">{{ _("Total Transaction Amount") }}</div>
                 </div>
             </div>
         </div>
@@ -71,7 +71,7 @@
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
                 <div class="card-header d-flex justify-content-between align-items-center">
-                    <span>月度交易趋势</span>
+                    <span>{{ _("Monthly Transaction Trend") }}</span>
                     <div class="btn-group btn-group-sm">
                         <button type="button" class="btn btn-outline-light active" data-period="6">近6个月</button>
                         <button type="button" class="btn btn-outline-light" data-period="12">近1年</button>
@@ -87,9 +87,9 @@
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
                 <div class="card-header d-flex justify-content-between align-items-center">
-                    <span>收支比例分析</span>
+                    <span>{{ _("Income/Expense Ratio Analysis") }}</span>
                     <div class="btn-group btn-group-sm">
-                        <button type="button" class="btn btn-outline-light active" data-type="advertiser">广告主</button>
+                        <button type="button" class="btn btn-outline-light active" data-type="advertiser">{{ _("Advertiser") }}</button>
                         <button type="button" class="btn btn-outline-light" data-type="collaborator">合作者</button>
                     </div>
                 </div>
@@ -104,7 +104,7 @@
         <!-- 左侧图表 - 交易用户分布 -->
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
-                <div class="card-header">交易用户分布</div>
+                <div class="card-header">{{ _("Transaction User Distribution") }}</div>
                 <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="transaction-user-chart" height="300"></canvas>
                 </div>
@@ -114,7 +114,7 @@
         <!-- 右侧图表 - 交易金额分布 -->
         <div class="col-lg-6 mb-4">
             <div class="profile-info-card">
-                <div class="card-header">交易金额分布</div>
+                <div class="card-header">{{ _("Transaction Amount Distribution") }}</div>
                 <div class="card-body" style="height: 400px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="transaction-amount-chart" height="300"></canvas>
                 </div>

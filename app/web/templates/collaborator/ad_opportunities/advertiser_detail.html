@@ -142,14 +142,14 @@
     <!-- 返回按钮 -->
     <div class="advertiser-detail-nav">
         <a href="javascript:history.back();" class="advertiser-detail-back">
-            <i class="bi bi-arrow-left"></i> 返回上一页
+            <i class="bi bi-arrow-left"></i> {{ _('Back to Previous Page') }}
         </a>
     </div>
 
     <!-- 广告主基本信息卡片 -->
     <div class="profile-info-card">
         <div class="card-header">
-            <h1 class="mb-0">广告主详情</h1>
+            <h1 class="mb-0">{{ _('Advertiser Details') }}</h1>
         </div>
         <div class="card-body">
             <div class="profile-info-row">
@@ -165,15 +165,15 @@
                 
                 <div class="profile-info-group">
                     <div class="profile-info-item">
-                        <span class="profile-info-label">广告主用户名</span>
+                        <span class="profile-info-label">{{ _('Advertiser Username') }}</span>
                         <span class="profile-info-value">{{ advertiser.username }}</span>
                     </div>
                     <div class="profile-info-item">
-                        <span class="profile-info-label">公司名称</span>
+                        <span class="profile-info-label">{{ _('Company Name') }}</span>
                         <span class="profile-info-value">{{ advertiser.company_name }}</span>
                     </div>
                     <div class="profile-info-item">
-                        <span class="profile-info-label">行业</span>
+                        <span class="profile-info-label">{{ _('Industry') }}</span>
                         <span class="profile-info-value">
                             <span class="advertiser-tag industry-tag">
                                 <i class="bi bi-briefcase"></i> {{ advertiser.industry }}
@@ -181,7 +181,7 @@
                         </span>
                     </div>
                     <div class="profile-info-item">
-                        <span class="profile-info-label">注册时间</span>
+                        <span class="profile-info-label">{{ _('Registration Date') }}</span>
                         <span class="profile-info-value">{% if advertiser.created_at %}{{ advertiser.created_at|date }}{% else %}--{% endif %}</span>
                     </div>
                 </div>
@@ -189,19 +189,19 @@
             
             <!-- 统计数据 -->
             <div class="profile-stats-container">
-                <h2 class="profile-stats-title">合作统计</h2>
+                <h2 class="profile-stats-title">{{ _('Collaboration Statistics') }}</h2>
                 <div class="profile-stats-grid">
                     <div class="profile-stat-card">
                         <div class="profile-stat-value animate-count">{{ advertiser.previous_collaboration_count }}</div>
-                        <div class="profile-stat-label">历史合作总数</div>
+                        <div class="profile-stat-label">{{ _('Total Historical Collaborations') }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value animate-count">¥{{ advertiser.average_budget|number_format }}</div>
-                        <div class="profile-stat-label">平均合作预算</div>
+                        <div class="profile-stat-label">{{ _('Average Collaboration Budget') }}</div>
                     </div>
                     <div class="profile-stat-card">
                         <div class="profile-stat-value animate-count">{{ cooperation_rate|default('--') }}</div>
-                        <div class="profile-stat-label">合作接受率</div>
+                        <div class="profile-stat-label">{{ _('Collaboration Acceptance Rate') }}</div>
                     </div>
                 </div>
             </div>
@@ -212,16 +212,16 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-envelope"></i>
                     </div>
-                    <h2 class="profile-inner-card-title">联系方式</h2>
+                    <h2 class="profile-inner-card-title">{{ _('Contact Information') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     <div class="profile-info-item">
-                        <span class="profile-info-label">邮箱</span>
+                        <span class="profile-info-label">{{ _('Email') }}</span>
                         <span class="profile-info-value">{{ advertiser.email }}</span>
                     </div>
                     {% if advertiser.phone_number %}
                     <div class="profile-info-item">
-                        <span class="profile-info-label">电话</span>
+                        <span class="profile-info-label">{{ _('Phone') }}</span>
                         <span class="profile-info-value">{{ advertiser.phone_number }}</span>
                     </div>
                     {% endif %}
@@ -234,7 +234,7 @@
                     <div class="profile-inner-card-icon">
                         <i class="bi bi-clock-history"></i>
                     </div>
-                    <h2 class="profile-inner-card-title">近期合作任务</h2>
+                    <h2 class="profile-inner-card-title">{{ _('Recent Collaboration Tasks') }}</h2>
                 </div>
                 <div class="profile-inner-card-content">
                     {% if recent_tasks and recent_tasks|length > 0 %}
@@ -244,12 +244,12 @@
                                 <div class="collaboration-history-title">{{ task.title }}</div>
                                 <div class="collaboration-history-date">{% if task.created_at %}{{ task.created_at|date }}{% else %}--{% endif %}</div>
                             </div>
-                            <div class="collaboration-history-budget">预算: ¥{{ task.budget|number_format }}</div>
+                            <div class="collaboration-history-budget">{{ _('Budget') }}: ¥{{ task.budget|number_format }}</div>
                         </div>
                         {% endfor %}
                     {% else %}
                         <div class="collaboration-history-empty">
-                            暂无历史合作记录
+                            {{ _('No historical collaboration records') }}
                         </div>
                     {% endif %}
                 </div>
@@ -258,10 +258,10 @@
             <!-- 操作按钮 -->
             <div class="profile-actions">
                 <a href="{{ url_for('collaborator.ad_opportunities_list', advertiser_id=advertiser.id) }}" class="profile-action-btn" style="background: linear-gradient(135deg, #3a7bd5, #00d2ff);">
-                    <i class="bi bi-list-task"></i> 查看该广告主全部任务
+                    <i class="bi bi-list-task"></i> {{ _('View All Tasks from This Advertiser') }}
                 </a>
                 <button id="followBtn" class="profile-action-btn follow-btn {% if is_following %}active{% endif %}" data-id="{{ advertiser.id }}">
-                    <i class="bi {% if is_following %}bi-person-check-fill{% else %}bi-person-plus{% endif %}"></i> {% if is_following %}已关注{% else %}关注{% endif %}
+                    <i class="bi {% if is_following %}bi-person-check-fill{% else %}bi-person-plus{% endif %}"></i> {% if is_following %}{{ _('Following') }}{% else %}{{ _('Follow') }}{% endif %}
                 </button>
             </div>
         </div>
@@ -314,8 +314,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 .then(data => {
                     if (data.status === 'success') {
                         this.classList.remove('active');
-                        this.innerHTML = '<i class="bi bi-person-plus"></i> 关注';
-                        console.log('取消关注成功');
+                        this.innerHTML = `<i class="bi bi-person-plus"></i> ${window.t('Follow')}`;
+                        console.log(window.t('Successfully unfollowed'));
                     }
                 })
                 .catch(error => console.error('Error:', error));
@@ -331,8 +331,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 .then(data => {
                     if (data.status === 'success') {
                         this.classList.add('active');
-                        this.innerHTML = '<i class="bi bi-person-check-fill"></i> 已关注';
-                        console.log('关注成功');
+                        this.innerHTML = `<i class="bi bi-person-check-fill"></i> ${window.t('Following')}`;
+                        console.log(window.t('Successfully followed'));
                     }
                 })
                 .catch(error => console.error('Error:', error));

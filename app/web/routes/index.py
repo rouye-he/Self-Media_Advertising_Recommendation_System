@@ -1,4 +1,10 @@
 from flask import Blueprint, render_template, redirect, url_for, request, flash, session
+try:
+    from flask_babel import gettext as _
+except ImportError:
+    # 如果Flask-Babel不可用，使用简单的翻译函数
+    def _(text):
+        return text
 from app.domain.auth.services import auth_service
 from app.web.utils.notifications import notify_success, notify_error, notify_info, notify_warning
 from app.web.utils.notifications import notify_primary, notify_secondary, notify_system
@@ -42,7 +48,7 @@ def login_submit():
     user = auth_service.verify_login(username, password, role)
     
     if not user:
-        notify_error('用户名或密码错误')
+        notify_error(_('Incorrect username or password'))
         return redirect(url_for('index.login'))
     
     # 登录成功，存储用户信息到会话
@@ -55,15 +61,20 @@ def login_submit():
     if 'avatar_url' in user:
         session['avatar_url'] = user['avatar_url']
     
+    print(f"[DEBUG] 登录成功后的session内容: {dict(session)}")
+    
     # 登录成功通知
-    notify_success(f'欢迎回来，{user["username"]}')
+    notify_success(_('Welcome back, {}').format(user['username']))
     
     # 根据角色重定向到相应页面
     if user['role'] == 'admin':
+        print(f"[DEBUG] 重定向到管理员页面")
         return redirect(url_for('admin.dashboard'))
     elif user['role'] == 'collaborator':
+        print(f"[DEBUG] 重定向到合作者页面")
         return redirect(url_for('collaborator.home'))
     else:  # advertiser
+        print(f"[DEBUG] 重定向到广告主页面")
         return redirect(url_for('advertiser.home'))
 
 @index_bp.route('/register')
@@ -81,30 +92,30 @@ def register_submit():
     
     # 简单的表单验证
     if not all([username, email, password, confirm_password]):
-        notify_warning('所有字段都为必填项')
+        notify_warning(_('All fields are required'))
         return redirect(url_for('index.register'))
     
     if password != confirm_password:
-        notify_error('两次输入的密码不一致')
+        notify_error(_('Password confirmation does not match'))
         return redirect(url_for('index.register'))
     
     # 验证用户名长度
     if len(username) < 4 or len(username) > 20:
-        notify_error('用户名长度必须在4-20个字符之间')
+        notify_error(_('Username must be between 4-20 characters'))
         return redirect(url_for('index.register'))
     
     # 验证密码强度
     if len(password) < 8:
-        notify_error('密码长度至少为8位')
+        notify_error(_('Password must be at least 8 characters'))
         return redirect(url_for('index.register'))
     
     # 检查用户名和邮箱是否已存在
     if user_dao.get_user_by_username(username):
-        notify_error('用户名已被注册')
+        notify_error(_('Username already exists'))
         return redirect(url_for('index.register'))
     
     if user_dao.get_user_by_email(email):
-        notify_error('邮箱已被注册')
+        notify_error(_('Email already exists'))
         return redirect(url_for('index.register'))
     
     # 准备注册数据
@@ -135,14 +146,14 @@ def register_submit():
     try:
         result = db.execute(query, params)
         if result:
-            notify_success('注册成功，请登录')
+            notify_success(_('Registration successful, please login'))
             return redirect(url_for('index.login'))
         else:
-            notify_error('注册失败，请稍后重试')
+            notify_error(_('Registration failed, please try again later'))
             return redirect(url_for('index.register'))
     except Exception as e:
         print(f"注册错误: {e}")
-        notify_error('注册过程中出现错误，请稍后重试')
+        notify_error(_('An error occurred during registration, please try again later'))
         return redirect(url_for('index.register'))
 
 @index_bp.route('/admin_login')
@@ -158,7 +169,7 @@ def admin_login_submit():
     user = auth_service.verify_login(username, password, 'admin')
     
     if not user:
-        notify_error('管理员账号或密码错误')
+        notify_error(_('Incorrect administrator account or password'))
         return redirect(url_for('index.admin_login'))
     
     # 登录成功，存储管理员信息到会话
@@ -168,14 +179,34 @@ def admin_login_submit():
     session['user_type'] = 'admin'  # 添加user_type，与普通用户登录保持一致
     
     # 管理员登录成功通知
-    notify_success(f'欢迎回来，管理员 {user["username"]}')
+    notify_success(_('Welcome back, Administrator {}').format(user['username']))
     
     return redirect(url_for('admin.dashboard'))
 
 @index_bp.route('/logout')
 def logout():
     username = session.get('username', '')
+    # 保存语言设置
+    language = session.get('language', 'zh')
     # 清除会话数据
     session.clear()
-    notify_info(f'已成功退出登录，再见 {username}')
-    return redirect(url_for('index.index')) 
+    # 恢复语言设置
+    session['language'] = language
+    notify_info(_('Successfully logged out, goodbye {}').format(username))
+    return redirect(url_for('index.index'))
+
+@index_bp.route('/set_language/<language>')
+def set_language(language=None):
+    """设置语言"""
+    if language and language in ['zh', 'en']:
+        # 设置 session
+        session['language'] = language
+        
+        # 创建响应并设置 Cookie
+        response = redirect(request.referrer or url_for('index.index'))
+        # 设置持久化 Cookie，有效期 30 天
+        response.set_cookie('app_language', language, max_age=30*24*60*60, 
+                          secure=False, httponly=False, samesite='Lax')
+        return response
+    
+    return redirect(request.referrer or url_for('index.index')) 

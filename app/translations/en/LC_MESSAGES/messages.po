@@ -1,0 +1,4121 @@
+# Chinese translations for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-11-26 10:48+0800\n"
+"PO-Revision-Date: 2025-01-01 12:00+0800\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <EMAIL@ADDRESS>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: adconnectdb/Lib/site-packages/click/_termui_impl.py:518
+#, python-brace-format
+msgid "{editor}: Editing failed"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/_termui_impl.py:522
+#, python-brace-format
+msgid "{editor}: Editing failed: {e}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1120
+msgid "Aborted!"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1309
+#: adconnectdb/Lib/site-packages/click/decorators.py:559
+#, fuzzy
+msgid "Show this message and exit."
+msgstr "Image and Text"
+
+#: adconnectdb/Lib/site-packages/click/core.py:1340
+#: adconnectdb/Lib/site-packages/click/core.py:1370
+#, python-brace-format
+msgid "(Deprecated) {text}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1387
+#, fuzzy
+msgid "Options"
+msgstr "Received Applications"
+
+#: adconnectdb/Lib/site-packages/click/core.py:1413
+#, python-brace-format
+msgid "Got unexpected extra argument ({args})"
+msgid_plural "Got unexpected extra arguments ({args})"
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1429
+#, python-brace-format
+msgid "DeprecationWarning: The command {name!r} is deprecated."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1636
+#, fuzzy
+msgid "Commands"
+msgstr "Content"
+
+#: adconnectdb/Lib/site-packages/click/core.py:1668
+msgid "Missing command."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:1746
+#, python-brace-format
+msgid "No such command {name!r}."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2310
+msgid "Value must be an iterable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2331
+#, python-brace-format
+msgid "Takes {nargs} values but 1 was given."
+msgid_plural "Takes {nargs} values but {len} were given."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2778
+#, python-brace-format
+msgid "env var: {var}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2808
+msgid "(dynamic)"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2821
+#, python-brace-format
+msgid "default: {default}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/core.py:2834
+#, fuzzy
+msgid "required"
+msgstr "Received"
+
+#: adconnectdb/Lib/site-packages/click/decorators.py:465
+#, python-format
+msgid "%(prog)s, version %(version)s"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/decorators.py:528
+msgid "Show the version and exit."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:44
+#: adconnectdb/Lib/site-packages/click/exceptions.py:80
+#, python-brace-format
+msgid "Error: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:72
+#, python-brace-format
+msgid "Try '{command} {option}' for help."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:121
+#, python-brace-format
+msgid "Invalid value: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:123
+#, python-brace-format
+msgid "Invalid value for {param_hint}: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:179
+msgid "Missing argument"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:181
+msgid "Missing option"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:183
+msgid "Missing parameter"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:185
+#, python-brace-format
+msgid "Missing {param_type}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:192
+#, python-brace-format
+msgid "Missing parameter: {param_name}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:212
+#, python-brace-format
+msgid "No such option: {name}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:224
+#, python-brace-format
+msgid "Did you mean {possibility}?"
+msgid_plural "(Possible options: {possibilities})"
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:262
+#, fuzzy
+msgid "unknown error"
+msgstr "Unknown"
+
+#: adconnectdb/Lib/site-packages/click/exceptions.py:269
+#, python-brace-format
+msgid "Could not open file {filename!r}: {message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/parser.py:231
+#, python-brace-format
+msgid "Argument {name!r} takes {nargs} values."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/parser.py:413
+#, python-brace-format
+msgid "Option {name!r} does not take a value."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/parser.py:474
+#, python-brace-format
+msgid "Option {name!r} requires an argument."
+msgid_plural "Option {name!r} requires {nargs} arguments."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/shell_completion.py:319
+msgid "Shell completion is not supported for Bash versions older than 4.4."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/shell_completion.py:326
+msgid "Couldn't detect Bash version, shell completion is not supported."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:158
+#, fuzzy
+msgid "Repeat for confirmation"
+msgstr "Platform Notifications"
+
+#: adconnectdb/Lib/site-packages/click/termui.py:174
+msgid "Error: The value you entered was invalid."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:176
+#, python-brace-format
+msgid "Error: {e.message}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:187
+msgid "Error: The two entered values do not match."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:243
+msgid "Error: invalid input"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/termui.py:773
+msgid "Press any key to continue..."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:266
+#, python-brace-format
+msgid ""
+"Choose from:\n"
+"\t{choices}"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:298
+#, python-brace-format
+msgid "{value!r} is not {choice}."
+msgid_plural "{value!r} is not one of {choices}."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:392
+#, python-brace-format
+msgid "{value!r} does not match the format {format}."
+msgid_plural "{value!r} does not match the formats {formats}."
+msgstr[0] ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:414
+#, python-brace-format
+msgid "{value!r} is not a valid {number_type}."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:470
+#, python-brace-format
+msgid "{value} is not in the range {range}."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:611
+#, python-brace-format
+msgid "{value!r} is not a valid boolean."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:635
+#, python-brace-format
+msgid "{value!r} is not a valid UUID."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:822
+#, fuzzy
+msgid "file"
+msgstr "Profile"
+
+#: adconnectdb/Lib/site-packages/click/types.py:824
+#, fuzzy
+msgid "directory"
+msgstr "creator"
+
+#: adconnectdb/Lib/site-packages/click/types.py:826
+msgid "path"
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:877
+#, python-brace-format
+msgid "{name} {filename!r} does not exist."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:886
+#, python-brace-format
+msgid "{name} {filename!r} is a file."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:894
+#, python-brace-format
+msgid "{name} '{filename}' is a directory."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:903
+#, python-brace-format
+msgid "{name} {filename!r} is not readable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:912
+#, python-brace-format
+msgid "{name} {filename!r} is not writable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:921
+#, python-brace-format
+msgid "{name} {filename!r} is not executable."
+msgstr ""
+
+#: adconnectdb/Lib/site-packages/click/types.py:988
+#, python-brace-format
+msgid "{len_type} values are required, but {len_value} was given."
+msgid_plural "{len_type} values are required, but {len_value} were given."
+msgstr[0] ""
+
+#: app/web/routes/index.py:51
+#, fuzzy
+msgid "Incorrect username or password"
+msgstr "Enter your password"
+
+#: app/web/routes/index.py:67
+#, fuzzy, python-brace-format
+msgid "Welcome back, {}"
+msgstr "Welcome Back"
+
+#: app/web/routes/index.py:95
+msgid "All fields are required"
+msgstr ""
+
+#: app/web/routes/index.py:99
+msgid "Password confirmation does not match"
+msgstr ""
+
+#: app/web/routes/index.py:104
+msgid "Username must be between 4-20 characters"
+msgstr ""
+
+#: app/web/routes/index.py:109
+msgid "Password must be at least 8 characters"
+msgstr ""
+
+#: app/web/routes/index.py:114
+msgid "Username already exists"
+msgstr ""
+
+#: app/web/routes/index.py:118
+#, fuzzy
+msgid "Email already exists"
+msgstr "Email Address"
+
+#: app/web/routes/index.py:149
+msgid "Registration successful, please login"
+msgstr ""
+
+#: app/web/routes/index.py:152
+msgid "Registration failed, please try again later"
+msgstr ""
+
+#: app/web/routes/index.py:156
+msgid "An error occurred during registration, please try again later"
+msgstr ""
+
+#: app/web/routes/index.py:172
+#, fuzzy
+msgid "Incorrect administrator account or password"
+msgstr "Enter administrator password"
+
+#: app/web/routes/index.py:182
+#, python-brace-format
+msgid "Welcome back, Administrator {}"
+msgstr ""
+
+#: app/web/routes/index.py:195
+#, python-brace-format
+msgid "Successfully logged out, goodbye {}"
+msgstr ""
+
+#: app/web/templates/admin/base.html:3
+#: app/web/templates/admin/content_management/base.html:3
+#: app/web/templates/admin/data_analysis/base.html:3
+#: app/web/templates/admin/financial_management/base.html:3
+#: app/web/templates/admin/system_settings/base.html:3
+#: app/web/templates/admin/user_management/base.html:3
+msgid "Administrator"
+msgstr "Administrator"
+
+#: app/web/templates/admin/base.html:4
+msgid "System Administrator"
+msgstr "System Administrator"
+
+#: app/web/templates/admin/base.html:9
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: app/web/templates/admin/base.html:14
+#: app/web/templates/admin/user_management/base.html:3
+#: app/web/templates/admin/user_management/base.html:7
+msgid "User Management"
+msgstr "User Management"
+
+#: app/web/templates/admin/base.html:19
+#: app/web/templates/admin/content_management/base.html:3
+#: app/web/templates/admin/content_management/base.html:7
+msgid "Content Management"
+msgstr "Content Management"
+
+#: app/web/templates/admin/base.html:24
+#: app/web/templates/admin/financial_management/base.html:3
+#: app/web/templates/admin/financial_management/base.html:7
+#: app/web/templates/collaborator/profile/base.html:28
+msgid "Financial Management"
+msgstr "Financial Management"
+
+#: app/web/templates/admin/base.html:29
+#: app/web/templates/admin/data_analysis/base.html:3
+#: app/web/templates/admin/data_analysis/base.html:7
+msgid "Data Analysis"
+msgstr "Data Analysis"
+
+#: app/web/templates/admin/base.html:34
+#: app/web/templates/admin/system_settings/base.html:3
+#: app/web/templates/admin/system_settings/base.html:7
+msgid "System Settings"
+msgstr "System Settings"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:7
+#: app/web/templates/collaborator/ad_opportunities/list.html:7
+msgid "Ad Task List"
+msgstr "Ad Task List"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:10
+#: app/web/templates/admin/content_management/advertiser_requests.html:10
+#: app/web/templates/admin/content_management/collaborator_requests.html:10
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:9
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:9
+#: app/web/templates/admin/user_management/advertisers.html:9
+#: app/web/templates/admin/user_management/collaborators.html:9
+msgid "Refresh Data"
+msgstr "Refresh Data"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:19
+#: app/web/templates/admin/content_management/advertiser_requests.html:19
+#: app/web/templates/admin/content_management/collaborator_requests.html:19
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:18
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:18
+#: app/web/templates/admin/user_management/advertisers.html:18
+#: app/web/templates/admin/user_management/collaborators.html:18
+#: app/web/templates/advertiser/collaborator_search/list.html:73
+#: app/web/templates/collaborator/ad_opportunities/list.html:73
+msgid "Search"
+msgstr "Search"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:45
+#: app/web/templates/admin/data_analysis/transactions.html:92
+#: app/web/templates/advertiser/ad_tasks/base.html:3
+#: app/web/templates/advertiser/base.html:3
+#: app/web/templates/advertiser/collaboration_requests/base.html:3
+#: app/web/templates/advertiser/collaborator_search/base.html:3
+#: app/web/templates/advertiser/home/base.html:3
+#: app/web/templates/advertiser/home/base.html:11
+#: app/web/templates/advertiser/messages/base.html:3
+#: app/web/templates/advertiser/profile/base.html:3
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:580
+#: app/web/templates/index/index.html:89 app/web/templates/index/login.html:50
+#: app/web/templates/index/register.html:33
+msgid "Advertiser"
+msgstr "Advertiser"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:54
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:46
+#: app/web/templates/advertiser/ad_tasks/completed.html:39
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:39
+#: app/web/templates/advertiser/ad_tasks/pending.html:37
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:247
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:30
+#: app/web/templates/collaborator/ad_opportunities/history.html:30
+#: app/web/templates/collaborator/ad_opportunities/list.html:92
+#: app/web/templates/collaborator/home/recommended.html:42
+#: app/web/templates/collaborator/my_collaborations/completed.html:42
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:42
+msgid "Budget"
+msgstr "Budget"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:60
+#: app/web/templates/admin/content_management/advertiser_requests.html:45
+#: app/web/templates/admin/content_management/collaborator_requests.html:45
+#: app/web/templates/admin/dashboard_overview/realtime.html:90
+#: app/web/templates/advertiser/collaboration_requests/base.html:116
+#: app/web/templates/advertiser/profile/finance.html:79
+#: app/web/templates/collaborator/profile/finance.html:76
+msgid "Status"
+msgstr "Status"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:69
+#: app/web/templates/admin/content_management/advertiser_requests.html:75
+#: app/web/templates/admin/content_management/collaborator_requests.html:75
+msgid "Created At"
+msgstr "Created At"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:82
+#: app/web/templates/advertiser/ad_tasks/create.html:25
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:484
+msgid "Task Description"
+msgstr "Task Description"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:94
+#: app/web/templates/admin/user_management/collaborators.html:75
+#: app/web/templates/advertiser/ad_tasks/create.html:66
+#: app/web/templates/advertiser/collaborator_search/detail.html:56
+#: app/web/templates/advertiser/collaborator_search/list.html:28
+#: app/web/templates/collaborator/ad_opportunities/list.html:28
+#: app/web/templates/collaborator/profile/basic.html:68
+#: app/web/templates/collaborator/profile/edit.html:97
+msgid "Content Format"
+msgstr "Content Format"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:100
+#: app/web/templates/admin/user_management/collaborators.html:70
+#: app/web/templates/advertiser/ad_tasks/create.html:77
+#: app/web/templates/advertiser/collaborator_search/detail.html:62
+#: app/web/templates/advertiser/collaborator_search/list.html:56
+#: app/web/templates/collaborator/ad_opportunities/list.html:56
+#: app/web/templates/collaborator/profile/basic.html:74
+#: app/web/templates/collaborator/profile/edit.html:106
+msgid "Content Style"
+msgstr "Content Style"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:139
+#: app/web/templates/admin/content_management/advertiser_requests.html:97
+#: app/web/templates/admin/content_management/collaborator_requests.html:97
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:86
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:86
+#: app/web/templates/advertiser/collaboration_requests/base.html:155
+#: app/web/templates/advertiser/home/notifications.html:74
+#: app/web/templates/collaborator/home/notifications.html:74
+#: app/web/templates/collaborator/profile/finance.html:110
+msgid "Close"
+msgstr "Close"
+
+#: app/web/templates/admin/content_management/ad_tasks.html:277
+#: app/web/templates/admin/content_management/advertiser_requests.html:194
+#: app/web/templates/admin/content_management/collaborator_requests.html:202
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:183
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:183
+msgid "Delete"
+msgstr "Delete"
+
+#: app/web/templates/admin/content_management/advertiser_requests.html:7
+msgid "Advertiser Invitation List"
+msgstr "Advertiser Invitation List"
+
+#: app/web/templates/admin/content_management/advertiser_requests.html:69
+#: app/web/templates/admin/content_management/collaborator_requests.html:69
+msgid "Task ID"
+msgstr "Task ID"
+
+#: app/web/templates/admin/content_management/base.html:13
+msgid "Ad Tasks List"
+msgstr "Ad Tasks List"
+
+#: app/web/templates/admin/content_management/base.html:18
+msgid "Advertiser Collaboration Requests"
+msgstr "Advertiser Collaboration Requests"
+
+#: app/web/templates/admin/content_management/base.html:23
+msgid "Collaborator Collaboration Requests"
+msgstr "Collaborator Collaboration Requests"
+
+#: app/web/templates/admin/content_management/collaborator_requests.html:7
+msgid "Collaborator Application List"
+msgstr "Collaborator Application List"
+
+#: app/web/templates/admin/dashboard_overview/base.html:7
+msgid "Dashboard Overview"
+msgstr "Dashboard Overview"
+
+#: app/web/templates/admin/dashboard_overview/base.html:13
+msgid "Real-time Monitoring"
+msgstr "Real-time Monitoring"
+
+#: app/web/templates/admin/dashboard_overview/base.html:17
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:62
+msgid "Send Notification"
+msgstr "Send Notification"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:17
+msgid "Recent Activities"
+msgstr "Recent Activities"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:19
+#: app/web/templates/admin/dashboard_overview/realtime.html:77
+msgid "Refresh"
+msgstr "Refresh"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:39
+msgid "Today's Activity Distribution"
+msgstr "Today's Activity Distribution"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:52
+msgid "User Online Distribution"
+msgstr "User Online Distribution"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:62
+msgid "Task Status Real-time Monitoring"
+msgstr "Task Status Real-time Monitoring"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:75
+msgid "Recent Transaction Records"
+msgstr "Recent Transaction Records"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:85
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:38
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:38
+msgid "Transaction ID"
+msgstr "Transaction ID"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:86
+msgid "User"
+msgstr "User"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:87
+#: app/web/templates/advertiser/profile/finance.html:78
+#: app/web/templates/collaborator/profile/finance.html:75
+msgid "Type"
+msgstr "Type"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:88
+#: app/web/templates/advertiser/profile/finance.html:77
+#: app/web/templates/collaborator/profile/finance.html:74
+msgid "Amount"
+msgstr "Amount"
+
+#: app/web/templates/admin/dashboard_overview/realtime.html:89
+msgid "Description"
+msgstr "Description"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:10
+msgid "Send System Notification"
+msgstr "Send System Notification"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:19
+msgid "Select Recipients"
+msgstr "Select Recipients"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:24
+msgid "Please select notification recipients"
+msgstr "Please select notification recipients"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:28
+msgid "Specific Advertiser"
+msgstr "Specific Advertiser"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:29
+msgid "Specific Collaborator"
+msgstr "Specific Collaborator"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:45
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:54
+msgid "Notification Content"
+msgstr "Notification Content"
+
+#: app/web/templates/admin/dashboard_overview/send_notifications.html:49
+msgid "Notification Title"
+msgstr "Notification Title"
+
+#: app/web/templates/admin/data_analysis/base.html:13
+msgid "User Analysis"
+msgstr "User Analysis"
+
+#: app/web/templates/admin/data_analysis/base.html:18
+msgid "Transaction Analysis"
+msgstr "Transaction Analysis"
+
+#: app/web/templates/admin/data_analysis/base.html:23
+msgid "Content Analysis"
+msgstr "Content Analysis"
+
+#: app/web/templates/admin/data_analysis/base.html:28
+msgid "Conversion Analysis"
+msgstr "Conversion Analysis"
+
+#: app/web/templates/admin/data_analysis/content.html:17
+msgid "Total Ad Tasks"
+msgstr "Total Ad Tasks"
+
+#: app/web/templates/admin/data_analysis/content.html:21
+msgid "Tasks"
+msgstr "Tasks"
+
+#: app/web/templates/admin/data_analysis/content.html:31
+#: app/web/templates/collaborator/home/overview.html:20
+msgid "Total Views"
+msgstr "Total Views"
+
+#: app/web/templates/admin/data_analysis/content.html:35
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:37
+#: app/web/templates/collaborator/ad_opportunities/history.html:37
+#: app/web/templates/collaborator/ad_opportunities/list.html:99
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:458
+msgid "Views"
+msgstr "Views"
+
+#: app/web/templates/admin/data_analysis/content.html:45
+msgid "Total Applications"
+msgstr "Total Applications"
+
+#: app/web/templates/admin/data_analysis/content.html:49
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:41
+#: app/web/templates/collaborator/ad_opportunities/history.html:41
+#: app/web/templates/collaborator/ad_opportunities/list.html:103
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:461
+msgid "Applications"
+msgstr "Applications"
+
+#: app/web/templates/admin/data_analysis/content.html:59
+#: app/web/templates/advertiser/profile/basic.html:109
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:592
+#: app/web/templates/collaborator/messages/followers.html:44
+#: app/web/templates/collaborator/messages/following.html:44
+msgid "Average Budget"
+msgstr "Average Budget"
+
+#: app/web/templates/admin/data_analysis/content.html:63
+msgid "CNY/Task"
+msgstr "CNY/Task"
+
+#: app/web/templates/admin/data_analysis/content.html:74
+msgid "Content Publishing Trend"
+msgstr "Content Publishing Trend"
+
+#: app/web/templates/admin/data_analysis/content.html:90
+#: app/web/templates/advertiser/home/overview.html:98
+msgid "Task Status Distribution"
+msgstr "Task Status Distribution"
+
+#: app/web/templates/admin/data_analysis/content.html:103
+msgid "Content Format Distribution"
+msgstr "Content Format Distribution"
+
+#: app/web/templates/admin/data_analysis/content.html:113
+msgid "Content Style Distribution"
+msgstr "Content Style Distribution"
+
+#: app/web/templates/admin/data_analysis/content.html:125
+msgid "Budget Range Distribution"
+msgstr "Budget Range Distribution"
+
+#: app/web/templates/admin/data_analysis/content.html:135
+msgid "Platform Requirement Distribution"
+msgstr "Platform Requirement Distribution"
+
+#: app/web/templates/admin/data_analysis/conversion.html:17
+msgid "View Conversion Rate"
+msgstr "View Conversion Rate"
+
+#: app/web/templates/admin/data_analysis/conversion.html:21
+msgid "View to Application"
+msgstr "View to Application"
+
+#: app/web/templates/admin/data_analysis/conversion.html:31
+msgid "Application Conversion Rate"
+msgstr "Application Conversion Rate"
+
+#: app/web/templates/admin/data_analysis/conversion.html:35
+msgid "Application to Collaboration"
+msgstr "Application to Collaboration"
+
+#: app/web/templates/admin/data_analysis/conversion.html:45
+msgid "Overall Conversion Rate"
+msgstr "Overall Conversion Rate"
+
+#: app/web/templates/admin/data_analysis/conversion.html:49
+msgid "Publish to Complete"
+msgstr "Publish to Complete"
+
+#: app/web/templates/admin/data_analysis/conversion.html:59
+msgid "Conversion Funnel Ratio"
+msgstr "Conversion Funnel Ratio"
+
+#: app/web/templates/admin/data_analysis/conversion.html:63
+msgid "View:Apply:Complete"
+msgstr "View:Apply:Complete"
+
+#: app/web/templates/admin/data_analysis/conversion.html:74
+msgid "Conversion Rate Trend"
+msgstr "Conversion Rate Trend"
+
+#: app/web/templates/admin/data_analysis/conversion.html:90
+msgid "Conversion Funnel"
+msgstr "Conversion Funnel"
+
+#: app/web/templates/admin/data_analysis/transactions.html:17
+msgid "Total Advertiser Transactions"
+msgstr "Total Advertiser Transactions"
+
+#: app/web/templates/admin/data_analysis/transactions.html:21
+#: app/web/templates/admin/data_analysis/transactions.html:49
+msgid "Transactions"
+msgstr "Transactions"
+
+#: app/web/templates/admin/data_analysis/transactions.html:31
+msgid "Total Advertiser Transaction Amount"
+msgstr "Total Advertiser Transaction Amount"
+
+#: app/web/templates/admin/data_analysis/transactions.html:35
+#: app/web/templates/admin/data_analysis/transactions.html:63
+msgid "Total Transaction Amount"
+msgstr "Total Transaction Amount"
+
+#: app/web/templates/admin/data_analysis/transactions.html:45
+msgid "Total Collaborator Transactions"
+msgstr "Total Collaborator Transactions"
+
+#: app/web/templates/admin/data_analysis/transactions.html:59
+msgid "Total Collaborator Transaction Amount"
+msgstr "Total Collaborator Transaction Amount"
+
+#: app/web/templates/admin/data_analysis/transactions.html:74
+msgid "Monthly Transaction Trend"
+msgstr "Monthly Transaction Trend"
+
+#: app/web/templates/admin/data_analysis/transactions.html:90
+msgid "Income/Expense Ratio Analysis"
+msgstr "Income/Expense Ratio Analysis"
+
+#: app/web/templates/admin/data_analysis/transactions.html:107
+msgid "Transaction User Distribution"
+msgstr "Transaction User Distribution"
+
+#: app/web/templates/admin/data_analysis/transactions.html:117
+msgid "Transaction Amount Distribution"
+msgstr "Transaction Amount Distribution"
+
+#: app/web/templates/admin/data_analysis/users.html:8
+msgid "User Overview"
+msgstr "User Overview"
+
+#: app/web/templates/admin/data_analysis/users.html:14
+msgid "Total Users"
+msgstr "Total Users"
+
+#: app/web/templates/admin/data_analysis/users.html:18
+msgid "Advertiser Count"
+msgstr "Advertiser Count"
+
+#: app/web/templates/admin/data_analysis/users.html:22
+msgid "Collaborator Count"
+msgstr "Collaborator Count"
+
+#: app/web/templates/admin/data_analysis/users.html:26
+msgid "Recently Active Users"
+msgstr "Recently Active Users"
+
+#: app/web/templates/admin/data_analysis/users.html:30
+msgid "New Users This Month"
+msgstr "New Users This Month"
+
+#: app/web/templates/admin/data_analysis/users.html:34
+msgid "User Conversion Rate"
+msgstr "User Conversion Rate"
+
+#: app/web/templates/admin/data_analysis/users.html:46
+msgid "User Growth Trend"
+msgstr "User Growth Trend"
+
+#: app/web/templates/admin/data_analysis/users.html:56
+msgid "User Type Distribution"
+msgstr "User Type Distribution"
+
+#: app/web/templates/admin/data_analysis/users.html:69
+msgid "Collaborator Platform Distribution"
+msgstr "Collaborator Platform Distribution"
+
+#: app/web/templates/admin/data_analysis/users.html:81
+msgid "Collaborator Follower Distribution"
+msgstr "Collaborator Follower Distribution"
+
+#: app/web/templates/admin/data_analysis/users.html:91
+msgid "Advertiser Industry Distribution"
+msgstr "Advertiser Industry Distribution"
+
+#: app/web/templates/admin/data_analysis/users.html:104
+msgid "User Activity Analysis"
+msgstr "User Activity Analysis"
+
+#: app/web/templates/admin/data_analysis/users.html:117
+msgid "Advertiser Budget Range Distribution"
+msgstr "Advertiser Budget Range Distribution"
+
+#: app/web/templates/admin/data_analysis/users.html:127
+msgid "Collaborator Content Domain Distribution"
+msgstr "Collaborator Content Domain Distribution"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:6
+#: app/web/templates/admin/financial_management/base.html:13
+msgid "Advertiser Transaction Records"
+msgstr "Advertiser Transaction Records"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:59
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:59
+msgid "Transaction Type"
+msgstr "Transaction Type"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:68
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:68
+msgid "Transaction Amount"
+msgstr "Transaction Amount"
+
+#: app/web/templates/admin/financial_management/advertiser_transactions.html:74
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:74
+msgid "Transaction Time"
+msgstr "Transaction Time"
+
+#: app/web/templates/admin/financial_management/base.html:18
+#: app/web/templates/admin/financial_management/collaborator_transactions.html:6
+msgid "Collaborator Transaction Records"
+msgstr "Collaborator Transaction Records"
+
+#: app/web/templates/admin/system_settings/base.html:13
+msgid "Basic Configuration"
+msgstr "Basic Configuration"
+
+#: app/web/templates/admin/system_settings/basic.html:6
+msgid "Default Avatar Settings"
+msgstr "Default Avatar Settings"
+
+#: app/web/templates/admin/system_settings/basic.html:8
+#: app/web/templates/index/admin_login.html:57
+#: app/web/templates/index/login.html:78
+#: app/web/templates/index/register.html:113
+msgid "Back to Home"
+msgstr "Back to Home"
+
+#: app/web/templates/admin/system_settings/basic.html:20
+#: app/web/templates/admin/system_settings/basic.html:24
+msgid "Advertiser Default Avatar"
+msgstr "Advertiser Default Avatar"
+
+#: app/web/templates/admin/system_settings/basic.html:29
+#: app/web/templates/admin/system_settings/basic.html:60
+#: app/web/templates/collaborator/profile/edit.html:33
+msgid "Upload New Avatar"
+msgstr "Upload New Avatar"
+
+#: app/web/templates/admin/system_settings/basic.html:35
+#: app/web/templates/admin/system_settings/basic.html:66
+#: app/web/templates/advertiser/profile/edit.html:94
+#: app/web/templates/collaborator/profile/edit.html:136
+msgid "Save Changes"
+msgstr "Save Changes"
+
+#: app/web/templates/admin/system_settings/basic.html:38
+#: app/web/templates/admin/system_settings/basic.html:69
+msgid "Note: Only PNG format supported, recommended size 200x200 pixels"
+msgstr "Note: Only PNG format supported, recommended size 200x200 pixels"
+
+#: app/web/templates/admin/system_settings/basic.html:51
+#: app/web/templates/admin/system_settings/basic.html:55
+msgid "Collaborator Default Avatar"
+msgstr "Collaborator Default Avatar"
+
+#: app/web/templates/admin/user_management/advertisers.html:6
+msgid "Advertiser User List"
+msgstr "Advertiser User List"
+
+#: app/web/templates/admin/user_management/advertisers.html:32
+msgid "Edit Advertiser"
+msgstr "Edit Advertiser"
+
+#: app/web/templates/admin/user_management/advertisers.html:39
+#: app/web/templates/admin/user_management/collaborators.html:39
+#: app/web/templates/advertiser/collaborator_search/detail.html:30
+#: app/web/templates/advertiser/profile/edit.html:42
+#: app/web/templates/collaborator/profile/basic.html:27
+#: app/web/templates/collaborator/profile/edit.html:44
+#: app/web/templates/index/login.html:24
+#: app/web/templates/index/register.html:48
+msgid "Username"
+msgstr "Username"
+
+#: app/web/templates/admin/user_management/advertisers.html:44
+#: app/web/templates/admin/user_management/collaborators.html:44
+#: app/web/templates/advertiser/profile/edit.html:75
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:219
+#: app/web/templates/collaborator/profile/basic.html:31
+#: app/web/templates/index/register.html:59
+msgid "Email"
+msgstr "Email"
+
+#: app/web/templates/admin/user_management/advertisers.html:49
+#: app/web/templates/admin/user_management/collaborators.html:49
+#: app/web/templates/index/login.html:33
+#: app/web/templates/index/register.html:79
+msgid "Password"
+msgstr "Password"
+
+#: app/web/templates/admin/user_management/advertisers.html:55
+#: app/web/templates/advertiser/profile/basic.html:23
+#: app/web/templates/advertiser/profile/edit.html:59
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:172
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:584
+msgid "Company Name"
+msgstr "Company Name"
+
+#: app/web/templates/admin/user_management/advertisers.html:60
+#: app/web/templates/advertiser/profile/basic.html:27
+#: app/web/templates/advertiser/profile/edit.html:63
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:176
+msgid "Industry"
+msgstr "Industry"
+
+#: app/web/templates/admin/user_management/advertisers.html:65
+#: app/web/templates/admin/user_management/collaborators.html:60
+#: app/web/templates/advertiser/profile/basic.html:49
+msgid "Contact Phone"
+msgstr "Contact Phone"
+
+#: app/web/templates/admin/user_management/advertisers.html:71
+#: app/web/templates/admin/user_management/advertisers.html:90
+#: app/web/templates/admin/user_management/collaborators.html:86
+#: app/web/templates/admin/user_management/collaborators.html:105
+#: app/web/templates/advertiser/collaboration_requests/sent.html:42
+#: app/web/templates/advertiser/home/recommended.html:100
+#: app/web/templates/advertiser/profile/edit.html:92
+#: app/web/templates/advertiser/profile/edit.html:132
+#: app/web/templates/advertiser/profile/finance.html:147
+#: app/web/templates/advertiser/profile/finance.html:200
+#: app/web/templates/collaborator/collaboration_requests/sent.html:42
+#: app/web/templates/collaborator/home/recommended.html:98
+#: app/web/templates/collaborator/profile/edit.html:134
+#: app/web/templates/collaborator/profile/edit.html:173
+#: app/web/templates/collaborator/profile/finance.html:149
+msgid "Cancel"
+msgstr "Cancel"
+
+#: app/web/templates/admin/user_management/advertisers.html:72
+#: app/web/templates/admin/user_management/collaborators.html:87
+msgid "Save"
+msgstr "Save"
+
+#: app/web/templates/admin/user_management/advertisers.html:83
+#: app/web/templates/admin/user_management/advertisers.html:91
+#: app/web/templates/admin/user_management/collaborators.html:98
+#: app/web/templates/admin/user_management/collaborators.html:106
+msgid "Confirm"
+msgstr "Confirm"
+
+#: app/web/templates/admin/user_management/advertisers.html:86
+msgid ""
+"Are you sure you want to delete this advertiser account? This action "
+"cannot be undone."
+msgstr ""
+
+#: app/web/templates/admin/user_management/base.html:13
+msgid "Advertiser List"
+msgstr "Advertiser List"
+
+#: app/web/templates/admin/user_management/base.html:18
+#: app/web/templates/advertiser/collaborator_search/base.html:17
+#: app/web/templates/advertiser/collaborator_search/list.html:7
+msgid "Collaborator List"
+msgstr "Collaborator List"
+
+#: app/web/templates/admin/user_management/collaborators.html:6
+msgid "Collaborator User List"
+msgstr "Collaborator User List"
+
+#: app/web/templates/admin/user_management/collaborators.html:32
+msgid "Edit Collaborator"
+msgstr "Edit Collaborator"
+
+#: app/web/templates/admin/user_management/collaborators.html:55
+#: app/web/templates/advertiser/collaborator_search/list.html:16
+#: app/web/templates/collaborator/ad_opportunities/list.html:16
+msgid "Platform"
+msgstr "Platform"
+
+#: app/web/templates/admin/user_management/collaborators.html:65
+#: app/web/templates/advertiser/collaborator_search/detail.html:68
+#: app/web/templates/advertiser/collaborator_search/list.html:40
+#: app/web/templates/collaborator/ad_opportunities/list.html:40
+#: app/web/templates/collaborator/profile/basic.html:80
+#: app/web/templates/collaborator/profile/edit.html:116
+msgid "Content Domain"
+msgstr "Content Domain"
+
+#: app/web/templates/admin/user_management/collaborators.html:80
+#: app/web/templates/advertiser/collaborator_search/detail.html:38
+msgid "Follower Count"
+msgstr "Follower Count"
+
+#: app/web/templates/admin/user_management/collaborators.html:101
+msgid ""
+"Are you sure you want to delete this collaborator account? This action "
+"cannot be undone."
+msgstr ""
+
+#: app/web/templates/advertiser/base.html:4
+#: app/web/templates/collaborator/base.html:4
+msgid "Content Creator"
+msgstr "Content Creator"
+
+#: app/web/templates/advertiser/base.html:9
+#: app/web/templates/advertiser/home/base.html:3
+#: app/web/templates/advertiser/home/base.html:11
+#: app/web/templates/collaborator/base.html:9
+#: app/web/templates/collaborator/home/base.html:3
+#: app/web/templates/collaborator/home/base.html:12
+#: app/web/templates/index/index.html:3
+msgid "Home"
+msgstr "Home"
+
+#: app/web/templates/advertiser/base.html:14
+#: app/web/templates/advertiser/profile/base.html:3
+#: app/web/templates/advertiser/profile/base.html:11
+#: app/web/templates/collaborator/base.html:14
+#: app/web/templates/collaborator/profile/base.html:3
+msgid "Profile"
+msgstr "Profile"
+
+#: app/web/templates/advertiser/base.html:19
+#: app/web/templates/collaborator/ad_opportunities/base.html:3
+#: app/web/templates/collaborator/ad_opportunities/base.html:12
+#: app/web/templates/collaborator/base.html:19
+msgid "Ad Opportunities"
+msgstr "Ad Opportunities"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:42
+#: app/web/templates/advertiser/base.html:24
+#: app/web/templates/advertiser/collaboration_requests/base.html:108
+#: app/web/templates/collaborator/ad_opportunities/base.html:3
+#: app/web/templates/collaborator/base.html:3
+#: app/web/templates/collaborator/collaboration_requests/base.html:3
+#: app/web/templates/collaborator/home/base.html:3
+#: app/web/templates/collaborator/home/base.html:12
+#: app/web/templates/collaborator/messages/base.html:3
+#: app/web/templates/collaborator/my_collaborations/base.html:3
+#: app/web/templates/collaborator/profile/base.html:3
+#: app/web/templates/index/index.html:141 app/web/templates/index/login.html:58
+#: app/web/templates/index/register.html:41
+msgid "Collaborator"
+msgstr "Collaborator"
+
+#: app/web/templates/advertiser/base.html:29
+#: app/web/templates/advertiser/collaboration_requests/base.html:3
+#: app/web/templates/advertiser/collaboration_requests/base.html:20
+#: app/web/templates/collaborator/base.html:29
+msgid "Collaboration Requests"
+msgstr "Collaboration Requests"
+
+#: app/web/templates/advertiser/base.html:37
+#: app/web/templates/advertiser/messages/base.html:3
+#: app/web/templates/advertiser/messages/base.html:14
+#: app/web/templates/collaborator/base.html:37
+#: app/web/templates/collaborator/messages/base.html:3
+#: app/web/templates/collaborator/messages/base.html:15
+msgid "Message Center"
+msgstr "Message Center"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:3
+#: app/web/templates/advertiser/ad_tasks/base.html:11
+#: app/web/templates/advertiser/home/overview.html:13
+msgid "Ad Tasks"
+msgstr "Ad Tasks"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:17
+msgid "Create Ad Task"
+msgstr "Create Ad Task"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:22
+#: app/web/templates/advertiser/ad_tasks/pending.html:12
+msgid "Pending Tasks"
+msgstr "Pending Tasks"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:27
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:12
+#: app/web/templates/collaborator/my_collaborations/base.html:18
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:12
+msgid "Ongoing Projects"
+msgstr "Ongoing Projects"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:32
+#: app/web/templates/advertiser/ad_tasks/completed.html:12
+#: app/web/templates/collaborator/my_collaborations/base.html:23
+#: app/web/templates/collaborator/my_collaborations/completed.html:12
+msgid "Completed Projects"
+msgstr "Completed Projects"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:37
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:12
+msgid "Cancelled Projects"
+msgstr "Cancelled Projects"
+
+#: app/web/templates/advertiser/ad_tasks/base.html:47
+#: app/web/templates/advertiser/collaboration_requests/base.html:44
+#: app/web/templates/advertiser/collaborator_search/base.html:37
+#: app/web/templates/advertiser/home/base.html:37
+#: app/web/templates/advertiser/messages/base.html:43
+#: app/web/templates/advertiser/profile/base.html:37
+#: app/web/templates/collaborator/ad_opportunities/base.html:38
+#: app/web/templates/collaborator/collaboration_requests/base.html:44
+#: app/web/templates/collaborator/home/base.html:38
+#: app/web/templates/collaborator/messages/base.html:44
+#: app/web/templates/collaborator/my_collaborations/base.html:33
+#: app/web/templates/collaborator/profile/base.html:38
+msgid "Please select the content you want to view from above"
+msgstr "Please select the content you want to view from above"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:13
+#: app/web/templates/advertiser/ad_tasks/completed.html:13
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:13
+#: app/web/templates/advertiser/ad_tasks/pending.html:13
+#: app/web/templates/collaborator/my_collaborations/completed.html:13
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:13
+msgid "items"
+msgstr "items"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:31
+#: app/web/templates/advertiser/collaboration_requests/sent.html:170
+#: app/web/templates/advertiser/collaboration_requests/sent.html:187
+#: app/web/templates/advertiser/home/overview.html:124
+msgid "Cancelled"
+msgstr "Cancelled"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:46
+#: app/web/templates/advertiser/ad_tasks/create.html:36
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:39
+#: app/web/templates/advertiser/ad_tasks/pending.html:37
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:455
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:42
+msgid "Deadline"
+msgstr "Deadline"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:56
+#: app/web/templates/advertiser/ad_tasks/completed.html:49
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:49
+#: app/web/templates/advertiser/ad_tasks/pending.html:47
+#: app/web/templates/advertiser/collaborator_search/favorites.html:59
+#: app/web/templates/advertiser/collaborator_search/history.html:64
+#: app/web/templates/advertiser/collaborator_search/list.html:122
+#: app/web/templates/advertiser/home/notifications.html:39
+#: app/web/templates/advertiser/home/recommended.html:48
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:67
+#: app/web/templates/collaborator/ad_opportunities/history.html:72
+#: app/web/templates/collaborator/ad_opportunities/list.html:129
+#: app/web/templates/collaborator/home/notifications.html:39
+#: app/web/templates/collaborator/home/recommended.html:48
+#: app/web/templates/collaborator/my_collaborations/completed.html:49
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:49
+msgid "View Details"
+msgstr "View Details"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:60
+#: app/web/templates/advertiser/ad_tasks/completed.html:53
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:53
+#: app/web/templates/advertiser/ad_tasks/pending.html:51
+msgid "View Collaborator"
+msgstr "View Collaborator"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:71
+msgid "No cancelled projects"
+msgstr "No cancelled projects"
+
+#: app/web/templates/advertiser/ad_tasks/cancelled.html:72
+msgid "You have no cancelled projects."
+msgstr "You have no cancelled projects."
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:39
+msgid "Completion Time"
+msgstr "Completion Time"
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:42
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:42
+msgid "No description"
+msgstr "No description"
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:64
+#: app/web/templates/collaborator/my_collaborations/completed.html:65
+msgid "No completed projects"
+msgstr "No completed projects"
+
+#: app/web/templates/advertiser/ad_tasks/completed.html:65
+msgid "You have no completed projects yet."
+msgstr "You have no completed projects yet."
+
+#: app/web/templates/advertiser/ad_tasks/create.html:6
+msgid "Create New Ad Task"
+msgstr "Create New Ad Task"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:17
+#: app/web/templates/collaborator/profile/edit.html:56
+msgid "Basic Information"
+msgstr "Basic Information"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:21
+msgid "Task Title"
+msgstr "Task Title"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:22
+msgid "Concise and clear task title"
+msgstr "Concise and clear task title"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:26
+msgid "Detailed description of your requirements, goals and expectations..."
+msgstr "Detailed description of your requirements, goals and expectations..."
+
+#: app/web/templates/advertiser/ad_tasks/create.html:29
+msgid "Budget Amount"
+msgstr "Budget Amount"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:32
+msgid "Minimum budget 100 yuan"
+msgstr "Minimum budget 100 yuan"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:51
+msgid "Content Requirements"
+msgstr "Content Requirements"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:56
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:516
+msgid "Target Audience"
+msgstr "Target Audience"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:57
+msgid "For example: 18-25 year old women, tech enthusiasts, etc."
+msgstr "For example: 18-25 year old women, tech enthusiasts, etc."
+
+#: app/web/templates/advertiser/ad_tasks/create.html:60
+msgid "Platform Requirements"
+msgstr "Platform Requirements"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:61
+msgid "For example: TikTok, Xiaohongshu, Bilibili, etc."
+msgstr "For example: TikTok, Xiaohongshu, Bilibili, etc."
+
+#: app/web/templates/advertiser/ad_tasks/create.html:68
+#: app/web/templates/advertiser/ad_tasks/create.html:79
+msgid "Please select"
+msgstr "Please select"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:69
+#: app/web/templates/collaborator/ad_opportunities/list.html:34
+#: app/web/templates/collaborator/profile/edit.html:99
+msgid "Video"
+msgstr "Video"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:70
+#: app/web/templates/advertiser/collaborator_search/list.html:31
+msgid "Image and Text"
+msgstr "Image and Text"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:71
+#: app/web/templates/advertiser/collaborator_search/list.html:35
+#: app/web/templates/collaborator/ad_opportunities/list.html:35
+#: app/web/templates/collaborator/profile/edit.html:101
+msgid "Audio"
+msgstr "Audio"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:72
+#: app/web/templates/advertiser/collaborator_search/list.html:33
+#: app/web/templates/collaborator/ad_opportunities/list.html:33
+msgid "Live Stream"
+msgstr "Live Stream"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:73
+#: app/web/templates/advertiser/collaborator_search/list.html:36
+#: app/web/templates/collaborator/ad_opportunities/list.html:36
+#: app/web/templates/collaborator/profile/edit.html:102
+msgid "Q&A"
+msgstr "Q&A"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:80
+#: app/web/templates/collaborator/ad_opportunities/list.html:62
+#: app/web/templates/collaborator/profile/edit.html:125
+msgid "Fashion"
+msgstr "Fashion"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:81
+msgid "Funny"
+msgstr "Funny"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:82
+#: app/web/templates/collaborator/ad_opportunities/list.html:64
+#: app/web/templates/collaborator/profile/edit.html:108
+msgid "Inspirational"
+msgstr "Inspirational"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:83
+#: app/web/templates/collaborator/ad_opportunities/list.html:60
+#: app/web/templates/collaborator/profile/edit.html:109
+msgid "Literary"
+msgstr "Literary"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:84
+#: app/web/templates/collaborator/profile/edit.html:112
+msgid "Professional"
+msgstr "Professional"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:85
+msgid "Daily"
+msgstr "Daily"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:86
+#, fuzzy
+msgid "Creative"
+msgstr "Active"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:87
+msgid "Comprehensive"
+msgstr "Comprehensive"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:88
+msgid "Other"
+msgstr ""
+
+#: app/web/templates/advertiser/ad_tasks/create.html:93
+msgid "Detailed Requirements"
+msgstr "Detailed Requirements"
+
+#: app/web/templates/advertiser/ad_tasks/create.html:94
+msgid ""
+"Please describe your specific requirements for collaborators, evaluation "
+"criteria, etc."
+msgstr ""
+"Please describe your specific requirements for collaborators, evaluation "
+"criteria, etc."
+
+#: app/web/templates/advertiser/ad_tasks/create.html:104
+msgid "Publish Now"
+msgstr "Publish Now"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:31
+#: app/web/templates/advertiser/collaborator_search/detail.html:89
+#: app/web/templates/advertiser/profile/basic.html:76
+#: app/web/templates/advertiser/profile/basic.html:82
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:31
+#: app/web/templates/collaborator/profile/basic.html:101
+#: app/web/templates/collaborator/profile/basic.html:107
+msgid "Unknown"
+msgstr "Unknown"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:57
+msgid "Mark as Complete"
+msgstr "Mark as Complete"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:67
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:65
+msgid "No ongoing projects"
+msgstr "No ongoing projects"
+
+#: app/web/templates/advertiser/ad_tasks/ongoing.html:68
+msgid "You have no ongoing projects at the moment."
+msgstr "You have no ongoing projects at the moment."
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:27
+#: app/web/templates/advertiser/home/overview.html:112
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:452
+msgid "Published"
+msgstr "Published"
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:55
+msgid "Cancel Task"
+msgstr "Cancel Task"
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:65
+msgid "No pending tasks"
+msgstr "No pending tasks"
+
+#: app/web/templates/advertiser/ad_tasks/pending.html:66
+msgid ""
+"You currently have no published ad tasks. You can create and publish new "
+"tasks to attract collaborators to participate in your advertising "
+"campaigns."
+msgstr ""
+"You currently have no published ad tasks. You can create and publish new "
+"tasks to attract collaborators to participate in your advertising "
+"campaigns."
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:26
+#: app/web/templates/collaborator/collaboration_requests/base.html:26
+msgid "Sent"
+msgstr "Sent"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:31
+#: app/web/templates/collaborator/collaboration_requests/base.html:31
+msgid "Received"
+msgstr "Received"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:68
+#, fuzzy
+msgid "Collaboration Request Details"
+msgstr "Collaboration Requests"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:68
+#, fuzzy
+msgid "Collaboration Invitation Details"
+msgstr "Collaborator List"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:69
+#, fuzzy
+msgid "Loading details..."
+msgstr "View Details"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:91
+msgid "My Reply"
+msgstr ""
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:91
+#, fuzzy
+msgid "Collaborator Reply"
+msgstr "Collaborator List"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:112
+#, fuzzy
+msgid "Send Time"
+msgstr "Time"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:127
+#, fuzzy
+msgid "Ad Task"
+msgstr "Ad Tasks"
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:139
+msgid "Request Content"
+msgstr ""
+
+#: app/web/templates/advertiser/collaboration_requests/base.html:139
+#, fuzzy
+msgid "Invitation Content"
+msgstr "Administrator Account"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:8
+#: app/web/templates/advertiser/collaboration_requests/received.html:29
+#: app/web/templates/collaborator/collaboration_requests/received.html:8
+#: app/web/templates/collaborator/collaboration_requests/received.html:29
+msgid "Pending"
+msgstr "Pending"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:44
+#: app/web/templates/advertiser/collaboration_requests/received.html:105
+#: app/web/templates/advertiser/collaboration_requests/received.html:160
+#: app/web/templates/advertiser/collaboration_requests/sent.html:39
+#: app/web/templates/advertiser/collaboration_requests/sent.html:97
+#: app/web/templates/advertiser/collaboration_requests/sent.html:152
+#: app/web/templates/advertiser/collaboration_requests/sent.html:207
+#: app/web/templates/collaborator/collaboration_requests/received.html:44
+#: app/web/templates/collaborator/collaboration_requests/received.html:105
+#: app/web/templates/collaborator/collaboration_requests/received.html:160
+#: app/web/templates/collaborator/collaboration_requests/sent.html:39
+#: app/web/templates/collaborator/collaboration_requests/sent.html:97
+#: app/web/templates/collaborator/collaboration_requests/sent.html:152
+#: app/web/templates/collaborator/collaboration_requests/sent.html:207
+msgid "View"
+msgstr "View"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:47
+#: app/web/templates/collaborator/collaboration_requests/received.html:47
+msgid "Accept"
+msgstr "Accept"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:50
+#: app/web/templates/collaborator/collaboration_requests/received.html:50
+msgid "Reject"
+msgstr "Reject"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:60
+#: app/web/templates/collaborator/collaboration_requests/received.html:60
+#: app/web/templates/collaborator/collaboration_requests/sent.html:52
+msgid "No pending requests"
+msgstr "No pending requests"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:61
+msgid "You currently have no collaboration requests to process"
+msgstr "You currently have no collaboration requests to process"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:68
+#: app/web/templates/advertiser/collaboration_requests/received.html:85
+#: app/web/templates/advertiser/collaboration_requests/sent.html:60
+#: app/web/templates/advertiser/collaboration_requests/sent.html:77
+#: app/web/templates/collaborator/collaboration_requests/received.html:68
+#: app/web/templates/collaborator/collaboration_requests/received.html:85
+#: app/web/templates/collaborator/collaboration_requests/sent.html:60
+#: app/web/templates/collaborator/collaboration_requests/sent.html:77
+msgid "Accepted"
+msgstr "Accepted"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:115
+#: app/web/templates/advertiser/collaboration_requests/sent.html:107
+#: app/web/templates/collaborator/collaboration_requests/received.html:115
+#: app/web/templates/collaborator/collaboration_requests/sent.html:107
+msgid "No accepted requests"
+msgstr "No accepted requests"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:116
+msgid "You have not accepted any collaboration requests yet"
+msgstr "You have not accepted any collaboration requests yet"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:123
+#: app/web/templates/advertiser/collaboration_requests/received.html:140
+#: app/web/templates/advertiser/collaboration_requests/sent.html:115
+#: app/web/templates/advertiser/collaboration_requests/sent.html:132
+#: app/web/templates/collaborator/collaboration_requests/received.html:123
+#: app/web/templates/collaborator/collaboration_requests/received.html:140
+#: app/web/templates/collaborator/collaboration_requests/sent.html:115
+#: app/web/templates/collaborator/collaboration_requests/sent.html:132
+msgid "Rejected"
+msgstr "Rejected"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:170
+#: app/web/templates/advertiser/collaboration_requests/sent.html:162
+#: app/web/templates/collaborator/collaboration_requests/received.html:170
+#: app/web/templates/collaborator/collaboration_requests/sent.html:162
+msgid "No rejected requests"
+msgstr "No rejected requests"
+
+#: app/web/templates/advertiser/collaboration_requests/received.html:171
+msgid "You have not rejected any collaboration requests yet"
+msgstr "You have not rejected any collaboration requests yet"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:7
+#: app/web/templates/advertiser/collaboration_requests/sent.html:24
+msgid "Awaiting Response"
+msgstr "Awaiting Response"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:52
+msgid "No pending responses"
+msgstr "No pending responses"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:53
+msgid ""
+"You currently have no invitations awaiting collaborator response, you can"
+" send new invitations to start collaboration"
+msgstr ""
+"You currently have no invitations awaiting collaborator response, you can"
+" send new invitations to start collaboration"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:108
+msgid ""
+"Your invitations have not been accepted by collaborators yet, please wait"
+" patiently for their response"
+msgstr ""
+"Your invitations have not been accepted by collaborators yet, please wait"
+" patiently for their response"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:163
+msgid "No collaborators have rejected your invitations, which is a good thing"
+msgstr "No collaborators have rejected your invitations, which is a good thing"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:217
+msgid "No cancelled requests"
+msgstr "No cancelled requests"
+
+#: app/web/templates/advertiser/collaboration_requests/sent.html:218
+msgid "You have not cancelled any collaboration invitations"
+msgstr "You have not cancelled any collaboration invitations"
+
+#: app/web/templates/advertiser/collaborator_search/base.html:3
+#: app/web/templates/advertiser/collaborator_search/base.html:11
+#: app/web/templates/advertiser/collaborator_search/favorites.html:74
+#: app/web/templates/advertiser/collaborator_search/history.html:76
+#: app/web/templates/advertiser/messages/followers.html:68
+#: app/web/templates/advertiser/messages/following.html:67
+#: app/web/templates/advertiser/messages/following.html:115
+msgid "Find Collaborators"
+msgstr "Find Collaborators"
+
+#: app/web/templates/advertiser/collaborator_search/base.html:22
+#: app/web/templates/advertiser/home/overview.html:84
+msgid "Favorite Collaborators"
+msgstr "Favorite Collaborators"
+
+#: app/web/templates/advertiser/collaborator_search/base.html:27
+#: app/web/templates/collaborator/ad_opportunities/base.html:28
+msgid "Browse History"
+msgstr "Browse History"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:6
+#, fuzzy
+msgid "Collaborator Details"
+msgstr "Collaborator List"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:12
+#, fuzzy
+msgid "Back to Collaborator List"
+msgstr "Collaborator List"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:20
+#: app/web/templates/collaborator/profile/basic.html:14
+#: app/web/templates/collaborator/profile/basic.html:16
+#: app/web/templates/collaborator/profile/edit.html:19
+#: app/web/templates/collaborator/profile/edit.html:21
+#: app/web/templates/collaborator/profile/edit.html:24
+msgid "Avatar"
+msgstr "Avatar"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:24
+#: app/web/templates/collaborator/profile/basic.html:21
+msgid "Default Avatar"
+msgstr "Default Avatar"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:34
+#: app/web/templates/collaborator/profile/basic.html:35
+msgid "Main Platform"
+msgstr "Main Platform"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:35
+#: app/web/templates/advertiser/collaborator_search/detail.html:57
+#: app/web/templates/advertiser/collaborator_search/detail.html:63
+#: app/web/templates/advertiser/collaborator_search/detail.html:69
+#: app/web/templates/advertiser/profile/basic.html:28
+#: app/web/templates/advertiser/profile/basic.html:50
+msgid "Not set"
+msgstr "Not set"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:50
+#: app/web/templates/collaborator/profile/edit.html:92
+msgid "Content Features"
+msgstr "Content Features"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:82
+#: app/web/templates/advertiser/profile/basic.html:69
+#: app/web/templates/collaborator/profile/basic.html:94
+msgid "Account Information"
+msgstr "Account Information"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:88
+#: app/web/templates/advertiser/profile/basic.html:75
+#: app/web/templates/collaborator/profile/basic.html:100
+msgid "Account Created Date"
+msgstr "Account Created Date"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:94
+#: app/web/templates/advertiser/messages/followers.html:45
+#: app/web/templates/advertiser/messages/following.html:45
+#: app/web/templates/advertiser/profile/basic.html:105
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:588
+#: app/web/templates/collaborator/messages/followers.html:44
+#: app/web/templates/collaborator/messages/following.html:44
+#: app/web/templates/collaborator/profile/basic.html:146
+msgid "Historical Collaborations"
+msgstr "Historical Collaborations"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:108
+#: app/web/templates/collaborator/profile/basic.html:120
+msgid "Content Interaction Data"
+msgstr "Content Interaction Data"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:114
+#, fuzzy
+msgid "Likes Count"
+msgstr "Likes"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:118
+#, fuzzy
+msgid "Favorites Count"
+msgstr "Favorite Collaborators"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:122
+#, fuzzy
+msgid "Shares Count"
+msgstr "Shares"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:126
+#, fuzzy
+msgid "Comments Count"
+msgstr "Content"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:130
+#, fuzzy
+msgid "Clicks Count"
+msgstr "One-click Communication"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:139
+#: app/web/templates/advertiser/collaborator_search/favorites.html:60
+#: app/web/templates/advertiser/collaborator_search/history.html:65
+#: app/web/templates/advertiser/collaborator_search/list.html:123
+msgid "Invite Collaboration"
+msgstr "Invite Collaboration"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:142
+#: app/web/templates/advertiser/messages/followers.html:56
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:264
+#: app/web/templates/collaborator/messages/followers.html:55
+msgid "Following"
+msgstr "Following"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:142
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:264
+#, fuzzy
+msgid "Follow"
+msgstr "followers"
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:145
+msgid "Favorited"
+msgstr ""
+
+#: app/web/templates/advertiser/collaborator_search/detail.html:145
+msgid "Favorite"
+msgstr ""
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:7
+msgid "My Favorite Collaborators"
+msgstr "My Favorite Collaborators"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:10
+#: app/web/templates/advertiser/collaborator_search/history.html:10
+msgid "Search More Collaborators"
+msgstr "Search More Collaborators"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:28
+#: app/web/templates/advertiser/collaborator_search/history.html:28
+#: app/web/templates/advertiser/collaborator_search/list.html:91
+msgid "Platform not set"
+msgstr "Platform not set"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:29
+#: app/web/templates/advertiser/collaborator_search/history.html:29
+#: app/web/templates/advertiser/collaborator_search/list.html:92
+#: app/web/templates/advertiser/messages/followers.html:45
+#: app/web/templates/advertiser/messages/following.html:45
+#: app/web/templates/collaborator/home/overview.html:106
+msgid "Followers"
+msgstr "Followers"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:36
+#: app/web/templates/advertiser/collaborator_search/history.html:36
+#: app/web/templates/advertiser/collaborator_search/list.html:99
+#: app/web/templates/collaborator/home/overview.html:112
+#: app/web/templates/collaborator/profile/basic.html:126
+msgid "Likes"
+msgstr "Likes"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:40
+#: app/web/templates/advertiser/collaborator_search/history.html:40
+#: app/web/templates/advertiser/collaborator_search/list.html:103
+#: app/web/templates/collaborator/home/overview.html:124
+#: app/web/templates/collaborator/profile/basic.html:138
+msgid "Comments"
+msgstr "Comments"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:44
+#: app/web/templates/advertiser/collaborator_search/history.html:44
+#: app/web/templates/advertiser/collaborator_search/list.html:107
+#: app/web/templates/collaborator/home/overview.html:118
+#: app/web/templates/collaborator/profile/basic.html:134
+msgid "Shares"
+msgstr "Shares"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:71
+msgid "You have not favorited any collaborators yet"
+msgstr "You have not favorited any collaborators yet"
+
+#: app/web/templates/advertiser/collaborator_search/favorites.html:72
+msgid ""
+"You can find and favorite collaborators you are interested in from the "
+"collaborator list"
+msgstr ""
+"You can find and favorite collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:7
+msgid "Recently Viewed Collaborators"
+msgstr "Recently Viewed Collaborators"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:60
+msgid "Viewed at"
+msgstr "Viewed at"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:73
+msgid "You have not viewed any collaborators yet"
+msgstr "You have not viewed any collaborators yet"
+
+#: app/web/templates/advertiser/collaborator_search/history.html:74
+msgid ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+msgstr ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:13
+msgid "Search Collaborators"
+msgstr "Search Collaborators"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:18
+#: app/web/templates/collaborator/ad_opportunities/list.html:18
+msgid "All Platforms"
+msgstr "All Platforms"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:30
+#: app/web/templates/collaborator/ad_opportunities/list.html:30
+msgid "All Formats"
+msgstr "All Formats"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:32
+#: app/web/templates/collaborator/ad_opportunities/list.html:32
+msgid "Short Video"
+msgstr "Short Video"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:34
+msgid "Long Video"
+msgstr "Long Video"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:42
+#: app/web/templates/collaborator/ad_opportunities/list.html:42
+msgid "All Domains"
+msgstr "All Domains"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:52
+msgid "Minimum Followers"
+msgstr "Minimum Followers"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:53
+msgid "e.g.: 10000"
+msgstr "e.g.: 10000"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:58
+#: app/web/templates/collaborator/ad_opportunities/list.html:58
+msgid "All Styles"
+msgstr "All Styles"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:68
+msgid "Keyword"
+msgstr "Keyword"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:69
+msgid "Search username or content features"
+msgstr "Search username or content features"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:72
+#: app/web/templates/collaborator/ad_opportunities/list.html:72
+msgid "Reset"
+msgstr "Reset"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:134
+msgid "No suitable collaborators found"
+msgstr "No suitable collaborators found"
+
+#: app/web/templates/advertiser/collaborator_search/list.html:135
+msgid ""
+"Adjust search criteria or try again later, we are constantly expanding "
+"our collaborator database"
+msgstr ""
+"Adjust search criteria or try again later, we are constantly expanding "
+"our collaborator database"
+
+#: app/web/templates/advertiser/home/base.html:17
+#: app/web/templates/collaborator/home/base.html:18
+msgid "Data Overview"
+msgstr "Data Overview"
+
+#: app/web/templates/advertiser/home/base.html:22
+msgid "Recommended Collaborators"
+msgstr "Recommended Collaborators"
+
+#: app/web/templates/advertiser/home/base.html:27
+#: app/web/templates/collaborator/home/base.html:28
+msgid "Platform Notifications"
+msgstr "Platform Notifications"
+
+#: app/web/templates/advertiser/home/notifications.html:12
+#: app/web/templates/collaborator/home/notifications.html:12
+msgid "System Notifications"
+msgstr "System Notifications"
+
+#: app/web/templates/advertiser/home/notifications.html:43
+#: app/web/templates/advertiser/home/notifications.html:75
+#: app/web/templates/collaborator/home/notifications.html:43
+#: app/web/templates/collaborator/home/notifications.html:75
+msgid "Mark as Read"
+msgstr "Mark as Read"
+
+#: app/web/templates/advertiser/home/notifications.html:53
+msgid "No system notifications"
+msgstr "No system notifications"
+
+#: app/web/templates/advertiser/home/notifications.html:54
+msgid "We will notify you here when there are important system messages"
+msgstr "We will notify you here when there are important system messages"
+
+#: app/web/templates/advertiser/home/notifications.html:67
+#: app/web/templates/collaborator/home/notifications.html:67
+msgid "Notification Details"
+msgstr "Notification Details"
+
+#: app/web/templates/advertiser/home/overview.html:20
+msgid "Total Tasks"
+msgstr "Total Tasks"
+
+#: app/web/templates/advertiser/home/overview.html:24
+msgid "Active Tasks"
+msgstr "Active Tasks"
+
+#: app/web/templates/advertiser/home/overview.html:28
+msgid "Completed Tasks"
+msgstr "Completed Tasks"
+
+#: app/web/templates/advertiser/home/overview.html:41
+#: app/web/templates/collaborator/home/overview.html:69
+msgid "Collaboration Applications"
+msgstr "Collaboration Applications"
+
+#: app/web/templates/advertiser/home/overview.html:48
+msgid "Received Applications"
+msgstr "Received Applications"
+
+#: app/web/templates/advertiser/home/overview.html:52
+msgid "Sent Invitations"
+msgstr "Sent Invitations"
+
+#: app/web/templates/advertiser/home/overview.html:56
+msgid "Pending Requests"
+msgstr "Pending Requests"
+
+#: app/web/templates/advertiser/home/overview.html:69
+msgid "Interaction Data"
+msgstr "Interaction Data"
+
+#: app/web/templates/advertiser/home/overview.html:76
+msgid "Task Views"
+msgstr "Task Views"
+
+#: app/web/templates/advertiser/home/overview.html:80
+msgid "Followed Collaborators"
+msgstr "Followed Collaborators"
+
+#: app/web/templates/advertiser/home/overview.html:106
+msgid "Draft"
+msgstr "Draft"
+
+#: app/web/templates/advertiser/home/overview.html:118
+msgid "In Progress"
+msgstr "In Progress"
+
+#: app/web/templates/advertiser/home/overview.html:135
+#: app/web/templates/collaborator/home/overview.html:135
+msgid "Message Activity"
+msgstr "Message Activity"
+
+#: app/web/templates/advertiser/home/overview.html:143
+msgid "Messages Sent"
+msgstr "Messages Sent"
+
+#: app/web/templates/advertiser/home/overview.html:149
+msgid "Messages Received"
+msgstr "Messages Received"
+
+#: app/web/templates/advertiser/home/overview.html:155
+#: app/web/templates/collaborator/home/overview.html:155
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#: app/web/templates/advertiser/home/overview.html:161
+#: app/web/templates/collaborator/home/overview.html:161
+msgid "Response Rate"
+msgstr "Response Rate"
+
+#: app/web/templates/advertiser/home/recommended.html:17
+#: app/web/templates/collaborator/home/recommended.html:17
+msgid "Recommended for You"
+msgstr "Recommended for You"
+
+#: app/web/templates/advertiser/home/recommended.html:32
+msgid "followers"
+msgstr "followers"
+
+#: app/web/templates/advertiser/home/recommended.html:39
+msgid "General Domain"
+msgstr "General Domain"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "Diverse Style"
+msgstr "Diverse Style"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "creator"
+msgstr "creator"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "active on"
+msgstr "active on"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "Multiple Platforms"
+msgstr "Multiple Platforms"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "completed"
+msgstr "completed"
+
+#: app/web/templates/advertiser/home/recommended.html:42
+msgid "collaborations"
+msgstr "collaborations"
+
+#: app/web/templates/advertiser/home/recommended.html:51
+#: app/web/templates/advertiser/home/recommended.html:101
+msgid "Send Invitation"
+msgstr "Send Invitation"
+
+#: app/web/templates/advertiser/home/recommended.html:66
+#, fuzzy
+msgid "No suitable recommended collaborators"
+msgstr "Recommended Collaborators"
+
+#: app/web/templates/advertiser/home/recommended.html:67
+msgid ""
+"Please try creating more ad tasks or modifying your preferences, we will "
+"provide more accurate recommendations"
+msgstr ""
+
+#: app/web/templates/advertiser/home/recommended.html:78
+#, fuzzy
+msgid "Send Collaboration Invitation"
+msgstr "Collaborator List"
+
+#: app/web/templates/advertiser/home/recommended.html:86
+#, fuzzy
+msgid "Select Ad Task"
+msgstr "Create Ad Task"
+
+#: app/web/templates/advertiser/home/recommended.html:88
+#, fuzzy
+msgid "Please select an ad task for collaboration"
+msgstr "My Collaborations"
+
+#: app/web/templates/advertiser/home/recommended.html:94
+#, fuzzy
+msgid "Invitation Description"
+msgstr "No description"
+
+#: app/web/templates/advertiser/home/recommended.html:95
+msgid "Please briefly describe your collaboration intentions and requirements..."
+msgstr ""
+
+#: app/web/templates/advertiser/messages/base.html:20
+#: app/web/templates/collaborator/messages/base.html:21
+msgid "My Following"
+msgstr "My Following"
+
+#: app/web/templates/advertiser/messages/base.html:25
+#: app/web/templates/collaborator/messages/base.html:26
+msgid "My Followers"
+msgstr "My Followers"
+
+#: app/web/templates/advertiser/messages/base.html:30
+#: app/web/templates/collaborator/messages/base.html:31
+msgid "Messages"
+msgstr "Messages"
+
+#: app/web/templates/advertiser/messages/followers.html:13
+#: app/web/templates/collaborator/messages/followers.html:12
+#, fuzzy
+msgid "My Followers List"
+msgstr "My Followers"
+
+#: app/web/templates/advertiser/messages/followers.html:42
+#: app/web/templates/advertiser/messages/following.html:42
+#, fuzzy
+msgid "Statistics"
+msgstr "Financial Statistics"
+
+#: app/web/templates/advertiser/messages/followers.html:52
+#: app/web/templates/advertiser/messages/following.html:52
+#: app/web/templates/collaborator/messages/followers.html:51
+#: app/web/templates/collaborator/messages/following.html:51
+#, fuzzy
+msgid "View Profile"
+msgstr "Profile"
+
+#: app/web/templates/advertiser/messages/followers.html:56
+#: app/web/templates/collaborator/messages/followers.html:55
+#, fuzzy
+msgid "Follow Back"
+msgstr "followers"
+
+#: app/web/templates/advertiser/messages/followers.html:65
+msgid "No collaborators are following you yet"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/followers.html:66
+msgid ""
+"As you publish more quality ad tasks and establish more collaborations, "
+"more collaborators will follow your account"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/following.html:13
+#: app/web/templates/collaborator/messages/following.html:12
+#, fuzzy
+msgid "My Following List"
+msgstr "My Following"
+
+#: app/web/templates/advertiser/messages/following.html:55
+#: app/web/templates/collaborator/messages/following.html:54
+#, fuzzy
+msgid "Unfollow"
+msgstr "followers"
+
+#: app/web/templates/advertiser/messages/following.html:64
+#, fuzzy
+msgid "You have not followed any collaborators yet"
+msgstr "You have not viewed any collaborators yet"
+
+#: app/web/templates/advertiser/messages/following.html:65
+#, fuzzy
+msgid ""
+"You can browse the collaborator list to find and follow collaborators you"
+" are interested in to establish long-term cooperation"
+msgstr ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/advertiser/messages/inbox.html:27
+#, fuzzy
+msgid "No recent messages"
+msgstr "Unread Messages"
+
+#: app/web/templates/advertiser/messages/inbox.html:43
+#, fuzzy
+msgid "No friends yet, please follow collaborators you are interested in first"
+msgstr ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/advertiser/messages/inbox.html:60
+#: app/web/templates/collaborator/messages/inbox.html:53
+msgid "Online"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/inbox.html:70
+#: app/web/templates/collaborator/messages/inbox.html:63
+msgid "Read"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/inbox.html:74
+#: app/web/templates/collaborator/messages/inbox.html:67
+msgid "No chat history yet, send a message to start the conversation"
+msgstr ""
+
+#: app/web/templates/advertiser/messages/inbox.html:83
+#: app/web/templates/collaborator/messages/inbox.html:76
+#, fuzzy
+msgid "Type a message..."
+msgstr "Unread Messages"
+
+#: app/web/templates/advertiser/messages/inbox.html:95
+#: app/web/templates/collaborator/messages/inbox.html:88
+msgid "Select a contact to start chatting"
+msgstr ""
+
+#: app/web/templates/advertiser/profile/base.html:17
+#: app/web/templates/advertiser/profile/basic.html:6
+#: app/web/templates/collaborator/profile/base.html:18
+#: app/web/templates/collaborator/profile/basic.html:6
+msgid "Basic Profile"
+msgstr "Basic Profile"
+
+#: app/web/templates/advertiser/profile/base.html:22
+#: app/web/templates/collaborator/profile/base.html:23
+msgid "Edit Information"
+msgstr "Edit Information"
+
+#: app/web/templates/advertiser/profile/base.html:27
+msgid "Asset Management"
+msgstr "Asset Management"
+
+#: app/web/templates/advertiser/profile/basic.html:31
+msgid "Account Name"
+msgstr "Account Name"
+
+#: app/web/templates/advertiser/profile/basic.html:43
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:215
+msgid "Contact Information"
+msgstr "Contact Information"
+
+#: app/web/templates/advertiser/profile/basic.html:55
+#: app/web/templates/collaborator/profile/edit.html:61
+msgid "Email Address"
+msgstr "Email Address"
+
+#: app/web/templates/advertiser/profile/basic.html:81
+#: app/web/templates/collaborator/profile/basic.html:106
+msgid "Last Login Date"
+msgstr "Last Login Date"
+
+#: app/web/templates/advertiser/profile/basic.html:95
+msgid "Collaboration Data"
+msgstr "Collaboration Data"
+
+#: app/web/templates/advertiser/profile/basic.html:101
+#: app/web/templates/advertiser/profile/edit.html:83
+#: app/web/templates/advertiser/profile/finance.html:10
+#: app/web/templates/collaborator/profile/finance.html:10
+msgid "Account Balance"
+msgstr "Account Balance"
+
+#: app/web/templates/advertiser/profile/basic.html:117
+#: app/web/templates/collaborator/profile/basic.html:154
+msgid "Logout"
+msgstr "Logout"
+
+#: app/web/templates/advertiser/profile/edit.html:8
+msgid "Company Information Edit"
+msgstr "Company Information Edit"
+
+#: app/web/templates/advertiser/profile/edit.html:10
+#: app/web/templates/collaborator/profile/edit.html:10
+msgid "Last Updated"
+msgstr "Last Updated"
+
+#: app/web/templates/advertiser/profile/edit.html:27
+msgid "Company Logo"
+msgstr "Company Logo"
+
+#: app/web/templates/advertiser/profile/edit.html:31
+msgid "Change Logo"
+msgstr "Change Logo"
+
+#: app/web/templates/advertiser/profile/edit.html:36
+#: app/web/templates/collaborator/profile/edit.html:38
+msgid "Supports JPG, PNG formats"
+msgstr "Supports JPG, PNG formats"
+
+#: app/web/templates/advertiser/profile/edit.html:38
+#: app/web/templates/collaborator/profile/edit.html:40
+msgid "Image selected, will take effect after saving"
+msgstr "Image selected, will take effect after saving"
+
+#: app/web/templates/advertiser/profile/edit.html:44
+#: app/web/templates/collaborator/profile/edit.html:46
+msgid "Username cannot be modified"
+msgstr "Username cannot be modified"
+
+#: app/web/templates/advertiser/profile/edit.html:54
+msgid "Company Basic Information"
+msgstr "Company Basic Information"
+
+#: app/web/templates/advertiser/profile/edit.html:79
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:224
+#: app/web/templates/index/register.html:69
+msgid "Phone"
+msgstr "Phone"
+
+#: app/web/templates/advertiser/profile/edit.html:85
+msgid "Account balance cannot be directly modified"
+msgstr "Account balance cannot be directly modified"
+
+#: app/web/templates/advertiser/profile/edit.html:106
+#: app/web/templates/collaborator/profile/edit.html:147
+msgid "Security Settings"
+msgstr "Security Settings"
+
+#: app/web/templates/advertiser/profile/edit.html:114
+#: app/web/templates/collaborator/profile/edit.html:155
+msgid "Account Security Options"
+msgstr "Account Security Options"
+
+#: app/web/templates/advertiser/profile/edit.html:120
+#: app/web/templates/collaborator/profile/edit.html:161
+msgid "Current Password"
+msgstr "Current Password"
+
+#: app/web/templates/advertiser/profile/edit.html:121
+#: app/web/templates/collaborator/profile/edit.html:162
+msgid "Enter current password"
+msgstr "Enter current password"
+
+#: app/web/templates/advertiser/profile/edit.html:124
+#: app/web/templates/collaborator/profile/edit.html:165
+msgid "New Password"
+msgstr "New Password"
+
+#: app/web/templates/advertiser/profile/edit.html:125
+#: app/web/templates/collaborator/profile/edit.html:166
+msgid "Enter new password"
+msgstr "Enter new password"
+
+#: app/web/templates/advertiser/profile/edit.html:128
+#: app/web/templates/collaborator/profile/edit.html:169
+msgid "Confirm New Password"
+msgstr "Confirm New Password"
+
+#: app/web/templates/advertiser/profile/edit.html:129
+#: app/web/templates/collaborator/profile/edit.html:170
+msgid "Enter new password again"
+msgstr "Enter new password again"
+
+#: app/web/templates/advertiser/profile/edit.html:134
+#: app/web/templates/collaborator/profile/edit.html:175
+msgid "Confirm Changes"
+msgstr "Confirm Changes"
+
+#: app/web/templates/advertiser/profile/edit.html:143
+#: app/web/templates/collaborator/profile/edit.html:184
+msgid "Change Password"
+msgstr "Change Password"
+
+#: app/web/templates/advertiser/profile/edit.html:144
+msgid "Regularly updating your password can improve account security"
+msgstr "Regularly updating your password can improve account security"
+
+#: app/web/templates/advertiser/profile/edit.html:147
+msgid "Modify"
+msgstr "Modify"
+
+#: app/web/templates/advertiser/profile/finance.html:18
+#: app/web/templates/collaborator/profile/finance.html:18
+msgid "Available Balance"
+msgstr "Available Balance"
+
+#: app/web/templates/advertiser/profile/finance.html:22
+msgid "Last Recharge Time"
+msgstr "Last Recharge Time"
+
+#: app/web/templates/advertiser/profile/finance.html:22
+#: app/web/templates/advertiser/profile/finance.html:94
+msgid "No balance records"
+msgstr "No balance records"
+
+#: app/web/templates/advertiser/profile/finance.html:27
+msgid "Recharge Now"
+msgstr "Recharge Now"
+
+#: app/web/templates/advertiser/profile/finance.html:30
+#: app/web/templates/advertiser/profile/finance.html:160
+#: app/web/templates/collaborator/profile/finance.html:27
+#: app/web/templates/collaborator/profile/finance.html:109
+msgid "Apply for Withdrawal"
+msgstr "Apply for Withdrawal"
+
+#: app/web/templates/advertiser/profile/finance.html:41
+#: app/web/templates/collaborator/profile/finance.html:38
+msgid "Financial Statistics"
+msgstr "Financial Statistics"
+
+#: app/web/templates/advertiser/profile/finance.html:47
+msgid "Total Expenditure"
+msgstr "Total Expenditure"
+
+#: app/web/templates/advertiser/profile/finance.html:47
+#: app/web/templates/advertiser/profile/finance.html:55
+msgid "Yuan"
+msgstr "Yuan"
+
+#: app/web/templates/advertiser/profile/finance.html:51
+#: app/web/templates/collaborator/profile/finance.html:48
+msgid "Collaboration Count"
+msgstr "Collaboration Count"
+
+#: app/web/templates/advertiser/profile/finance.html:55
+msgid "Average Ad Budget"
+msgstr "Average Ad Budget"
+
+#: app/web/templates/advertiser/profile/finance.html:68
+#: app/web/templates/collaborator/profile/finance.html:65
+msgid "Balance Records"
+msgstr "Balance Records"
+
+#: app/web/templates/advertiser/profile/finance.html:76
+#: app/web/templates/collaborator/profile/finance.html:73
+msgid "Time"
+msgstr "Time"
+
+#: app/web/templates/advertiser/profile/finance.html:89
+#: app/web/templates/collaborator/profile/finance.html:86
+msgid "Success"
+msgstr "Success"
+
+#: app/web/templates/advertiser/profile/finance.html:112
+msgid "Account Recharge"
+msgstr "Account Recharge"
+
+#: app/web/templates/advertiser/profile/finance.html:118
+msgid "Recharge Amount"
+msgstr "Recharge Amount"
+
+#: app/web/templates/advertiser/profile/finance.html:125
+msgid "Payment Method"
+msgstr "Payment Method"
+
+#: app/web/templates/advertiser/profile/finance.html:129
+#: app/web/templates/advertiser/profile/finance.html:182
+#: app/web/templates/collaborator/profile/finance.html:131
+msgid "Alipay"
+msgstr "Alipay"
+
+#: app/web/templates/advertiser/profile/finance.html:135
+#: app/web/templates/advertiser/profile/finance.html:188
+#: app/web/templates/collaborator/profile/finance.html:137
+msgid "WeChat Pay"
+msgstr "WeChat Pay"
+
+#: app/web/templates/advertiser/profile/finance.html:141
+#: app/web/templates/advertiser/profile/finance.html:194
+#: app/web/templates/collaborator/profile/finance.html:143
+msgid "Bank Card"
+msgstr "Bank Card"
+
+#: app/web/templates/advertiser/profile/finance.html:148
+msgid "Confirm Recharge"
+msgstr "Confirm Recharge"
+
+#: app/web/templates/advertiser/profile/finance.html:166
+#: app/web/templates/collaborator/profile/finance.html:115
+msgid "Withdrawal Amount"
+msgstr "Withdrawal Amount"
+
+#: app/web/templates/advertiser/profile/finance.html:171
+msgid "Current withdrawable amount"
+msgstr "Current withdrawable amount"
+
+#: app/web/templates/advertiser/profile/finance.html:174
+#: app/web/templates/collaborator/profile/finance.html:123
+msgid "Receiving Account"
+msgstr "Receiving Account"
+
+#: app/web/templates/advertiser/profile/finance.html:178
+#: app/web/templates/collaborator/profile/finance.html:127
+msgid "Withdrawal Method"
+msgstr "Withdrawal Method"
+
+#: app/web/templates/advertiser/profile/finance.html:201
+#: app/web/templates/collaborator/profile/finance.html:150
+msgid "Confirm Withdrawal"
+msgstr "Confirm Withdrawal"
+
+#: app/web/templates/collaborator/base.html:24
+#: app/web/templates/collaborator/my_collaborations/base.html:3
+#: app/web/templates/collaborator/my_collaborations/base.html:12
+msgid "My Collaborations"
+msgstr "My Collaborations"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:145
+#, fuzzy
+msgid "Back to Previous Page"
+msgstr "Back to Home"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:152
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:600
+msgid "Advertiser Details"
+msgstr "Advertiser Details"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:168
+#, fuzzy
+msgid "Advertiser Username"
+msgstr "View Details"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:184
+#, fuzzy
+msgid "Registration Date"
+msgstr "Interaction Data"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:192
+#: app/web/templates/collaborator/messages/followers.html:41
+#: app/web/templates/collaborator/messages/following.html:41
+msgid "Collaboration Statistics"
+msgstr "Collaboration Statistics"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:196
+#, fuzzy
+msgid "Total Historical Collaborations"
+msgstr "Historical Collaborations"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:200
+#, fuzzy
+msgid "Average Collaboration Budget"
+msgstr "Average Ad Budget"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:204
+#, fuzzy
+msgid "Collaboration Acceptance Rate"
+msgstr "Collaboration Count"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:237
+#, fuzzy
+msgid "Recent Collaboration Tasks"
+msgstr "Collaboration Data"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:252
+#, fuzzy
+msgid "No historical collaboration records"
+msgstr "Historical Collaborations"
+
+#: app/web/templates/collaborator/ad_opportunities/advertiser_detail.html:261
+msgid "View All Tasks from This Advertiser"
+msgstr ""
+
+#: app/web/templates/collaborator/ad_opportunities/base.html:18
+msgid "Task List"
+msgstr "Task List"
+
+#: app/web/templates/collaborator/ad_opportunities/base.html:23
+msgid "Favorite Tasks"
+msgstr "Favorite Tasks"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:7
+msgid "My Favorite Ad Tasks"
+msgstr "My Favorite Ad Tasks"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:10
+#: app/web/templates/collaborator/ad_opportunities/history.html:10
+msgid "Search More Ad Tasks"
+msgstr "Search More Ad Tasks"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:29
+#: app/web/templates/collaborator/ad_opportunities/history.html:29
+#: app/web/templates/collaborator/ad_opportunities/list.html:91
+msgid "No Platform Limit"
+msgstr "No Platform Limit"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:47
+#: app/web/templates/collaborator/ad_opportunities/history.html:47
+#: app/web/templates/collaborator/ad_opportunities/list.html:109
+msgid "Expired"
+msgstr "Expired"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:52
+#: app/web/templates/collaborator/ad_opportunities/history.html:52
+#: app/web/templates/collaborator/ad_opportunities/list.html:114
+msgid "Days Left"
+msgstr "Days Left"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:68
+#: app/web/templates/collaborator/ad_opportunities/history.html:73
+#: app/web/templates/collaborator/ad_opportunities/list.html:130
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:603
+#: app/web/templates/collaborator/home/recommended.html:51
+msgid "Apply for Collaboration"
+msgstr "Apply for Collaboration"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:79
+#, fuzzy
+msgid "You have not favorited any ad tasks yet"
+msgstr "You have not favorited any collaborators yet"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:80
+#, fuzzy
+msgid ""
+"You can find tasks you are interested in from the ad task list and "
+"favorite them"
+msgstr ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/collaborator/ad_opportunities/favorites.html:82
+#: app/web/templates/collaborator/ad_opportunities/history.html:84
+#, fuzzy
+msgid "Find Ad Tasks"
+msgstr "Ad Tasks"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:7
+msgid "Recently Viewed Ad Tasks"
+msgstr "Recently Viewed Ad Tasks"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:68
+#, fuzzy
+msgid "Viewed Time"
+msgstr "Viewed at"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:81
+#, fuzzy
+msgid "You have not viewed any ad tasks yet"
+msgstr "You have not viewed any collaborators yet"
+
+#: app/web/templates/collaborator/ad_opportunities/history.html:82
+#, fuzzy
+msgid ""
+"You can find tasks you are interested in from the ad task list and view "
+"their details"
+msgstr ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:13
+msgid "Search Ad Tasks"
+msgstr "Search Ad Tasks"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:19
+#: app/web/templates/collaborator/profile/edit.html:75
+msgid "Zhihu"
+msgstr "Zhihu"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:20
+#: app/web/templates/collaborator/profile/edit.html:73
+msgid "Weibo"
+msgstr "Weibo"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:21
+#: app/web/templates/collaborator/profile/edit.html:71
+msgid "TikTok"
+msgstr "TikTok"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:22
+#: app/web/templates/collaborator/profile/edit.html:72
+msgid "Xiaohongshu"
+msgstr "Xiaohongshu"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:23
+#: app/web/templates/collaborator/profile/edit.html:74
+msgid "Bilibili"
+msgstr "Bilibili"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:24
+#: app/web/templates/collaborator/profile/edit.html:76
+msgid "Douban"
+msgstr "Douban"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:31
+#: app/web/templates/collaborator/profile/edit.html:100
+msgid "Image & Text"
+msgstr "Image & Text"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:43
+#: app/web/templates/collaborator/profile/edit.html:118
+msgid "Food"
+msgstr "Food"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:44
+#: app/web/templates/collaborator/profile/edit.html:122
+msgid "Travel"
+msgstr "Travel"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:45
+#: app/web/templates/collaborator/profile/edit.html:121
+msgid "Gaming"
+msgstr "Gaming"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:46
+#: app/web/templates/collaborator/profile/edit.html:124
+msgid "Beauty"
+msgstr "Beauty"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:47
+#: app/web/templates/collaborator/profile/edit.html:119
+msgid "Education"
+msgstr "Education"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:48
+#: app/web/templates/collaborator/ad_opportunities/list.html:61
+#: app/web/templates/collaborator/profile/edit.html:120
+msgid "Technology"
+msgstr "Technology"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:52
+msgid "Minimum Budget"
+msgstr "Minimum Budget"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:53
+#, fuzzy
+msgid "e.g.: 1000"
+msgstr "e.g.: 10000"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:59
+msgid "Lifestyle"
+msgstr "Lifestyle"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:63
+#: app/web/templates/collaborator/profile/edit.html:110
+msgid "Humorous"
+msgstr "Humorous"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:68
+msgid "Keywords"
+msgstr "Keywords"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:69
+msgid "Search task title or description"
+msgstr "Search task title or description"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:141
+#, fuzzy
+msgid "No suitable ad tasks found"
+msgstr "No suitable collaborators found"
+
+#: app/web/templates/collaborator/ad_opportunities/list.html:142
+#, fuzzy
+msgid ""
+"Adjust search criteria or try again later, we are constantly updating our"
+" ad task database"
+msgstr ""
+"Adjust search criteria or try again later, we are constantly expanding "
+"our collaborator database"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:442
+#, fuzzy
+msgid "Back to Task List"
+msgstr "Collaborator List"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:472
+msgid "Task Budget"
+msgstr "Task Budget"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:498
+msgid "Task Requirements"
+msgstr "Task Requirements"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:505
+#, fuzzy
+msgid "Advertiser has not provided detailed requirements"
+msgstr "Detailed Requirements"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:523
+msgid "Advertiser has not provided target audience information"
+msgstr ""
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:534
+#, fuzzy
+msgid "Task Tags"
+msgstr "Task Views"
+
+#: app/web/templates/collaborator/ad_opportunities/task_detail.html:564
+#, fuzzy
+msgid "Advertiser Information"
+msgstr "Edit Information"
+
+#: app/web/templates/collaborator/collaboration_requests/base.html:3
+#: app/web/templates/collaborator/collaboration_requests/base.html:20
+msgid "Collaboration Invitations"
+msgstr "Collaboration Invitations"
+
+#: app/web/templates/collaborator/collaboration_requests/received.html:61
+#, fuzzy
+msgid "You currently have no collaboration invitations to process"
+msgstr "You currently have no collaboration requests to process"
+
+#: app/web/templates/collaborator/collaboration_requests/received.html:116
+#, fuzzy
+msgid "You have not accepted any collaboration invitations from advertisers yet"
+msgstr "You have not cancelled any collaboration invitations"
+
+#: app/web/templates/collaborator/collaboration_requests/received.html:171
+#, fuzzy
+msgid "You have not rejected any collaboration invitations from advertisers yet"
+msgstr "You have not rejected any collaboration requests yet"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:7
+#: app/web/templates/collaborator/collaboration_requests/sent.html:24
+msgid "Pending Response"
+msgstr "Pending Response"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:53
+#, fuzzy
+msgid ""
+"You currently have no applications waiting for advertiser response. You "
+"can browse ad tasks and send collaboration requests"
+msgstr ""
+"You currently have no invitations awaiting collaborator response, you can"
+" send new invitations to start collaboration"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:108
+#, fuzzy
+msgid ""
+"Your applications have not been accepted by advertisers yet, please wait "
+"patiently for their response"
+msgstr ""
+"Your invitations have not been accepted by collaborators yet, please wait"
+" patiently for their response"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:163
+#, fuzzy
+msgid ""
+"Currently no advertisers have rejected your applications, which is good "
+"news"
+msgstr "No collaborators have rejected your invitations, which is a good thing"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:170
+#: app/web/templates/collaborator/collaboration_requests/sent.html:187
+msgid "Canceled"
+msgstr "Canceled"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:217
+msgid "No canceled requests"
+msgstr "No canceled requests"
+
+#: app/web/templates/collaborator/collaboration_requests/sent.html:218
+msgid "You have not canceled any collaboration applications yet"
+msgstr "You have not canceled any collaboration applications yet"
+
+#: app/web/templates/collaborator/home/base.html:23
+msgid "Recommended Tasks"
+msgstr "Recommended Tasks"
+
+#: app/web/templates/collaborator/home/notifications.html:53
+#, fuzzy
+msgid "No System Notifications"
+msgstr "No system notifications"
+
+#: app/web/templates/collaborator/home/notifications.html:54
+#, fuzzy
+msgid "When there are important system messages, we will notify you here"
+msgstr "We will notify you here when there are important system messages"
+
+#: app/web/templates/collaborator/home/overview.html:13
+msgid "Browsing Statistics"
+msgstr "Browsing Statistics"
+
+#: app/web/templates/collaborator/home/overview.html:24
+msgid "Tasks Viewed"
+msgstr "Tasks Viewed"
+
+#: app/web/templates/collaborator/home/overview.html:28
+msgid "Recent Views"
+msgstr "Recent Views"
+
+#: app/web/templates/collaborator/home/overview.html:41
+msgid "Favorite Statistics"
+msgstr "Favorite Statistics"
+
+#: app/web/templates/collaborator/home/overview.html:48
+msgid "Favorited Tasks"
+msgstr "Favorited Tasks"
+
+#: app/web/templates/collaborator/home/overview.html:52
+msgid "Recent Favorites"
+msgstr "Recent Favorites"
+
+#: app/web/templates/collaborator/home/overview.html:56
+msgid "Favorite Rate"
+msgstr "Favorite Rate"
+
+#: app/web/templates/collaborator/home/overview.html:76
+msgid "Sent Applications"
+msgstr "Sent Applications"
+
+#: app/web/templates/collaborator/home/overview.html:80
+msgid "Pending Applications"
+msgstr "Pending Applications"
+
+#: app/web/templates/collaborator/home/overview.html:84
+msgid "Approval Rate"
+msgstr "Approval Rate"
+
+#: app/web/templates/collaborator/home/overview.html:98
+msgid "Platform Statistics"
+msgstr "Platform Statistics"
+
+#: app/web/templates/collaborator/home/overview.html:143
+msgid "Sent Messages"
+msgstr "Sent Messages"
+
+#: app/web/templates/collaborator/home/overview.html:149
+msgid "Received Messages"
+msgstr "Received Messages"
+
+#: app/web/templates/collaborator/home/recommended.html:66
+#, fuzzy
+msgid "No suitable recommended tasks"
+msgstr "Recommended Collaborators"
+
+#: app/web/templates/collaborator/home/recommended.html:67
+msgid ""
+"Please complete your profile and professional field information, we will "
+"provide more accurate task recommendations for you"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:78
+#, fuzzy
+msgid "Apply for Collaboration Task"
+msgstr "My Collaborations"
+
+#: app/web/templates/collaborator/home/recommended.html:86
+#, fuzzy
+msgid "Application Description"
+msgstr "No description"
+
+#: app/web/templates/collaborator/home/recommended.html:87
+msgid "Please briefly introduce your expertise and understanding of this task..."
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:91
+msgid "Portfolio Links"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:92
+msgid "Please provide your work or case study links (optional)"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:93
+msgid "Providing relevant portfolio links helps improve application success rate"
+msgstr ""
+
+#: app/web/templates/collaborator/home/recommended.html:99
+#, fuzzy
+msgid "Submit Application"
+msgstr "Received Applications"
+
+#: app/web/templates/collaborator/messages/followers.html:64
+msgid "No advertisers are following you yet"
+msgstr ""
+
+#: app/web/templates/collaborator/messages/followers.html:65
+msgid ""
+"As you publish more quality content and build more partnerships, more "
+"advertisers will follow your account."
+msgstr ""
+
+#: app/web/templates/collaborator/messages/followers.html:67
+#: app/web/templates/collaborator/messages/following.html:66
+#, fuzzy
+msgid "Browse Ad Tasks"
+msgstr "Ad Tasks"
+
+#: app/web/templates/collaborator/messages/following.html:63
+#, fuzzy
+msgid "You have not followed any advertisers yet"
+msgstr "You have not viewed any collaborators yet"
+
+#: app/web/templates/collaborator/messages/following.html:64
+#, fuzzy
+msgid ""
+"You can browse the ad opportunities page to find and follow advertisers "
+"you are interested in, establishing long-term partnerships."
+msgstr ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/collaborator/messages/inbox.html:36
+#, fuzzy
+msgid "No friends yet, please follow advertisers you are interested in first"
+msgstr ""
+"You can find and view collaborators you are interested in from the "
+"collaborator list"
+
+#: app/web/templates/collaborator/my_collaborations/completed.html:42
+msgid "Completion Date"
+msgstr "Completion Date"
+
+#: app/web/templates/collaborator/my_collaborations/completed.html:53
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:53
+msgid "View Advertiser"
+msgstr "View Advertiser"
+
+#: app/web/templates/collaborator/my_collaborations/completed.html:66
+msgid ""
+"You currently have no completed collaboration projects. Once you complete"
+" projects, they will be displayed here."
+msgstr ""
+
+#: app/web/templates/collaborator/my_collaborations/ongoing.html:66
+msgid ""
+"You currently have no ongoing collaboration projects. You can browse ad "
+"opportunities and apply for advertising campaigns you are interested in."
+msgstr ""
+
+#: app/web/templates/collaborator/profile/base.html:12
+msgid "Profile Center"
+msgstr "Profile Center"
+
+#: app/web/templates/collaborator/profile/basic.html:36
+#: app/web/templates/collaborator/profile/basic.html:54
+#: app/web/templates/collaborator/profile/basic.html:69
+#: app/web/templates/collaborator/profile/basic.html:75
+#: app/web/templates/collaborator/profile/basic.html:81
+msgid "Not Set"
+msgstr "Not Set"
+
+#: app/web/templates/collaborator/profile/basic.html:47
+msgid "Detailed Information"
+msgstr "Detailed Information"
+
+#: app/web/templates/collaborator/profile/basic.html:53
+#: app/web/templates/collaborator/profile/edit.html:65
+msgid "Phone Number"
+msgstr "Phone Number"
+
+#: app/web/templates/collaborator/profile/basic.html:59
+#: app/web/templates/collaborator/profile/edit.html:80
+msgid "Followers Count"
+msgstr "Followers Count"
+
+#: app/web/templates/collaborator/profile/basic.html:130
+msgid "Favorites"
+msgstr "Favorites"
+
+#: app/web/templates/collaborator/profile/basic.html:142
+msgid "Clicks"
+msgstr "Clicks"
+
+#: app/web/templates/collaborator/profile/edit.html:8
+msgid "Basic Information Edit"
+msgstr "Basic Information Edit"
+
+#: app/web/templates/collaborator/profile/edit.html:29
+msgid "Update Avatar"
+msgstr "Update Avatar"
+
+#: app/web/templates/collaborator/profile/edit.html:69
+msgid "Content Platform"
+msgstr "Content Platform"
+
+#: app/web/templates/collaborator/profile/edit.html:111
+msgid "Practical"
+msgstr "Practical"
+
+#: app/web/templates/collaborator/profile/edit.html:123
+msgid "Sports"
+msgstr "Sports"
+
+#: app/web/templates/collaborator/profile/edit.html:126
+msgid "Health"
+msgstr "Health"
+
+#: app/web/templates/collaborator/profile/edit.html:185
+msgid "Regular password updates can improve account security"
+msgstr "Regular password updates can improve account security"
+
+#: app/web/templates/collaborator/profile/edit.html:188
+msgid "Change"
+msgstr "Change"
+
+#: app/web/templates/collaborator/profile/finance.html:22
+msgid "Last Income Time"
+msgstr "Last Income Time"
+
+#: app/web/templates/collaborator/profile/finance.html:22
+msgid "No Income Records"
+msgstr "No Income Records"
+
+#: app/web/templates/collaborator/profile/finance.html:44
+msgid "Total Income"
+msgstr "Total Income"
+
+#: app/web/templates/collaborator/profile/finance.html:44
+#: app/web/templates/collaborator/profile/finance.html:52
+msgid "CNY"
+msgstr "CNY"
+
+#: app/web/templates/collaborator/profile/finance.html:52
+msgid "Average Income per Collaboration"
+msgstr "Average Income per Collaboration"
+
+#: app/web/templates/collaborator/profile/finance.html:91
+#, fuzzy
+msgid "No Balance Records"
+msgstr "No balance records"
+
+#: app/web/templates/collaborator/profile/finance.html:120
+#, fuzzy
+msgid "Current Available Amount"
+msgstr "Current withdrawable amount"
+
+#: app/web/templates/index/admin_login.html:3
+#: app/web/templates/index/admin_login.html:12
+msgid "Admin Login"
+msgstr "Admin Login"
+
+#: app/web/templates/index/admin_login.html:3
+#: app/web/templates/index/index.html:3 app/web/templates/index/index.html:10
+#: app/web/templates/index/index.html:192 app/web/templates/index/login.html:3
+#: app/web/templates/index/register.html:3
+msgid "Advertising Collaboration Platform"
+msgstr "Advertising Collaboration Platform"
+
+#: app/web/templates/index/admin_login.html:21
+msgid "Please enter administrator account information"
+msgstr "Please enter administrator account information"
+
+#: app/web/templates/index/admin_login.html:26
+msgid "Administrator Account"
+msgstr "Administrator Account"
+
+#: app/web/templates/index/admin_login.html:31
+msgid "Enter administrator account"
+msgstr "Enter administrator account"
+
+#: app/web/templates/index/admin_login.html:35
+msgid "Administrator Password"
+msgstr "Administrator Password"
+
+#: app/web/templates/index/admin_login.html:40
+msgid "Enter administrator password"
+msgstr "Enter administrator password"
+
+#: app/web/templates/index/admin_login.html:46
+msgid "Login to System"
+msgstr "Login to System"
+
+#: app/web/templates/index/admin_login.html:54
+msgid "User Login"
+msgstr "User Login"
+
+#: app/web/templates/index/index.html:32 app/web/templates/index/login.html:3
+#: app/web/templates/index/login.html:66
+msgid "Login"
+msgstr "Login"
+
+#: app/web/templates/index/index.html:33
+#: app/web/templates/index/register.html:3
+msgid "Register"
+msgstr "Register"
+
+#: app/web/templates/index/index.html:44
+msgid "Bridge between Advertisers and Collaborators"
+msgstr "Bridge between Advertisers and Collaborators"
+
+#: app/web/templates/index/index.html:47
+msgid "Platform Description"
+msgstr ""
+"Our platform helps advertisers find suitable collaborators, making your "
+"advertising more precise and efficient. At the same time, we provide "
+"collaborators with more quality advertising opportunities."
+
+#: app/web/templates/index/index.html:53
+msgid "Our Advantages"
+msgstr "Our Advantages"
+
+#: app/web/templates/index/index.html:59
+msgid "Precise Matching"
+msgstr "Precise Matching"
+
+#: app/web/templates/index/index.html:60
+msgid "Precise Matching Description"
+msgstr ""
+"Through intelligent algorithms, we match the most suitable collaborators "
+"for advertisers to improve advertising effectiveness."
+
+#: app/web/templates/index/index.html:66
+msgid "Safe and Reliable"
+msgstr "Safe and Reliable"
+
+#: app/web/templates/index/index.html:67
+msgid "Safe and Reliable Description"
+msgstr ""
+"Strict review mechanisms ensure that the qualifications of advertisers "
+"and collaborators on the platform are authentic and reliable."
+
+#: app/web/templates/index/index.html:73
+msgid "Efficient Cooperation"
+msgstr "Efficient Cooperation"
+
+#: app/web/templates/index/index.html:74
+msgid "Efficient Cooperation Description"
+msgstr ""
+"Streamlined cooperation processes and convenient communication tools make"
+" advertising collaboration more efficient."
+
+#: app/web/templates/index/index.html:92
+msgid "If you are an advertiser, we can help you:"
+msgstr "If you are an advertiser, we can help you:"
+
+#: app/web/templates/index/index.html:94
+msgid "Quickly find suitable advertising channels"
+msgstr "Quickly find suitable advertising channels"
+
+#: app/web/templates/index/index.html:95
+msgid "Manage multiple advertising collaboration projects"
+msgstr "Manage multiple advertising collaboration projects"
+
+#: app/web/templates/index/index.html:96
+msgid "Track advertising performance data"
+msgstr "Track advertising performance data"
+
+#: app/web/templates/index/index.html:97
+msgid "Optimize advertising strategies"
+msgstr "Optimize advertising strategies"
+
+#: app/web/templates/index/index.html:100
+#: app/web/templates/index/index.html:152
+msgid "Click to view more"
+msgstr "Click to view more"
+
+#: app/web/templates/index/index.html:105
+msgid "Advertiser Exclusive Features"
+msgstr "Advertiser Exclusive Features"
+
+#: app/web/templates/index/index.html:109
+msgid "Intelligent Collaborator Matching"
+msgstr "Intelligent Collaborator Matching"
+
+#: app/web/templates/index/index.html:113
+msgid "Real-time Data Analysis"
+msgstr "Real-time Data Analysis"
+
+#: app/web/templates/index/index.html:117
+msgid "Flexible Budget Management"
+msgstr "Flexible Budget Management"
+
+#: app/web/templates/index/index.html:121
+msgid "One-click Communication"
+msgstr "One-click Communication"
+
+#: app/web/templates/index/index.html:126
+msgid "Register as Advertiser"
+msgstr "Register as Advertiser"
+
+#: app/web/templates/index/index.html:144
+msgid "If you are a collaborator, we can help you:"
+msgstr "If you are a collaborator, we can help you:"
+
+#: app/web/templates/index/index.html:146
+msgid "Get more quality advertising resources"
+msgstr "Get more quality advertising resources"
+
+#: app/web/templates/index/index.html:147
+msgid "Improve traffic monetization efficiency"
+msgstr "Improve traffic monetization efficiency"
+
+#: app/web/templates/index/index.html:148
+msgid "Manage multiple advertising partnerships"
+msgstr "Manage multiple advertising partnerships"
+
+#: app/web/templates/index/index.html:149
+msgid "Enhance professional image and influence"
+msgstr "Enhance professional image and influence"
+
+#: app/web/templates/index/index.html:157
+msgid "Collaborator Exclusive Features"
+msgstr "Collaborator Exclusive Features"
+
+#: app/web/templates/index/index.html:161
+msgid "Showcase Personal Resources"
+msgstr "Showcase Personal Resources"
+
+#: app/web/templates/index/index.html:165
+msgid "Diverse Monetization Methods"
+msgstr "Diverse Monetization Methods"
+
+#: app/web/templates/index/index.html:169
+msgid "Traffic Value Assessment"
+msgstr "Traffic Value Assessment"
+
+#: app/web/templates/index/index.html:173
+msgid "Project Progress Management"
+msgstr "Project Progress Management"
+
+#: app/web/templates/index/index.html:178
+msgid "Register as Collaborator"
+msgstr "Register as Collaborator"
+
+#: app/web/templates/index/login.html:18
+msgid "Welcome Back"
+msgstr "Welcome Back"
+
+#: app/web/templates/index/login.html:19
+msgid "Please login to your account"
+msgstr "Please login to your account"
+
+#: app/web/templates/index/login.html:29
+#: app/web/templates/index/register.html:53
+msgid "Enter your username"
+msgstr "Enter your username"
+
+#: app/web/templates/index/login.html:38
+#: app/web/templates/index/register.html:84
+msgid "Enter your password"
+msgstr "Enter your password"
+
+#: app/web/templates/index/login.html:43
+msgid "Role Selection"
+msgstr "Role Selection"
+
+#: app/web/templates/index/login.html:51
+#: app/web/templates/index/register.html:34
+msgid "Suitable for businesses or individuals who need to place ads"
+msgstr "Suitable for businesses or individuals who need to place ads"
+
+#: app/web/templates/index/login.html:59
+#: app/web/templates/index/register.html:42
+msgid "Suitable for individuals or organizations with traffic resources"
+msgstr "Suitable for individuals or organizations with traffic resources"
+
+#: app/web/templates/index/login.html:70
+msgid "Don't have an account?"
+msgstr "Don't have an account?"
+
+#: app/web/templates/index/login.html:71
+msgid "Sign up here"
+msgstr "Sign up here"
+
+#: app/web/templates/index/register.html:12
+msgid "Create Account"
+msgstr "Create Account"
+
+#: app/web/templates/index/register.html:21
+msgid "Join our platform"
+msgstr "Join our platform"
+
+#: app/web/templates/index/register.html:26
+msgid "Select Account Type"
+msgstr "Select Account Type"
+
+#: app/web/templates/index/register.html:55
+msgid ""
+"Username should be 4-20 characters, supporting letters, numbers and "
+"underscores"
+msgstr ""
+"Username should be 4-20 characters, supporting letters, numbers and "
+"underscores"
+
+#: app/web/templates/index/register.html:64
+msgid "Enter your email"
+msgstr "Enter your email"
+
+#: app/web/templates/index/register.html:74
+msgid "Enter your phone number"
+msgstr "Enter your phone number"
+
+#: app/web/templates/index/register.html:86
+msgid ""
+"Password should be at least 8 characters, including uppercase, lowercase,"
+" numbers and special characters"
+msgstr ""
+"Password should be at least 8 characters, including uppercase, lowercase,"
+" numbers and special characters"
+
+#: app/web/templates/index/register.html:90
+msgid "Confirm Password"
+msgstr "Confirm Password"
+
+#: app/web/templates/index/register.html:95
+msgid "Please enter password again"
+msgstr "Please enter password again"
+
+#: app/web/templates/index/register.html:101
+msgid "Register Now"
+msgstr "Register Now"
+
+#: app/web/templates/index/register.html:105
+msgid "Already have an account?"
+msgstr "Already have an account?"
+
+#: app/web/templates/index/register.html:106
+msgid "Sign in here"
+msgstr "Sign in here"
+
+#~ msgid "Accept Request"
+#~ msgstr "Accept Request"
+
+#~ msgid "Acceptance Rate"
+#~ msgstr "Acceptance Rate"
+
+#~ msgid "Account Settings"
+#~ msgstr "Account Settings"
+
+#~ msgid "Ad Task Browsing"
+#~ msgstr "Ad Task Browsing"
+
+#~ msgid "Add to Favorites"
+#~ msgstr "Add to Favorites"
+
+#~ msgid "Address"
+#~ msgstr "Address"
+
+#~ msgid "Administrator"
+#~ msgstr "Administrator"
+
+#~ msgid "Administrator Access"
+#~ msgstr "Administrator Access"
+
+#~ msgid "Alerts"
+#~ msgstr "Alerts"
+
+#~ msgid "All Tasks"
+#~ msgstr "All Tasks"
+
+#~ msgid "Analytics"
+#~ msgstr "Analytics"
+
+#~ msgid "Application Message"
+#~ msgstr "Application Message"
+
+#~ msgid "Application Time"
+#~ msgstr "Application Time"
+
+#~ msgid "Applications"
+#~ msgstr "Applications"
+
+#~ msgid ""
+#~ "Are you sure you want to cancel"
+#~ " this task? The task will be "
+#~ "marked as cancelled and cannot be "
+#~ "recovered."
+#~ msgstr ""
+#~ "Are you sure you want to cancel"
+#~ " this task? The task will be "
+#~ "marked as cancelled and cannot be "
+#~ "recovered."
+
+#~ msgid "Are you sure you want to mark this task as complete?"
+#~ msgstr "Are you sure you want to mark this task as complete?"
+
+#~ msgid "Are you sure?"
+#~ msgstr "Are you sure?"
+
+#~ msgid "Attach File"
+#~ msgstr "Attach File"
+
+#~ msgid "Attachments"
+#~ msgstr "Attachments"
+
+#~ msgid "Availability"
+#~ msgstr "Availability"
+
+#~ msgid "Avatar"
+#~ msgstr "Avatar"
+
+#~ msgid "Average Rating"
+#~ msgstr "Average Rating"
+
+#~ msgid "Back"
+#~ msgstr "Back"
+
+#~ msgid "Bio"
+#~ msgstr "Bio"
+
+#~ msgid "Business Information"
+#~ msgstr "Business Information"
+
+#~ msgid "Category"
+#~ msgstr "Category"
+
+#~ msgid "Change Avatar"
+#~ msgstr "Change Avatar"
+
+#~ msgid "Chat History"
+#~ msgstr "Chat History"
+
+#~ msgid "City"
+#~ msgstr "City"
+
+#~ msgid "Clear All"
+#~ msgstr "Clear All"
+
+#~ msgid "Clear all"
+#~ msgstr "Clear all"
+
+#~ msgid "Collaboration Agreement"
+#~ msgstr "Collaboration Agreement"
+
+#~ msgid "Collaboration Details"
+#~ msgstr "Collaboration Details"
+
+#~ msgid "Collaboration History"
+#~ msgstr "Collaboration History"
+
+#~ msgid "Collaborator Info"
+#~ msgstr "Collaborator Info"
+
+#~ msgid "Company"
+#~ msgstr "Company"
+
+#~ msgid "Complete Task"
+#~ msgstr "Complete Task"
+
+#~ msgid "Completed"
+#~ msgstr "Completed"
+
+#~ msgid "Completed Collaborations"
+#~ msgstr "Completed Collaborations"
+
+#~ msgid "Confirm"
+#~ msgstr "Confirm"
+
+#~ msgid "Confirm Action"
+#~ msgstr "Confirm Action"
+
+#~ msgid "Confirm Delete"
+#~ msgstr "Confirm Delete"
+
+#~ msgid "Contact"
+#~ msgstr "Contact"
+
+#~ msgid "Contact Us"
+#~ msgstr "Contact Us"
+
+#~ msgid "Conversation"
+#~ msgstr "Conversation"
+
+#~ msgid "Copyright"
+#~ msgstr "Copyright"
+
+#~ msgid "Country"
+#~ msgstr "Country"
+
+#~ msgid "Create Task"
+#~ msgstr "Create Task"
+
+#~ msgid "Created successfully"
+#~ msgstr "Created successfully"
+
+#~ msgid "Current Collaborations"
+#~ msgstr "Current Collaborations"
+
+#~ msgid "Dashboard"
+#~ msgstr "Dashboard"
+
+#~ msgid "Date"
+#~ msgstr "Date"
+
+#~ msgid "Decline Request"
+#~ msgstr "Decline Request"
+
+#~ msgid "Delete"
+#~ msgstr "Delete"
+
+#~ msgid "Delete Task"
+#~ msgstr "Delete Task"
+
+#~ msgid "Deleted successfully"
+#~ msgstr "Deleted successfully"
+
+#~ msgid "Deliverables"
+#~ msgstr "Deliverables"
+
+#~ msgid "Description"
+#~ msgstr "Description"
+
+#~ msgid "Discard Changes"
+#~ msgstr "Discard Changes"
+
+#~ msgid "Documentation"
+#~ msgstr "Documentation"
+
+#~ msgid "Download"
+#~ msgstr "Download"
+
+#~ msgid "Earnings"
+#~ msgstr "Earnings"
+
+#~ msgid "Edit"
+#~ msgstr "Edit"
+
+#~ msgid "Edit Profile"
+#~ msgstr "Edit Profile"
+
+#~ msgid "Edit Task"
+#~ msgstr "Edit Task"
+
+#~ msgid "Email Notification"
+#~ msgstr "Email Notification"
+
+#~ msgid "Email already registered"
+#~ msgstr "Email already registered"
+
+#~ msgid "Error"
+#~ msgstr "Error"
+
+#~ msgid "Expenses"
+#~ msgstr "Expenses"
+
+#~ msgid "Experience"
+#~ msgstr "Experience"
+
+#~ msgid "Export"
+#~ msgstr "Export"
+
+#~ msgid "FAQ"
+#~ msgstr "FAQ"
+
+#~ msgid "Failed"
+#~ msgstr "Failed"
+
+#~ msgid "Favorite Rate"
+#~ msgstr "Favorite Rate"
+
+#~ msgid "Favorite Tasks"
+#~ msgstr "Favorite Tasks"
+
+#~ msgid "Favorites Data"
+#~ msgstr "Favorites Data"
+
+#~ msgid "Featured"
+#~ msgstr "Featured"
+
+#~ msgid "Feedback"
+#~ msgstr "Feedback"
+
+#~ msgid "Filter"
+#~ msgstr "Filter"
+
+#~ msgid "Filter by"
+#~ msgstr "Filter by"
+
+#~ msgid "Followers Count"
+#~ msgstr "Followers Count"
+
+#~ msgid "Following Count"
+#~ msgstr "Following Count"
+
+#~ msgid "Forgot Password"
+#~ msgstr "Forgot Password"
+
+#~ msgid "Forward"
+#~ msgstr "Forward"
+
+#~ msgid "Full Name"
+#~ msgstr "Full Name"
+
+#~ msgid "Growth"
+#~ msgstr "Growth"
+
+#~ msgid "Help"
+#~ msgstr "Help"
+
+#~ msgid "Hot"
+#~ msgstr "Hot"
+
+#~ msgid "I am a collaborator"
+#~ msgstr "I am a collaborator"
+
+#~ msgid "I am an advertiser"
+#~ msgstr "I am an advertiser"
+
+#~ msgid "Import"
+#~ msgstr "Import"
+
+#~ msgid "Inactive"
+#~ msgstr "Inactive"
+
+#~ msgid "Inbox"
+#~ msgstr "Inbox"
+
+#~ msgid "Information"
+#~ msgstr "Information"
+
+#~ msgid "Instructions"
+#~ msgstr "Instructions"
+
+#~ msgid "Insufficient balance, would you like to go to the recharge page?"
+#~ msgstr "Insufficient balance, would you like to go to the recharge page?"
+
+#~ msgid "Invalid email format"
+#~ msgstr "Invalid email format"
+
+#~ msgid "Invalid format"
+#~ msgstr "Invalid format"
+
+#~ msgid "Invalid username or password"
+#~ msgstr "Invalid username or password"
+
+#~ msgid "Last month"
+#~ msgstr "Last month"
+
+#~ msgid "Last seen"
+#~ msgstr "Last seen"
+
+#~ msgid "Last week"
+#~ msgstr "Last week"
+
+#~ msgid "Loading"
+#~ msgstr "Loading"
+
+#~ msgid "Loading..."
+#~ msgstr "Loading..."
+
+#~ msgid "Location"
+#~ msgstr "Location"
+
+#~ msgid "Login successful"
+#~ msgstr "Login successful"
+
+#~ msgid "Mark All as Read"
+#~ msgstr "Mark All as Read"
+
+#~ msgid "Mark all as read"
+#~ msgstr "Mark all as read"
+
+#~ msgid "Mark as Unread"
+#~ msgstr "Mark as Unread"
+
+#~ msgid "Message"
+#~ msgstr "Message"
+
+#~ msgid "My Profile"
+#~ msgstr "My Profile"
+
+#~ msgid "My Tasks"
+#~ msgstr "My Tasks"
+
+#~ msgid "Network error"
+#~ msgstr "Network error"
+
+#~ msgid "New"
+#~ msgstr "New"
+
+#~ msgid "New Message"
+#~ msgstr "New Message"
+
+#~ msgid "Next"
+#~ msgstr "Next"
+
+#~ msgid "No browse history"
+#~ msgstr "No browse history"
+
+#~ msgid "No collaborators found"
+#~ msgstr "No collaborators found"
+
+#~ msgid "No data available"
+#~ msgstr "No data available"
+
+#~ msgid "No favorites yet"
+#~ msgstr "No favorites yet"
+
+#~ msgid "No messages"
+#~ msgstr "No messages"
+
+#~ msgid "No notifications"
+#~ msgstr "No notifications"
+
+#~ msgid "No results found"
+#~ msgstr "No results found"
+
+#~ msgid "No, keep it"
+#~ msgstr "No, keep it"
+
+#~ msgid "Notification"
+#~ msgstr "Notification"
+
+#~ msgid "Notification Settings"
+#~ msgstr "Notification Settings"
+
+#~ msgid "Notifications"
+#~ msgstr "Notifications"
+
+#~ msgid "Offline"
+#~ msgstr "Offline"
+
+#~ msgid "Online"
+#~ msgstr "Online"
+
+#~ msgid "Operation failed"
+#~ msgstr "Operation failed"
+
+#~ msgid "Operation successful"
+#~ msgstr "Operation successful"
+
+#~ msgid "Optional"
+#~ msgstr "Optional"
+
+#~ msgid "Password too short"
+#~ msgstr "Password too short"
+
+#~ msgid "Passwords do not match"
+#~ msgstr "Passwords do not match"
+
+#~ msgid "Payment"
+#~ msgstr "Payment"
+
+#~ msgid "Performance"
+#~ msgstr "Performance"
+
+#~ msgid "Personal Information"
+#~ msgstr "Personal Information"
+
+#~ msgid "Please enter"
+#~ msgstr "Please enter"
+
+#~ msgid "Please fill in all required fields"
+#~ msgstr "Please fill in all required fields"
+
+#~ msgid "Please try again"
+#~ msgstr "Please try again"
+
+#~ msgid "Please wait"
+#~ msgstr "Please wait"
+
+#~ msgid "Popular"
+#~ msgstr "Popular"
+
+#~ msgid "Portfolio"
+#~ msgstr "Portfolio"
+
+#~ msgid "Postal Code"
+#~ msgstr "Postal Code"
+
+#~ msgid "Preview"
+#~ msgstr "Preview"
+
+#~ msgid "Previous"
+#~ msgstr "Previous"
+
+#~ msgid "Price"
+#~ msgstr "Price"
+
+#~ msgid "Price Range"
+#~ msgstr "Price Range"
+
+#~ msgid "Processing..."
+#~ msgstr "Processing..."
+
+#~ msgid "Profit"
+#~ msgstr "Profit"
+
+#~ msgid "Province"
+#~ msgstr "Province"
+
+#~ msgid "Push Notification"
+#~ msgstr "Push Notification"
+
+#~ msgid "Rating"
+#~ msgstr "Rating"
+
+#~ msgid "Recent Favorites"
+#~ msgstr "Recent Favorites"
+
+#~ msgid "Recent Views"
+#~ msgstr "Recent Views"
+
+#~ msgid "Recharge"
+#~ msgstr "Recharge"
+
+#~ msgid "Recommended"
+#~ msgstr "Recommended"
+
+#~ msgid "Refresh"
+#~ msgstr "Refresh"
+
+#~ msgid "Registration successful"
+#~ msgstr "Registration successful"
+
+#~ msgid "Remember Me"
+#~ msgstr "Remember Me"
+
+#~ msgid "Remove from Favorites"
+#~ msgstr "Remove from Favorites"
+
+#~ msgid "Reply"
+#~ msgstr "Reply"
+
+#~ msgid "Report Issue"
+#~ msgstr "Report Issue"
+
+#~ msgid "Reports"
+#~ msgstr "Reports"
+
+#~ msgid "Request Status"
+#~ msgstr "Request Status"
+
+#~ msgid "Required field"
+#~ msgstr "Required field"
+
+#~ msgid "Response Message"
+#~ msgstr "Response Message"
+
+#~ msgid "Response Time"
+#~ msgstr "Response Time"
+
+#~ msgid "Reviews"
+#~ msgstr "Reviews"
+
+#~ msgid "Save"
+#~ msgstr "Save"
+
+#~ msgid "Search Results"
+#~ msgstr "Search Results"
+
+#~ msgid "Select your role"
+#~ msgstr "Select your role"
+
+#~ msgid "Send"
+#~ msgstr "Send"
+
+#~ msgid "Send Message"
+#~ msgstr "Send Message"
+
+#~ msgid "Send Request"
+#~ msgstr "Send Request"
+
+#~ msgid "Sent Messages"
+#~ msgstr "Sent Messages"
+
+#~ msgid "Sent Requests"
+#~ msgstr "Sent Requests"
+
+#~ msgid "Server error"
+#~ msgstr "Server error"
+
+#~ msgid "Settings"
+#~ msgstr "Settings"
+
+#~ msgid "Sign In"
+#~ msgstr "Sign In"
+
+#~ msgid "Sign Up"
+#~ msgstr "Sign Up"
+
+#~ msgid "Skills"
+#~ msgstr "Skills"
+
+#~ msgid "Social Media"
+#~ msgstr "Social Media"
+
+#~ msgid "Something went wrong"
+#~ msgstr "Something went wrong"
+
+#~ msgid "Sort"
+#~ msgstr "Sort"
+
+#~ msgid "Sort by"
+#~ msgstr "Sort by"
+
+#~ msgid "Specialization"
+#~ msgstr "Specialization"
+
+#~ msgid "Statistics"
+#~ msgstr "Statistics"
+
+#~ msgid "Submit"
+#~ msgstr "Submit"
+
+#~ msgid "Summary"
+#~ msgstr "Summary"
+
+#~ msgid "Support"
+#~ msgstr "Support"
+
+#~ msgid "System Messages"
+#~ msgstr "System Messages"
+
+#~ msgid "System Notification"
+#~ msgstr "System Notification"
+
+#~ msgid "Task Details"
+#~ msgstr "Task Details"
+
+#~ msgid "Task Distribution"
+#~ msgstr "Task Distribution"
+
+#~ msgid "Task List"
+#~ msgstr "Task List"
+
+#~ msgid "Task Requirements"
+#~ msgstr "Task Requirements"
+
+#~ msgid "Task Status"
+#~ msgstr "Task Status"
+
+#~ msgid "Tasks Viewed"
+#~ msgstr "Tasks Viewed"
+
+#~ msgid "Terms and Conditions"
+#~ msgstr "Terms and Conditions"
+
+#~ msgid "This action cannot be undone"
+#~ msgstr "This action cannot be undone"
+
+#~ msgid "This field is required"
+#~ msgstr "This field is required"
+
+#~ msgid "This month"
+#~ msgstr "This month"
+
+#~ msgid "This week"
+#~ msgstr "This week"
+
+#~ msgid "Title"
+#~ msgstr "Title"
+
+#~ msgid "Today"
+#~ msgstr "Today"
+
+#~ msgid "Too long"
+#~ msgstr "Too long"
+
+#~ msgid "Too short"
+#~ msgstr "Too short"
+
+#~ msgid "Total Browse Count"
+#~ msgstr "Total Browse Count"
+
+#~ msgid "Total Views"
+#~ msgstr "Total Views"
+
+#~ msgid "Transaction History"
+#~ msgstr "Transaction History"
+
+#~ msgid "Transaction Status"
+#~ msgstr "Transaction Status"
+
+#~ msgid "Transaction Time"
+#~ msgstr "Transaction Time"
+
+#~ msgid "Transaction Type"
+#~ msgstr "Transaction Type"
+
+#~ msgid "Trending"
+#~ msgstr "Trending"
+
+#~ msgid "Trends"
+#~ msgstr "Trends"
+
+#~ msgid "Tutorial"
+#~ msgstr "Tutorial"
+
+#~ msgid "Type your message"
+#~ msgstr "Type your message"
+
+#~ msgid "Update Password"
+#~ msgstr "Update Password"
+
+#~ msgid "Updated successfully"
+#~ msgstr "Updated successfully"
+
+#~ msgid "Upload"
+#~ msgstr "Upload"
+
+#~ msgid "User Guide"
+#~ msgstr "User Guide"
+
+#~ msgid "Username already exists"
+#~ msgstr "Username already exists"
+
+#~ msgid "View Task"
+#~ msgstr "View Task"
+
+#~ msgid "Warning"
+#~ msgstr "Warning"
+
+#~ msgid "Website"
+#~ msgstr "Website"
+
+#~ msgid "Withdraw"
+#~ msgstr "Withdraw"
+
+#~ msgid "Yes, delete it"
+#~ msgstr "Yes, delete it"
+
+#~ msgid "Yesterday"
+#~ msgstr "Yesterday"
+
